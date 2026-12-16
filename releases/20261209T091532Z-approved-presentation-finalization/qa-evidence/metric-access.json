@@ -1,0 +1,418 @@
+{
+ "dev_md5": "933bb4aad01a0d61cfdb29b40ac75033",
+ "scope": "Focused DEV check: welcome availability lists, DEV demo locks (sales.dm: pr, rel + native ltv), request form, six-mode representative counts. Not an 83/70 sweep; synthetic reason text only.",
+ "findings": [],
+ "errors": [],
+ "checks": {
+  "sdm_panel": {
+   "h2": "8 of 11 metrics are open to you.",
+   "eb": "Your access",
+   "avail": [
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Win/loss",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Service"
+   ],
+   "locked": [
+    "CLV",
+    "Pricing",
+    "Reliability"
+   ],
+   "demo": "Pricing and Reliability are locked for this demo profile only: a prototype restriction, not company access policy.",
+   "cta": 1,
+   "grid": 0,
+   "cards": 0,
+   "foot": 0,
+   "lead": 0,
+   "dossier": 1,
+   "words": false,
+   "acc": [
+    "ltv:locked",
+    "bk:yours",
+    "rn:yours",
+    "pipe:yours",
+    "pr:locked",
+    "wl:yours",
+    "fleet:yours",
+    "lc:yours",
+    "cp:yours",
+    "rel:locked",
+    "svc:yours"
+   ],
+   "req": 0
+  },
+  "native_vs_effective_sdm": {
+   "native_open": 10,
+   "effective_open": 8
+  },
+  "withheld_classes_sdm": [
+   "px"
+  ],
+  "welcome_leak_l1": {
+   "leaks": [],
+   "bad": false
+  },
+  "dossier_leads": [
+   {
+    "k": "fin",
+    "st": "fig",
+    "src": "bk",
+    "fig": "$55.2M"
+   },
+   {
+    "k": "deals",
+    "st": "fig",
+    "src": "pipe",
+    "fig": "$16.6M"
+   },
+   {
+    "k": "ib",
+    "st": "fig",
+    "src": "fleet",
+    "fig": "1,780"
+   },
+   {
+    "k": "svc",
+    "st": "fig",
+    "src": "svc",
+    "fig": "14"
+   }
+  ],
+  "dossier_locked_notes": {
+   "fin": {
+    "notes": [
+     "CLV outside your access"
+    ],
+    "acc": true
+   },
+   "deals": {
+    "notes": [
+     "Pricing outside your access"
+    ],
+    "acc": true
+   },
+   "ib": {
+    "notes": [
+     "Reliability outside your access"
+    ],
+    "acc": true
+   }
+  },
+  "reveal": {
+   "focused_cta": true,
+   "state_after": {
+    "role": "sales.dm",
+    "pick": [
+     "bk",
+     "cp",
+     "fleet",
+     "lc",
+     "pipe",
+     "rn",
+     "svc",
+     "wl"
+    ],
+    "sel": [
+     "bk",
+     "ch-deals",
+     "ch-fin",
+     "ch-ib",
+     "ch-svc",
+     "cp",
+     "fleet",
+     "health",
+     "lc",
+     "ov",
+     "pipe",
+     "rn",
+     "since",
+     "svc",
+     "wl"
+    ],
+    "depth": "full",
+    "scope": "acct",
+    "step": "welcome",
+    "level": "3",
+    "req": 0
+   }
+  },
+  "form_open": {
+   "on": true,
+   "state": "form",
+   "store": null,
+   "role": "dialog",
+   "modal": "true",
+   "title": "Request access",
+   "ctx": "Kentworth Biosciences \u00b7 as Sales \u00b7 District manager",
+   "opts": [
+    "",
+    "ltv",
+    "pr",
+    "rel"
+   ],
+   "val": "",
+   "req": true,
+   "max": 600,
+   "send": {
+    "text": "Send request",
+    "disabled": true
+   },
+   "note": [
+    "Prototype \u00b7 recorded in this browser, not delivered"
+   ],
+   "ok": null,
+   "okp": null,
+   "focus": "pwar-sel",
+   "inDlg": true,
+   "layer": true,
+   "box": [
+    460,
+    524,
+    980,
+    976
+   ],
+   "dur": "0.2s, 0.24s"
+  },
+  "esc": {
+   "dlg": false,
+   "layer": false,
+   "cta": true,
+   "level": "3"
+  },
+  "recorded": {
+   "state": "recorded",
+   "store": "local",
+   "ok": "Request recorded",
+   "okp": "Request recordedPricing stays locked. Nothing was sent: no admin has received this request.Prototype \u00b7 recorded in this browser, not deliveredDone",
+   "focus": "prs-pb pwar-done"
+  },
+  "stored": {
+   "list": [
+    {
+     "account": "P-002",
+     "role": "sales.dm",
+     "metric": "pr",
+     "at": 1796659622554,
+     "chars": 94,
+     "delivered": false
+    }
+   ],
+   "keys": [
+    "P-002|U:ankur|sales.dm|pr"
+   ],
+   "xss": false
+  },
+  "after_request": {
+   "h2": "8 of 11 metrics are open to you.",
+   "locked": [
+    "CLV",
+    "Pricing",
+    "Reliability"
+   ],
+   "req": 0
+  },
+  "setup_metrics": {
+   "step": "content",
+   "rows": [
+    "CLV",
+    "Pricing",
+    "Reliability"
+   ],
+   "sim": false,
+   "pickHas": []
+  },
+  "setup_form": {
+   "val": "rel",
+   "focus": "pwar-ta"
+  },
+  "setup_after": {
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "rel": false,
+   "rows": 3,
+   "focus": "Request access to Reliability"
+  },
+  "modes_sdm": [
+   {
+    "scope": "acct",
+    "depth": "full",
+    "count": 17,
+    "locked": [],
+    "master": true
+   },
+   {
+    "scope": "acct",
+    "depth": "brief",
+    "count": 9,
+    "locked": [],
+    "master": true
+   },
+   {
+    "scope": "multi",
+    "depth": "full",
+    "count": 17,
+    "locked": [],
+    "master": true
+   },
+   {
+    "scope": "multi",
+    "depth": "brief",
+    "count": 9,
+    "locked": [],
+    "master": true
+   },
+   {
+    "scope": "terr",
+    "depth": "full",
+    "count": 16,
+    "locked": [],
+    "master": true
+   },
+   {
+    "scope": "terr",
+    "depth": "brief",
+    "count": 9,
+    "locked": [],
+    "master": true
+   }
+  ],
+  "stage_leaks": {
+   "cover": {
+    "leaks": [],
+    "bad": false
+   },
+   "bk": {
+    "leaks": [],
+    "bad": false
+   },
+   "ch-deals": {
+    "leaks": [],
+    "bad": false
+   },
+   "ch-ib": {
+    "leaks": [],
+    "bad": false
+   }
+  },
+  "scan_null": [],
+  "other_profiles": {
+   "sales.ld": {
+    "h2": "Every metric is open to you.",
+    "native_open": 11,
+    "effective_open": 11,
+    "locked": [],
+    "demo": null,
+    "grid": 0,
+    "words": false
+   },
+   "tech.se": {
+    "h2": "5 of 11 metrics are open to you.",
+    "native_open": 5,
+    "effective_open": 5,
+    "locked": [
+     "CLV",
+     "Bookings",
+     "Renewals",
+     "Pipeline",
+     "Pricing",
+     "Win/loss"
+    ],
+    "demo": null,
+    "grid": 0,
+    "words": false
+   }
+  },
+  "customer_room": {
+   "health": {
+    "health": "Account healthOverview scoreInternal only: not shown to a customer.",
+    "score": false
+   },
+   "leak": {
+    "leaks": [],
+    "bad": false
+   }
+  },
+  "storage_blocked": {
+   "store": "memory",
+   "note": [
+    "Prototype \u00b7 kept for this session only (browser storage unavailable), not delivered"
+   ],
+   "memory_entries": 1
+  },
+  "geometry": {
+   "1440": {
+    "panel": {
+     "hscroll": false,
+     "bad": []
+    },
+    "dialog": {
+     "hscroll": false,
+     "bad": []
+    },
+    "box": [
+     460,
+     274,
+     980,
+     726
+    ],
+    "dur": "0.2s, 0.24s"
+   },
+   "1280": {
+    "panel": {
+     "hscroll": false,
+     "bad": []
+    },
+    "dialog": {
+     "hscroll": false,
+     "bad": []
+    },
+    "box": [
+     380,
+     224,
+     900,
+     676
+    ],
+    "dur": "0.2s, 0.24s"
+   },
+   "390": {
+    "panel": {
+     "hscroll": false,
+     "bad": []
+    },
+    "dialog": {
+     "hscroll": false,
+     "bad": []
+    },
+    "box": [
+     16,
+     200,
+     374,
+     644
+    ],
+    "dur": "0s"
+   }
+  },
+  "prod_md5": "351eb5abaaa218d867ed8de6a7561f1b",
+  "release": "20261207T101526Z-standalone-presentation-checkpoint",
+  "release_html_md5": "351eb5abaaa218d867ed8de6a7561f1b"
+ },
+ "skipped": [
+  "83/70 account and role sweep (out of scope)",
+  "P-010 / P-008 accounts",
+  "video/frame strip",
+  "PROD verify (PROD frozen, unchanged)"
+ ],
+ "result": "pass"
+}

@@ -1,0 +1,29 @@
+{
+  "video": "out/media/present-tooltip-hover-repair.webm",
+  "duration_seconds": 5.011119000031613,
+  "labelled_pointer_overlay": true,
+  "states": [
+    {
+      "open": true,
+      "trigger": "pointer",
+      "pending": false,
+      "slide": "cp",
+      "name": "Install base health"
+    },
+    {
+      "open": false,
+      "trigger": "pointer",
+      "pending": false,
+      "slide": null,
+      "name": null
+    },
+    {
+      "open": true,
+      "trigger": "pointer",
+      "pending": false,
+      "slide": "lc",
+      "name": "FY32"
+    }
+  ],
+  "setup_trimmed": true
+}

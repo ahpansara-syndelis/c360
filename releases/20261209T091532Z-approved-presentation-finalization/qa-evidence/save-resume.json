@@ -1,0 +1,735 @@
+{
+ "scope": "Focused DEV check of Save and reuse; isolated contexts; synthetic names. Not an 83/70 sweep.",
+ "findings": [],
+ "errors": [],
+ "checks": {
+  "welcome_empty": {
+   "bad": [],
+   "chooser": 0,
+   "cards": 0,
+   "open": 0,
+   "create": 1,
+   "text": "Create presentation\nEnter\n\nNo saved presentations yet. Save one from Metrics or the presentation bar and it opens from here next time.\nSaved in this browser"
+  },
+  "metrics_new": {
+   "step": "content",
+   "n": 17,
+   "save": {
+    "k": "new",
+    "t": "Save presentation",
+    "dis": false,
+    "n": 1
+   },
+   "psav": {
+    "k": "new",
+    "id": null,
+    "name": null,
+    "held": [],
+    "mem": []
+   },
+   "mine": 0
+  },
+  "metrics_geo_1440": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    165
+   ],
+   "rail": [
+    97,
+    103,
+    1246,
+    49
+   ],
+   "q": [
+    97,
+    166,
+    1246,
+    66
+   ],
+   "main": [
+    61,
+    252,
+    1318,
+    553
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1105,
+    817,
+    250,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "save": [
+    916,
+    818,
+    176,
+    48
+   ]
+  },
+  "dock_fit_1440": {
+   "bad": [],
+   "deck": 615,
+   "save": 176,
+   "title": true
+  },
+  "first_dialog": {
+   "v": "Quarterly business review",
+   "t": "Quarterly business review",
+   "go": "Save",
+   "copy": false,
+   "focus": "psav-name",
+   "dl": 1
+  },
+  "first_save": {
+   "rec": [
+    {
+     "id": "prmxftddeck0",
+     "name": "Synthetic QA review",
+     "depth": "full",
+     "n": 17,
+     "pick": [
+      "bk",
+      "cp",
+      "fleet",
+      "lc",
+      "pipe",
+      "rn",
+      "svc",
+      "wl"
+     ],
+     "role": "sales.dm",
+     "aud": "internal",
+     "upd": 1796801752596
+    }
+   ],
+   "save": {
+    "k": "saved",
+    "t": "Saved",
+    "dis": false,
+    "n": 1
+   },
+   "psav": {
+    "k": "saved",
+    "id": "prmxftddeck0",
+    "name": "Synthetic QA review",
+    "held": [],
+    "mem": []
+   },
+   "toast": "Saved: Synthetic QA review \u00b7 on the welcome, under Your presentations",
+   "step": "content",
+   "mode": "flow",
+   "focus": "psav-save"
+  },
+  "update_metric": {
+   "rec": [
+    {
+     "id": "prmxftddeck0",
+     "name": "Synthetic QA review",
+     "depth": "full",
+     "n": 16,
+     "pick": [
+      "bk",
+      "cp",
+      "fleet",
+      "lc",
+      "pipe",
+      "rn",
+      "svc"
+     ],
+     "role": "sales.dm",
+     "aud": "internal",
+     "upd": 1796801753496
+    }
+   ],
+   "save": {
+    "k": "saved",
+    "t": "Saved",
+    "dis": false,
+    "n": 1
+   },
+   "layer": null,
+   "toast": "Updated: Synthetic QA review \u00b7 on the welcome, under Your presentations"
+  },
+  "update_depth": {
+   "rec": [
+    {
+     "id": "prmxftddeck0",
+     "name": "Synthetic QA review",
+     "depth": "brief",
+     "n": 9,
+     "pick": [
+      "bk",
+      "cp",
+      "fleet",
+      "lc",
+      "pipe",
+      "rn",
+      "svc"
+     ],
+     "role": "sales.dm",
+     "aud": "internal",
+     "upd": 1796801755612
+    }
+   ],
+   "save": {
+    "k": "saved",
+    "t": "Saved",
+    "dis": false,
+    "n": 1
+   },
+   "layer": null
+  },
+  "stage_update": {
+   "rec": [
+    {
+     "id": "prmxftddeck0",
+     "name": "Synthetic QA review",
+     "depth": "full",
+     "n": 17,
+     "pick": [
+      "bk",
+      "cp",
+      "fleet",
+      "lc",
+      "pipe",
+      "rn",
+      "svc",
+      "wl"
+     ],
+     "role": "sales.dm",
+     "aud": "internal",
+     "upd": 1796801759778
+    }
+   ],
+   "hsave": {
+    "k": "saved",
+    "t": "Saved",
+    "n": 1
+   },
+   "layer": null,
+   "toast": "Updated: Synthetic QA review \u00b7 on the welcome, under Your presentations",
+   "focus": "prs-hsave"
+  },
+  "stage_dialog": {
+   "type": "save",
+   "go": "Update",
+   "dis": true,
+   "asNew": true,
+   "svs": "Saved today, 13:05. It opens from Your presentations on the welcome.",
+   "name": "Synthetic QA review"
+  },
+  "saved_hover_bg": "rgb(226, 240, 236)",
+  "representatives": {
+   "notes": true,
+   "hsave_in_notes": true,
+   "alerts": true,
+   "alerts_off": true,
+   "comments_mode": [
+    "pcx-dock",
+    "pcx-sw-m",
+    "pcx-sw-s"
+   ],
+   "mode": "stage",
+   "records": 1
+  },
+  "fullscreen": {
+   "on": true,
+   "visible": true,
+   "dialog": "save",
+   "records": 1
+  },
+  "welcome_saved": {
+   "bad": [],
+   "chooser": 0,
+   "cards": 1,
+   "open": 1,
+   "create": 0,
+   "text": "YOUR PRESENTATIONS\nSaved in this browser\nSynthetic QA review\nFull \u00b7 17 slides\nSaved today, 13:05\nEdit setup\nOpen presentation\n+\nNew presentation"
+  },
+  "resume_open": {
+   "savedId": "prmxftddeck0",
+   "n": 17,
+   "depth": "full",
+   "hsave": {
+    "k": "saved",
+    "t": "Saved",
+    "n": 1
+   },
+   "role": "sales.dm"
+  },
+  "back_from_saved": "saved",
+  "resume_edit": {
+   "savedId": "prmxftddeck0",
+   "step": "content",
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "save": {
+    "k": "saved",
+    "t": "Saved",
+    "dis": false,
+    "n": 1
+   },
+   "n": 17
+  },
+  "continue_note": null,
+  "seed": {
+   "other": "sales.ae",
+   "current": "sales.dm"
+  },
+  "welcome_legacy": {
+   "bad": [],
+   "chooser": 0,
+   "cards": 1,
+   "open": 1,
+   "create": 0,
+   "text": "YOUR PRESENTATIONS\nSaved in this browser\nSynthetic QA legacy\nFull\nSaved today, 13:06\n3 metrics outside your access stay out\nEdit setup\nOpen presentation\n+\nNew presentation\nAll saved \u00b7 2"
+  },
+  "legacy_open": {
+   "role": "sales.dm",
+   "n": 17,
+   "seq": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "psav": {
+    "k": "saved",
+    "id": "prqaA",
+    "name": "Synthetic QA legacy",
+    "held": [
+     "ltv",
+     "pr",
+     "rel"
+    ],
+    "mem": []
+   },
+   "hsave": {
+    "k": "saved",
+    "t": "Saved",
+    "n": 1
+   }
+  },
+  "legacy_metrics": {
+   "checked": [
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Win/loss",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Service"
+   ],
+   "tiles": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "ch-svc",
+    "svc",
+    "close"
+   ]
+  },
+  "legacy_update": {
+   "id": "prqaA",
+   "name": "Synthetic QA legacy",
+   "depth": "full",
+   "n": 16,
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "ltv",
+    "pipe",
+    "pr",
+    "rel",
+    "rn",
+    "svc"
+   ],
+   "role": "sales.dm",
+   "aud": "internal",
+   "upd": 1796801786664
+  },
+  "other_role_open": {
+   "role": "sales.dm",
+   "n": 17,
+   "psav": {
+    "k": "saved",
+    "id": "prqaB",
+    "name": "Synthetic QA other role",
+    "held": [
+     "ltv",
+     "pr",
+     "rel"
+    ],
+    "mem": []
+   }
+  },
+  "other_role_note": "Saved as Sales \u00b7 Account executive: opens with your current access \u00b7 3 metrics outside your access stay out",
+  "storage_blocked": {
+   "welcome_note": true,
+   "dialog_note": "This browser is not storing presentations: a save lasts only until this page closes.",
+   "save": {
+    "k": "memory",
+    "t": "Not stored",
+    "dis": false,
+    "n": 1
+   },
+   "psav": {
+    "k": "memory",
+    "id": "prmxftebjlr1",
+    "name": "Quarterly business review",
+    "held": [],
+    "mem": [
+     "prmxftebjlr1"
+    ]
+   },
+   "toast": "Not stored: Quarterly business review \u00b7 this browser keeps nothing, so for this page only",
+   "hsave": {
+    "k": "memory",
+    "t": "Not stored",
+    "n": 1
+   },
+   "after_reload": {
+    "mine": 0,
+    "cards": 0
+   }
+  },
+  "storage_quota": {
+   "welcome_note": true,
+   "dialog_note": "This browser is not storing presentations: a save lasts only until this page closes.",
+   "save": {
+    "k": "memory",
+    "t": "Not stored",
+    "dis": false,
+    "n": 1
+   },
+   "psav": {
+    "k": "memory",
+    "id": "prmxftejzi9g",
+    "name": "Quarterly business review",
+    "held": [],
+    "mem": [
+     "prmxftejzi9g"
+    ]
+   },
+   "toast": "Not stored: Quarterly business review \u00b7 this browser keeps nothing, so for this page only",
+   "hsave": {
+    "k": "memory",
+    "t": "Not stored",
+    "n": 1
+   },
+   "after_reload": {
+    "mine": 0,
+    "cards": 0
+   }
+  },
+  "viewports": {
+   "1440x900": {
+    "welcome_empty": [],
+    "dock": {
+     "bad": [],
+     "deck": 615,
+     "save": 176,
+     "title": true
+    },
+    "geo": {
+     "win": [
+      60,
+      86,
+      1320,
+      792
+     ],
+     "head": [
+      61,
+      87,
+      1318,
+      165
+     ],
+     "rail": [
+      97,
+      103,
+      1246,
+      49
+     ],
+     "q": [
+      97,
+      166,
+      1246,
+      66
+     ],
+     "main": [
+      61,
+      252,
+      1318,
+      553
+     ],
+     "dock": [
+      61,
+      805,
+      1318,
+      72
+     ],
+     "nx": [
+      1105,
+      817,
+      250,
+      48
+     ],
+     "bk": [
+      135,
+      822,
+      110,
+      40
+     ],
+     "save": [
+      916,
+      818,
+      176,
+      48
+     ]
+    },
+    "header_same": true,
+    "deck_vs_base": [
+     615,
+     579,
+     true,
+     true
+    ],
+    "dlg_fit": true,
+    "welcome_saved": [],
+    "scan": []
+   },
+   "1280x800": {
+    "welcome_empty": [],
+    "dock": {
+     "bad": [],
+     "deck": 511,
+     "save": 176,
+     "title": false
+    },
+    "geo": {
+     "win": [
+      32,
+      86,
+      1216,
+      692
+     ],
+     "head": [
+      33,
+      87,
+      1214,
+      165
+     ],
+     "rail": [
+      69,
+      103,
+      1142,
+      49
+     ],
+     "q": [
+      69,
+      166,
+      1142,
+      66
+     ],
+     "main": [
+      33,
+      252,
+      1214,
+      453
+     ],
+     "dock": [
+      33,
+      705,
+      1214,
+      72
+     ],
+     "nx": [
+      973,
+      717,
+      250,
+      48
+     ],
+     "bk": [
+      107,
+      722,
+      110,
+      40
+     ],
+     "save": [
+      784,
+      718,
+      176,
+      48
+     ]
+    },
+    "header_same": true,
+    "deck_vs_base": [
+     511,
+     475,
+     false,
+     false
+    ],
+    "dlg_fit": true,
+    "welcome_saved": [],
+    "scan": []
+   },
+   "390x800": {
+    "welcome_empty": [],
+    "dock": {
+     "bad": [],
+     "deck": 0,
+     "save": 48,
+     "title": false
+    },
+    "geo": {
+     "win": [
+      8,
+      76,
+      374,
+      716
+     ],
+     "head": [
+      9,
+      77,
+      372,
+      176
+     ],
+     "rail": [
+      25,
+      89,
+      340,
+      39
+     ],
+     "q": [
+      25,
+      140,
+      340,
+      97
+     ],
+     "main": [
+      9,
+      253,
+      372,
+      474
+     ],
+     "dock": [
+      9,
+      727,
+      372,
+      64
+     ],
+     "nx": [
+      197,
+      735,
+      163,
+      48
+     ],
+     "bk": [
+      71,
+      740,
+      29,
+      40
+     ],
+     "save": [
+      110,
+      736,
+      48,
+      48
+     ]
+    },
+    "header_same": true,
+    "deck_vs_base": [
+     0,
+     0,
+     false,
+     null
+    ],
+    "dlg_fit": true,
+    "welcome_saved": [],
+    "scan": []
+   }
+  },
+  "reduced": {
+   "root": true,
+   "save": "0s"
+  }
+ },
+ "skipped": [
+  "83/70 sweep",
+  "P-010/P-008 accounts",
+  "portfolio/territory save-resume round trip (scope restore is native prsApplyPres)",
+  "PROD verify",
+  "video"
+ ],
+ "dev_md5": "0f0bcb447c654a026af03557319298d9",
+ "scan_a": [],
+ "scan_b": [],
+ "prod": {
+  "present-prod.html": "351eb5abaaa218d867ed8de6a7561f1b"
+ }
+}

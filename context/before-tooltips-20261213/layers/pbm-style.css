@@ -1,0 +1,8 @@
+/* Brand mesh motion (local candidate). Only while a mesh builds: cells are opaque inside one group at the cells' own .78, so a
+   travelling cell never shows a brighter overlap with a settled neighbour. At rest the class is gone and the master's own
+   per-cell fill-opacity applies again (identical pixels: settled cells do not overlap). */
+.dk2-mesh.pbm-build .dk2-cell { fill-opacity:1; }
+.dk2-mesh.pbm-build .dk2-mesh-svg > g { opacity:.78; }
+/* Never leave the old settled mesh over the new cell build, including divider-height transitions. */
+.prs-slide.dk2-out .dk2-mesh,
+.prs-slide.dk2-out .dk2-mesh * { visibility:hidden !important; }

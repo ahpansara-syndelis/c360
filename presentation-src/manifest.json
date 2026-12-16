@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-07T09:42:14+00:00",
+  "seed_page": "out/present-welcome.html",
+  "seed_md5": "08dcd0b184181ae4b598042174ba8feb",
+  "base_template_sha256": "95b2d342e95650b32a5e1f030bfe06bc46c1ee8d27a0e6f0715d80a92575bb82",
+  "native_app_sha256": "f4195fb78321fde8ffad268e2d9a162975e73dc2e4fbadfc07ee77c27c2eb293",
+  "slots": [
+    {
+      "id": "present-data-bootstrap",
+      "tag": "script",
+      "file": "presentation-src/layers/present-data-bootstrap.js",
+      "marker": "<!--PRESENT_SOURCE:present-data-bootstrap-->",
+      "generated": "embedded-workbook"
+    },
+    {
+      "id": "pdc-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pdc-style.css",
+      "marker": "<!--PRESENT_SOURCE:pdc-style-->",
+      "initial_sha256": "13dfdb505a8b7b1abdbb5a0660f5aeac53fa2cedf53b4ef6f2869ea95cc787c0"
+    },
+    {
+      "id": "pbm-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pbm-style.css",
+      "marker": "<!--PRESENT_SOURCE:pbm-style-->",
+      "initial_sha256": "1f2a94584e331d361ccafa67403f417666b664d3c7b913a61181ffd863a23062"
+    },
+    {
+      "id": "pcfg-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pcfg-style.css",
+      "marker": "<!--PRESENT_SOURCE:pcfg-style-->",
+      "initial_sha256": "43033da50edcacc5b41575d343861e4aa6fef6ddf8b84f5adac03e63b7f06e72"
+    },
+    {
+      "id": "pcfr-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pcfr-style.css",
+      "marker": "<!--PRESENT_SOURCE:pcfr-style-->",
+      "initial_sha256": "5e12f4639a8d99011e8012dd3ebe536ca57570da8faf1bbc8c93e0694e8bccf4"
+    },
+    {
+      "id": "pwlc-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pwlc-style.css",
+      "marker": "<!--PRESENT_SOURCE:pwlc-style-->",
+      "initial_sha256": "2860faeb07b58d2d7ffa192c503e7bd723a805b31fff929ad4bbced46b8e260c"
+    },
+    {
+      "id": "studio-hero-style",
+      "tag": "style",
+      "file": "presentation-src/layers/studio-hero-style.css",
+      "marker": "<!--PRESENT_SOURCE:studio-hero-style-->",
+      "initial_sha256": "83ebe67a438560f884803fad2b86f95d74e067680fd6404b857e175138991845"
+    },
+    {
+      "id": "bpx-style",
+      "tag": "style",
+      "file": "presentation-src/layers/bpx-style.css",
+      "marker": "<!--PRESENT_SOURCE:bpx-style-->",
+      "initial_sha256": "e5a0258b82b9b24de9fb18fc3e7cd90a6b3179553a994f9431630fb96b1462b0"
+    },
+    {
+      "id": "ebx-assets",
+      "tag": "script",
+      "file": "presentation-src/layers/ebx-assets.js",
+      "marker": "<!--PRESENT_SOURCE:ebx-assets-->",
+      "initial_sha256": "dee5271a02b86da9d8e1d88d7805df46dfea5e1c96e6f6de07fb7d48a3bf58e4"
+    },
+    {
+      "id": "mx2-assets",
+      "tag": "script",
+      "file": "presentation-src/layers/mx2-assets.js",
+      "marker": "<!--PRESENT_SOURCE:mx2-assets-->",
+      "initial_sha256": "ac572ad56d815a41f482b1799a86e2216586c47cee948bb95a7678c56d84318a"
+    },
+    {
+      "id": "bpx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/bpx-script.js",
+      "marker": "<!--PRESENT_SOURCE:bpx-script-->",
+      "initial_sha256": "4d1c918df1b25e4f737e2667de6f345324abe396ae82f0b36b68f1268d77bba5"
+    },
+    {
+      "id": "ebx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/ebx-script.js",
+      "marker": "<!--PRESENT_SOURCE:ebx-script-->",
+      "initial_sha256": "733fc85b2dcfc192d279b3d5c9e20b530dca96881b9f07b8b882284458f3ce39"
+    },
+    {
+      "id": "slx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/slx-script.js",
+      "marker": "<!--PRESENT_SOURCE:slx-script-->",
+      "initial_sha256": "1963116ff0d77bc2aa688d113a22687be48457d3cc6ed1e55c536eecabbd9a5f"
+    },
+    {
+      "id": "blx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/blx-script.js",
+      "marker": "<!--PRESENT_SOURCE:blx-script-->",
+      "initial_sha256": "fd0e05640f25cccb795e466edfedd6b33667bfefe71f485517dde0b45e4c1d21"
+    },
+    {
+      "id": "tnx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/tnx-script.js",
+      "marker": "<!--PRESENT_SOURCE:tnx-script-->",
+      "initial_sha256": "ee2e3845a3299cce596209995d89c907429d9a322f48a7a1712ecfc92509f3d2"
+    },
+    {
+      "id": "pnx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pnx-script.js",
+      "marker": "<!--PRESENT_SOURCE:pnx-script-->",
+      "initial_sha256": "9b76a1c365016a77d14b7ed8af7447ac9aad3d701539eb3705c715ef9b96f336"
+    },
+    {
+      "id": "skx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/skx-script.js",
+      "marker": "<!--PRESENT_SOURCE:skx-script-->",
+      "initial_sha256": "60305c79d411bf94ba426dde6ea20a9cd2dd945b8fc184c736c48723e0a1d64e"
+    },
+    {
+      "id": "crx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/crx-script.js",
+      "marker": "<!--PRESENT_SOURCE:crx-script-->",
+      "initial_sha256": "b4867c02dca7cbaf7716511095310d9bb7ce6a495a71cf016f4b70489688ef5e"
+    },
+    {
+      "id": "tlx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/tlx-script.js",
+      "marker": "<!--PRESENT_SOURCE:tlx-script-->",
+      "initial_sha256": "8331837c2112708210903e779ab230dff5261660f4eec6a01e3a575ae2e6be2f"
+    },
+    {
+      "id": "clm-script",
+      "tag": "script",
+      "file": "presentation-src/layers/clm-script.js",
+      "marker": "<!--PRESENT_SOURCE:clm-script-->",
+      "initial_sha256": "666e3987a99d40b1ff6dfbbf8d87e09b3c80a1c34b68af08dc31f6f3cce10aa7"
+    },
+    {
+      "id": "mx2-script",
+      "tag": "script",
+      "file": "presentation-src/layers/mx2-script.js",
+      "marker": "<!--PRESENT_SOURCE:mx2-script-->",
+      "initial_sha256": "60562c082f30ac1f799eac127cebda708f8a8d3c2681f9b99f50887a2f1ee7f5"
+    },
+    {
+      "id": "pcx-style",
+      "tag": "style",
+      "file": "presentation-src/layers/pcx-style.css",
+      "marker": "<!--PRESENT_SOURCE:pcx-style-->",
+      "initial_sha256": "fc689bbae4986e822d6bd3cbf7441c01dd9cf90db465316b8b6d683b1ddafeda"
+    },
+    {
+      "id": "pcx-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pcx-script.js",
+      "marker": "<!--PRESENT_SOURCE:pcx-script-->",
+      "initial_sha256": "24875d8c8bcce7005a764d402ad76c5b247c4aa35dbd766bb086eab647d73a7d"
+    },
+    {
+      "id": "dk2-style",
+      "tag": "style",
+      "file": "presentation-src/layers/dk2-style.css",
+      "marker": "<!--PRESENT_SOURCE:dk2-style-->",
+      "initial_sha256": "80159b74359bc11d7a3d9b83fc0ec930f16a066e2f2770a68210ed2db70d4f03"
+    },
+    {
+      "id": "dk2a-style",
+      "tag": "style",
+      "file": "presentation-src/layers/dk2a-style.css",
+      "marker": "<!--PRESENT_SOURCE:dk2a-style-->",
+      "initial_sha256": "262edaa6bde3edf8237ccae276aeb4b99333650768a41d6a8cdd9105b20fc47b"
+    },
+    {
+      "id": "dk2b-style",
+      "tag": "style",
+      "file": "presentation-src/layers/dk2b-style.css",
+      "marker": "<!--PRESENT_SOURCE:dk2b-style-->",
+      "initial_sha256": "07a9a21cd691e2d151af81577b30f4af39c5b77525823182f0d5641d867ea72f"
+    },
+    {
+      "id": "dk2-assets",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2-assets.js",
+      "marker": "<!--PRESENT_SOURCE:dk2-assets-->",
+      "initial_sha256": "b0e54a18f8182658edd50affeff561be5a2264c02fa69e39f0c3704199bf9c31"
+    },
+    {
+      "id": "dk2-adapters",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2-adapters.js",
+      "marker": "<!--PRESENT_SOURCE:dk2-adapters-->",
+      "initial_sha256": "eae45b8b02fe28db3a1873325cf8cb7f36ada445d24cbfbc95163b785f44b4e5"
+    },
+    {
+      "id": "dk2-story",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2-story.js",
+      "marker": "<!--PRESENT_SOURCE:dk2-story-->",
+      "initial_sha256": "0a4120d5f94d3c019f8236bbe84e7588c859dcf803c8138c47c8c8ec621b5b5d"
+    },
+    {
+      "id": "dk2-master",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2-master.js",
+      "marker": "<!--PRESENT_SOURCE:dk2-master-->",
+      "initial_sha256": "0cbfcc1e620c09bf2389a0467777930b8cce8c8e8c526c63814e8e0eac427db1"
+    },
+    {
+      "id": "dk2a-script",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2a-script.js",
+      "marker": "<!--PRESENT_SOURCE:dk2a-script-->",
+      "initial_sha256": "9e4ccbbd728ab43ca454512cf0ca5fd3c50f79e6bbe3771b35da51d95a22314e"
+    },
+    {
+      "id": "dk2b-brief",
+      "tag": "script",
+      "file": "presentation-src/layers/dk2b-brief.js",
+      "marker": "<!--PRESENT_SOURCE:dk2b-brief-->",
+      "initial_sha256": "3647db3eed347435e2aa25e2124666f0f1789ebd097b7a97b49077ae162e0f47"
+    },
+    {
+      "id": "pbm-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pbm-script.js",
+      "marker": "<!--PRESENT_SOURCE:pbm-script-->",
+      "initial_sha256": "39219bbfc7fdacf1e4e3d9da4890205fdb8450d6e194d5db264c715c41084642"
+    },
+    {
+      "id": "pdc-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pdc-script.js",
+      "marker": "<!--PRESENT_SOURCE:pdc-script-->",
+      "initial_sha256": "42afb1cf0f2dd02b4b06f2b84d6d8255d71d702c81172963b7a92f6725dc9d2e"
+    },
+    {
+      "id": "pcfg-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pcfg-script.js",
+      "marker": "<!--PRESENT_SOURCE:pcfg-script-->",
+      "initial_sha256": "8f49b0c0185a716a2e386790dbfcc6042221dfba102e892868b24a8c9f9824c1"
+    },
+    {
+      "id": "pcfr-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pcfr-script.js",
+      "marker": "<!--PRESENT_SOURCE:pcfr-script-->",
+      "initial_sha256": "80eb28ebbee37470bcbf14a21446474292e82002e5635803cfdfce0e7d106454"
+    },
+    {
+      "id": "pwlc-script",
+      "tag": "script",
+      "file": "presentation-src/layers/pwlc-script.js",
+      "marker": "<!--PRESENT_SOURCE:pwlc-script-->",
+      "initial_sha256": "fd1b63a793a097b1e1ff244f38991efbeb4318b2157bc039f6f2469e984e3b15"
+    }
+  ],
+  "support_files": [
+    "presentation-src/assets/c360-registers.xlsx",
+    "presentation-src/legacy-present/source-round5/build.py",
+    "presentation-src/legacy-present/base/build.py",
+    "presentation-src/legacy-present/source-round5/r5_pm_ui.js",
+    "presentation-src/legacy-present/base/r5_pm_ui.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_access.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_access.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_scope.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_scope.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_depth.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_depth.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_metrics.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_metrics.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_morph.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_morph.js",
+    "presentation-src/legacy-present/source-round5/r5_pm_slides.css",
+    "presentation-src/legacy-present/source-round5/r5_pm_slides.js",
+    "presentation-src/legacy-present/changes.patch",
+    "presentation-src/reference-native/REFERENCE.md",
+    "presentation-src/reference-native/r5_pm.js",
+    "presentation-src/reference-native/r5_pm.css",
+    "presentation-src/reference-native/r5_pm_ex.js",
+    "presentation-src/reference-native/r5_pm_ch.js",
+    "presentation-src/reference-native/r5_pm_ch.css",
+    "presentation-src/reference-native/r5_pm_pf.js",
+    "presentation-src/reference-native/r5_pm_ui.js",
+    "presentation-src/reference-native/r5_pm_fl.js",
+    "presentation-src/reference-native/r5_pm_fl.css",
+    "presentation-src/reference-native/r5_pm_st.js",
+    "presentation-src/reference-native/r5_pm_wz.js",
+    "presentation-src/reference-native/r5_pm_wz.css",
+    "presentation-src/reference-native/r5_pm_sv.js",
+    "presentation-src/reference-native/r5_pm_sv.css",
+    "presentation-src/reference-native/r5_pm_nv.js",
+    "presentation-src/reference-native/r5_pm_nv.css",
+    "presentation-src/reference-native/r5_pm_wc.js",
+    "presentation-src/reference-native/r5_pm_wc.css",
+    "presentation-src/reference-native/r5_pm_pt.js",
+    "presentation-src/reference-native/r5_pm_pt.css",
+    "presentation-src/reference-native/r5_pm_al.js",
+    "presentation-src/reference-native/r5_pm_al.css"
+  ],
+  "legacy_changed_files": [
+    "build.py",
+    "r5_pm_ui.js",
+    "r5_pm_access.css",
+    "r5_pm_access.js",
+    "r5_pm_scope.css",
+    "r5_pm_scope.js",
+    "r5_pm_depth.css",
+    "r5_pm_depth.js",
+    "r5_pm_metrics.css",
+    "r5_pm_metrics.js",
+    "r5_pm_morph.css",
+    "r5_pm_morph.js",
+    "r5_pm_slides.css",
+    "r5_pm_slides.js"
+  ],
+  "fixture": {
+    "accounts": 70,
+    "real_account_markers": 0,
+    "fixture": "fictional customer-360 register"
+  },
+  "scope": "Present-only source slots; page.template is the old prototype host, not a replacement production app",
+  "pending_decisions": [],
+  "decisions_dev_pending_promotion": [
+    "2026-12-09: domain palette A · Balanced final (B/C, selector and ?palette= retired); What moved (since) out of every deck; floating local review bar not rendered. DEV only, pending parent promotion."
+  ]
+}

@@ -1,0 +1,2792 @@
+{
+  "dev": {
+    "md5": "5deaf73bf9a8384eaae693722f4d1469",
+    "sha256": "4a22bfbb357e050b5d49b0decdb7d178c66689e310bacd0cbbff41f4f6869ce7",
+    "bytes": 15267239
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "full",
+      "count": 19,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nAccount review \u00b7 FY27 Q3\n\nKentworth Biosciences\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n4 sub-accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe company and the account\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n04\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n08\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n12\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n17\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 19",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 26,
+          "tooltipDetails": 26,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nOverview\nOur relationship footprint\nKentworth Biosciences is a $43.0B healthcare business, growing 16% a year.\n\nEverpure share \u00b7 $75.6M a year of their storage spend\n\n42%\n\nEverpure 42%\nStorage spend $178.1M\n\nWith Everpure since\n\nJul 2018\n\n8 years\n\nStorage spend\n\n$178.1M\n\n11 data centres \u00b7 56% owned\n\nStrategic\n\nTier 1 \u00b7 G2000\n\nProviders\n\n4 sub-accounts\n\nEMEA, APJ, Public Sector\n\nMiddle East, ASEAN, Defence\n\nAccount team\n\nYuki Novak\n\nSE Meredith Weatherall \u00b7 CSM Callum Orozco\n\nAccount health\n\n55 / 100\n\nahead of 21% of accounts\n\nThe company \u00b7 D&B firmographics \u00b7 confidence medium\n\nRevenue\n$43.0B\n+16% a year\nIT spend\n$1.3B\n3.0% of revenue \u00b7 sector 4.1%\nEmployees\n112,106\nin 29 countries\nHeadquarters\nDenver\nPrivate \u00b7 year ends 30 September\nData centres\nHybrid, consolidating\n11 data centres\nCloud\nCloud-native\n12% in cloud \u00b7 Google Cloud\n\nTheir priorities\n\nConsolidate clinical systems onto a single platform by 2028\nCut diagnostic turnaround times through imaging modernisation\nMeet retention obligations without growing the estate\n\nRisks they name\n\nRegulatory change\nData sovereignty\nCyber and resilience\nTalent\nEverpure\nPowered by D&A\nSource \u00b7 D&B firmographics (confidence medium) \u00b7 Accounts and team registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company \u203a Company profile; the accounts and team registers for Kentworth Biosciences\n02 / 19",
+          "first": {
+            "id": "ov",
+            "jobs": 35,
+            "figures": [
+              "42%",
+              "Tier 1 \u00b7 G2000",
+              "EMEA, APJ, Public Sector",
+              "Yuki Novak",
+              "55 / 100"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "health",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nOverview\nAccount health\nAccount health is 55, down from 73 in Feb 2025, and sits at the 21st percentile of 48 accounts.\n\nAccount health \u00b7 of 100\n\n55\n\n22 checks \u00b7 10 fail\n\nA year ago\n59\nAug 2025\nFeb 2025\n73\n18 months back, the start of the history\n\nSix dimensions, each the share of its checks that pass; the score is their composite.\n\nFinancial\n\n100\n\n3 checks pass\n\nCommercial\n\n75\n\n1 of 4 checks fail\n\nAdoption\n\n25\n\n3 of 4 checks fail\n\nService\n\n25\n\n3 of 4 checks fail\n\nExperience\n\n33\n\n2 of 3 checks fail\n\nRelationship\n\n75\n\n1 of 4 checks fail\n\nWhere it sits among the book\n\n70 and over\n55 to 69\nunder 55\nKentworth Biosciences \u00b7 55\n0\n25\n50\n75\n100\n\nAgainst the book\n\nPercentile10 of 48 accounts score lower\n21st\nChecks failingacross the six dimensions\n10 of 22\nEverpure\nPowered by D&A\nSource \u00b7 Account health, the Overview\u2019s own model\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Overview \u203a Account health for Kentworth Biosciences\n03 / 19",
+          "first": {
+            "id": "health",
+            "jobs": 80,
+            "figures": [
+              "55",
+              "100",
+              "75",
+              "25",
+              "25",
+              "33",
+              "75"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\n\n02\n\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\n$55.2M booked in the last 12 months, $9.1M of renewals due in the next 12 and a modelled lifetime value of $550.5M.\n\nCLV$550.5M modelled lifetime value, net of cost\nSlide 05\nBookings$55.2M net bookings, last 12 months\nSlide 06\nRenewals$9.1M renewals due in the next 12 months\nSlide 07\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 19",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ltv",
+          "kind": "metric",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 36,
+          "tooltipDetails": 36,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nLifetime value\nModelled lifetime value, with revenue composition and the costs beneath it.\n\nModelled lifetime value \u00b7 net of cost\n\n$550.5M\n\nCosts are modelled, not booked\n\nModel revenue composition\n\n$614.3M\n$342.3M\n$266.7M\nRealised\nContracted\nExpected\n\nModel revenue\n\n$1.22B\n\nRealised, contracted and expected\n\nAccount rank\n\n1 of 49\n\nNative model \u00b7 operating accounts\n\nPaid back\n\nFY19\n\nthe year cumulative net turned positive\n\nRenewal rate, modelled\n\n93%\n\nModelled support retention\n\nWin rate\n\n52%\n\n27 decided deals\n\nNet share\n\n45%\n\nOf modelled lifetime revenue\n\nModel gross margin\n\n68%\n\nModel input \u00b7 not booked margin\n\nRevenue less modelled costs \u00b7 one $ scale\n\n$1.22B\n\nModel revenue\n\n$391.5M\n\nCost to deliver\n32%\n\n$9.1M\n\nCost to win\n<1%\n\n$174.3M\n\nCost to keep\n14%\n\n$97.9M\n\nOverhead\n8%\n\n$550.5M\n\nNet\n\nModel inputs \u00b7 acquisition 30% \u00b7 retention 2.5%\nModel periods \u00b7 contract terms and remaining useful life; retention cost through FY31\n\nEverpure\nPowered by D&A\nSource \u00b7 Overview lifetime value, a model: rates are inputs, not register data\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a CLV for Kentworth Biosciences\n05 / 19",
+          "first": {
+            "id": "ltv",
+            "jobs": 41,
+            "figures": [
+              "$550.5M",
+              "FY19",
+              "93%",
+              "52%",
+              "45%",
+              "68%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "bk",
+          "kind": "adopt",
+          "master": true,
+          "children": 8,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 392,
+          "tooltipDetails": 392,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nBookings\nEvery quarter on record, with what they buy and how big a booking is below.\n\nWhat do they buy?\n\nNet bookings by product family \u00b7 the last 12 months against the 12 before\n\nLast 12 months\n12 months before\nChange\nFlashArray//X\n$24.1M\n$11.5M\n+$12.6M\nFlashBlade//S\n$18.3M\n$969K\n+$17.3M\nFlashArray//XL\n$7.5M\n$11.9M\n\u2212$4.4M\nFlashBlade//E\n$4.3M\n$518K\n+$3.8M\nCloud Block Store\n$973K\nNone\n+$973K\n\nHow big is a booking?\n\nEach of the 334 bookings in the last 36 months \u00b7 net value, log scale\n\nExpansion\n276\nRenewal\n57\nNew to product\n1\n$50K\n$100K\n$250K\n$500K\n$1M\n\nBookings on record \u00b7 since May 2023\n\n$138.1M\n\n410 bookings \u00b7 customer since Jul 2018\n\nBy fiscal quarter \u00b7 every booking on record\n\nNo bookings \u00b7 5 quarters\nNone\n$20.3M\nQ2\nFY24\n$20.0M\nQ3\n$17.9M\nQ4\nQ1\nFY25\nQ2\nQ3\nQ4\nQ1\nFY26\n$21.3M\nQ2\n$19.6M\nQ3\nQ4\n$17.5M\nQ1\nFY27\n$21.6M\nQ2\nQ3\nto date\nToday\n\nLast 8 quarters \u00b7 FY25 Q3 to FY27 Q2\n\n$80.1M\n\nLast quarter \u00b7 FY27 Q2\n\n$21.6M\n\nagainst $17.5M in FY27 Q1\n\nBookings KPIs \u00b7 last 36 months\n\nBooked\n\n$113M\n\n$55M in the last 12 months\n\nWon deals\n\n334\n\nabout 111 a year\n\nAverage booking\n\n$339K\n\nfrom $49K to $1.2M\n\nPartner sourced bookings %\n\n20%\n\n68 of 334 bookings\n\nTo close a booking\n\n135 days\n\nthe median of 14 bookings\n\nEverpure\nPowered by D&A\nSource \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings tab shows it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a Bookings for Kentworth Biosciences\n06 / 19",
+          "first": {
+            "id": "bk",
+            "jobs": 71,
+            "figures": [
+              "$113M",
+              "334",
+              "$339K",
+              "20%",
+              "135 days"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rn",
+          "kind": "metric",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 36,
+          "tooltipDetails": 36,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nRenewals\nRenewal events due ahead, with their status and recent outcomes.\n\nRenewal events due \u00b7 next 12 months\n\n$9.1M\n\nEvent register \u00b7 not forecast revenue\n\nDue by quarter \u00b7 Q3 FY27 to Q2 FY28\n\n$4.5M\nQ3\nFY27\n$1.1M\nQ4\n$3.4M\nQ1\nFY28\n0\nQ2\n\nRenewal events due\n\n92\n\nWithin the next 12 months\n\nLargest coming up\n\n$389K\n\nFlashArray FA-XL170 \u00b7 21 Oct \u00b7 quote in progress\n\nKPIs \u00b7 native support-system coverage and renewal metrics\n\nInstall base under support\n\n92%\n\n309 of 335 systems\n\nRenewal rate\n\n83%\n\n126 of 152 kept\n\nOn-time renewal rate\n\n86%\n\n204 of 238\n\nSystems up for renewal\n\n$8M\n\n84 systems \u00b7 43.8 PB \u00b7 next in 0 days\n\nAlready lapsed\n\n$2.3M\n\n26 systems \u00b7 $1.6M on kit still in life\n\nRenewals by status\n\nNext 12 months \u00b7 by value\n\n$3.8M\nNot started \u00b7 37 systems\n$2.9M\nQuote in progress \u00b7 27 systems\n$2.1M\nQuote delivered \u00b7 21 systems\nNot available to renew\n$327K \u00b7 7 systems\n\nLast 12 months \u00b7 by count\n\n70\nRenewed\n11\nOverdue\nLost\n1\nEnd of life\n1\nEverpure\nPowered by D&A\nSource \u00b7 Financials \u203a Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a Renewals for Kentworth Biosciences\n07 / 19",
+          "first": {
+            "id": "rn",
+            "jobs": 38,
+            "figures": [
+              "$9.1M",
+              "92%",
+              "83%",
+              "86%",
+              "$8M",
+              "$2.3M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\n\n03\n\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\n$16.6M of open pipeline, 56% of decided bids won and 42% off list.\n\nPipeline$16.6M open pipeline\nSlide 09\nPricing42% off list, every booking\nSlide 10\nWin/loss56% of decided bids won\nSlide 11\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n08 / 19",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pipe",
+          "kind": "metric",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 32,
+          "tooltipDetails": 32,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nOpen pipeline\nOpen deals by close quarter, with slipping deals and recorded stage losses below.\n\nOpen pipeline\n\n$16.6M\n\nOpen pipeline by close quarter \u00b7 one $ scale\n\nno deals\nFY27 Q3 \u00b7 now\n$13.1M\nFY27 Q4\n$3.5M\nFY28 Q1\nno deals\nFY28 Q2\nAdvanced \u00b7 negotiating on\nEarlier stages\n\nOpen deals\n\n9\n\nCurrent opportunity register\n\nStart of FY27\n\n$3.1M\n\nOpen pipeline when the year began\n\nIn advanced stages\n\n48%\n\n$7.9M \u00b7 4 deals\n\nQuality pipeline\n\n45%\n\n$7.4M \u00b7 4 deals\n\nPipeline to booking conversion\n\n26%\n\n5 of 19 deals won \u00b7 $5.9M\n\nRenewal share\n\n28%\n\n$4.6M \u00b7 next 11 Nov\n\nSlipping deals \u00b7 the top 3 of 5, largest first\n\n$9.2M across 5 deals of 9 \u00b7 pushed twice or more: 3 \u00b7 stalled in stage: 4\n\nFA-XL170 refresh\nGroup \u00b7 Renewal \u00b7 Commit\nPushed \u00d73\nStalled\nRival \u00b7 HPE\nAwaiting PO\n56 days \u00b7 usually 24\n11 Nov 2026\nclose date, in 85 days\n$3.3M\nFA-XL170 refresh\nGroup \u00b7 New business \u00b7 Commit\nStalled\nNegotiating\n104 days \u00b7 usually 35\n30 Jan 2027\nclose date, in 165 days\n$3.3M\nFB-S500 expansion\nDigital \u00b7 Renewal \u00b7 Best case\nPushed \u00d72\nProposing\n53 days \u00b7 usually 39\n20 Mar 2027\nclose date, in 214 days\n$1.3M\n\nLost by stage \u00b7 the last 3 years\n\n$4.1M lost \u00b7 most at Negotiating\n\n$596K\n1 deal\n\nQualifying\n\nValidating\n\n$1.3M\n1 deal\n\nProposing\n\n$2.2M\n2 deals\n\nNegotiating\n\nFinalising\n\nAwaiting PO\n\nEverpure\nPowered by D&A\nSource \u00b7 Opportunities register, the Deals tab\u2019s own model\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Pipeline for Kentworth Biosciences\n09 / 19",
+          "first": {
+            "id": "pipe",
+            "jobs": 29,
+            "figures": [
+              "$16.6M",
+              "48%",
+              "45%",
+              "26%",
+              "28%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pr",
+          "kind": "metric",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 43,
+          "tooltipDetails": 43,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nPricing\nDiscount distribution, with product-family and business-type comparisons below.\n\nDiscount off list \u00b7 last 4 quarters\n\n41.6%\n\nWeighted off the window\u2019s recorded list value\n\nBookings by discount off list \u00b7 last 4 quarters\n\n3\n0\u201320%\n41\n20\u201330%\n64\n30\u201340%\n61\n40\u201350%\n43\n50\u201360%\n22\n60\u201370%\n\nBookings in window\n\n234\n\nlast 4 quarters\n\nChange vs prior window\n\n\u22120.4 pts\n\nthe 4 quarters before\n\nAll-record KPIs \u00b7 independent of the four-quarter charts\n\nNet $ per TiB\n\n$564\n\n21% under the book median ($714)\n\nDiscount off list\n\n41.9%\n\n$442.9M off $1.06B at list\n\nOn large deals\n\n31.5%\n\n140 bookings, $750K and over\n\nOn small deals\n\n47.0%\n\n833 bookings, under $250K\n\nAverage deal size\n\n$342K\n\n1,794 bookings \u00b7 $614.3M net\n\nProduct family \u00b7 3.1 pts apart \u00b7 last 4 quarters\n\nCloud Block Store\n34 bookings\n\n43.6%\n\u25b22.0\n\n$137K more\noff list \u00b7 +2.1 pts\n\nFlashBlade\n52 bookings\n\n43.4%\n\u25bc0.2\n\n$794K more\noff list \u00b7 +1.8 pts\n\nFlashArray\n147 bookings\n\n40.5%\n\u25bc0.6\n\n$852K less\noff list \u00b7 \u22121.0 pts\n\n35%\n40%\n45%\n50%\nKentworth\n\nBusiness type \u00b7 4.2 pts apart \u00b7 last 4 quarters\n\nRenewal\n37 bookings\n\n45.2%\n\u25b25.4\n\n$711K more\noff list \u00b7 +3.6 pts\n\nExisting\n145 bookings\n\n41.1%\n\u25bc2.2\n\n$390K less\noff list \u00b7 \u22120.5 pts\n\nNew to product\n49 bookings\n\n41.0%\n\u25b22.2\n\n$146K less\noff list \u00b7 \u22120.6 pts\n\n35%\n40%\n45%\n50%\nKentworth\nEverpure\nPowered by D&A\nSource \u00b7 Deals \u203a Pricing\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Pricing for Kentworth Biosciences\n10 / 19",
+          "first": {
+            "id": "pr",
+            "jobs": 44,
+            "figures": [
+              "41.6%",
+              "$564",
+              "41.9%",
+              "31.5%",
+              "47.0%",
+              "$342K"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "wl",
+          "kind": "metric",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 53,
+          "tooltipDetails": 53,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nWin/loss\nDecided bids by quarter, with product models and recorded losses below.\n\nWin rate \u00b7 all decided bids on record\n\n56%\n\nDecided bids by quarter closed \u00b7 $ won above, lost below\n\nFY24\n$1.1M\n$2.1M\n$926K\nFY25\nFY26\n$2.5M\n$1.3M\n$284K\n$596K\nFY27\n$1.2M\nWon\nLost\n\nDecided bids\n\n9\n\nsince FY24\n\nDecided bid value\n\n$10.1M\n\nWon and lost \u00b7 same record window\n\nAll history \u00b7 9 decided bids \u00b7 FY24\u2013FY27\n\nWin rate, growth bids\n\n50%\n\n4 of 8 won \u00b7 new business 1 of 4\n\nWon value\n\n$5.9M\n\n58% of the $10.1M decided\n\nLost value\n\n$4.3M\n\n4 bids \u00b7 no one reason leads\n\nMedian days to close\n\n145\nwon \u00b7 days\n242\nlost \u00b7 days\n\nsimilar 128 won \u00b7 171 lost\n\nRenewal win rate\n\n100%\n\n1 of 1 renewal won\n\nBy product model \u00b7 decided bids \u00b7 lost and won, $ and bids\n\nLost\nWon\n\nFA-X70R3\n$3.2M\n3 bids\n$284K\n1 bid\nFB-S200\n$1.1M\n1 bid\n$2.1M\n1 bid\nFA-C70R4\n$2.5M\n2 bids\nCBS-V20\n$926K\n1 bid\n\nThe 4 bids lost \u00b7 newest first \u00b7 the reason as recorded\n\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 May 2026\n\u201cpricing\u201d\n$1.2M\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 Feb 2026\n\u201cproduct / features\u201d\n$596K\nFA-X70R3 refresh\nFA-X70R3 \u00b7 vs Hitachi \u00b7 Oct 2025\n\u201cno immediate need\u201d\n$1.3M\nFB-S200 new workload\nFB-S200 \u00b7 vs HPE \u00b7 Jun 2023\n\u201cincumbent vendor\u201d\n$1.1M\nEverpure\nPowered by D&A\nSource \u00b7 Deals \u203a Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Win/loss for Kentworth Biosciences\n11 / 19",
+          "first": {
+            "id": "wl",
+            "jobs": 40,
+            "figures": [
+              "56%",
+              "50%",
+              "$5.9M",
+              "$4.3M",
+              "145 won \u00b7 days242 lost \u00b7 days",
+              "100%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\n\n04\n\nInstall base\n\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n\n1,780 arrays, 399 with support ending within 12 months, 43% of usable capacity used and 76% of licenses kept every promise.\n\nFleet1,780 arrays installed\nSlide 13\nLifecycle399 arrays whose support ends within 12 months\nSlide 14\nCapacity43% of usable capacity used\nSlide 15\nReliability76% of licenses kept every promise\nSlide 16\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n12 / 19",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 33,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "fleet",
+          "kind": "metric",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 61,
+          "tooltipDetails": 61,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nInstalled base\nThe installed footprint, with product and software context below.\n\nArrays installed\n\n1,780\n\nSystems register \u00b7 installed today\n\nSupport status \u00b7 one native whole\n\n1,214\n444\nIn support\nEnd of life by FY28\nSupport lapsed\n122\n\nProduct families\n\n5\n\nNative systems-in-service KPI\n\nModels\n\n15\n\nNative systems-in-service KPI\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nraw capacity\n\n1190 PB\n\n899 PB usable on the reporting\n\nmedian age\n\n3.8 yrs\n\n634 past five years \u00b7 maturing\n\nnot reporting\n\n28\n\n2% of the fleet \u00b7 out of sight\n\nInstalled arrays by family \u00b7 arrays \u00b7 one count scale\n\nFA-X\n717\nFA-C\n365\nFB\n334\nCBS\n226\nFA-XL\n138\n\nEvery installed model \u00b7 arrays \u00b7 raw capacity\n\nFA-XL170\n138207 PB\nFA-C70R4\n134118 PB\nFA-X70R4\n12846.8 PB\nFA-C40R2\n12823.4 PB\nFA-X50R2\n12623.1 PB\nCBS-V20\n12512.5 PB\nFA-X50R3\n12222.3 PB\nFB-S500\n11890.6 PB\nFB-S200\n11845.3 PB\nFA-X70R3\n11843.2 PB\nFA-X90R4\n11298.3 PB\nFA-X20R3\n11110.1 PB\nFA-C60R3\n10337.7 PB\nCBS-V40\n10120.2 PB\nFB-E\n98392 PB\nEverpure\nPowered by D&A\nSource \u00b7 Systems register, the Fleet tab\u2019s own status for each array\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Fleet for Kentworth Biosciences\n13 / 19",
+          "first": {
+            "id": "fleet",
+            "jobs": 38,
+            "figures": [
+              "1,780",
+              "70 of 100",
+              "1190 PB",
+              "3.8 yrs",
+              "28"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "lc",
+          "kind": "metric",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 51,
+          "tooltipDetails": 51,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nLifecycle\nWhen support ends across the estate, with its age and hardware end of life below.\n\nArrays ending support \u00b7 next 12 months\n\n399\n\nNon-lapsed contracts \u00b7 from today\n\nWhen support ends \u00b7 every array, by fiscal quarter\n\nSupport ends first\nHardware ends first\nLapsed\nNext 12 months\n122\nLapsed\nbefore today\n176\nQ3\nFY27\n52\nQ4\n171\nQ1\nFY28\nQ2\nNone\n285\nQ3\n46\nQ4\n154\nQ1\nFY29\nQ2\n234\nQ3\n44\nQ4\n100\nQ1\nFY30\nQ2\n123\nQ3\n14\nQ4\n58\nQ1\nFY31\nQ2\n80\nQ3\n11\nQ4\n110\nLater\nFY32+\nToday\n\nSupport ARR due\n\n$29.6M\n\nOn the 399 arrays ending support \u00b7 next 12 months\n\nHardware ends first\n\n650\n\nOf 1,658 under support \u00b7 the amber marks\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nSupport coverage\n\n1,259 of 1,780\n\nWatch \u00b7 covered\n\nSystems already lapsed\n\n122\n\n$8.7M support ARR on record \u00b7 to win back\n\nOn Evergreen\n\n100%\n\n1,780 of 1,780 systems with a tier\n\nHow old is the estate?\n\nEvery array by the year it was installed \u00b7 one square an array\n\nSupport ends first\nHardware ends first\nLapsed\n91\n2018\n211\n2019\n172\n2020\n233\n2021\n234\n2022\n340\n2023\n72\n2024\n255\n2025\n172\n2026\n\nWhen does the hardware reach end of life?\n\nRunning total of the 1,658 arrays under support, by the fiscal year their model ends\n\n500\n1,000\n1,500\nToday\nFY26\n119\nFY27\n238\nFY28\n444 \u00b7 27%\nFY29\nFY30\n881\nFY31\n1,439\nFY32\n1,658\nEverpure\nPowered by D&A\nSource \u00b7 Install base \u203a Lifecycle\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Lifecycle for Kentworth Biosciences\n14 / 19",
+          "first": {
+            "id": "lc",
+            "jobs": 59,
+            "figures": [
+              "399",
+              "70 of 100",
+              "1,259 of 1,780",
+              "122",
+              "100%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "cp",
+          "kind": "metric",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 74,
+          "tooltipDetails": 74,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nCapacity\nHow full every reporting array is, with where the capacity sits and the fullest arrays below.\n\nCapacity in use \u00b7 raw-capacity weighted\n\n43%\n\nAcross the 1,752 of 1,780 arrays that report fill\n\nArrays by how full they are \u00b7 1,752 reporting arrays \u00b7 2.5-point steps\n\nPast 85%\n0%\n25%\n50%\n75%\n85%\n100%\nIn use 43%\n\nPast 85% full\n\n26 arrays\n\nat 20 of 56 sites\n\nUsable capacity\n\n899 PB\n\nraw 1,169 PB on the same arrays\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nRun-out, 12 months\n\n70 arrays\n\nModelled projection \u00b7 next 12 months\n\nArray load\n\n9%\n\nController peak above 90%\n\nUsable capacity free\n\n515 PB\n\nOn reporting arrays\n\nFilling up\n\n1,278\n\narrays more used than 30 days ago\n\nWhere does the capacity sit?\n\nUsable capacity by product line, used and free \u00b7 data reduction is the mean recorded ratio\n\nUsed\nFree\nUsable capacity\nData reduction\nFlashBlade//E\n96 arrays\n295 PB\n43% used\n3.5\u00d7\nFlashArray//X\n706 arrays\n185 PB\n42% used\n3.4\u00d7\nFlashArray//XL\n135 arrays\n156 PB\n41% used\n3.6\u00d7\nFlashArray//C\n359 arrays\n136 PB\n44% used\n3.5\u00d7\nFlashBlade//S\n231 arrays\n103 PB\n44% used\n3.5\u00d7\nCloud Block Store\n225 arrays\n25 PB\n44% used\n3.6\u00d7\n\nWhich arrays are closest to full?\n\nThe six fullest of the 1,752 reporting arrays, from the register\n\nArray\nHow full\nLast 30 days\nUsable free\nkentwo-s6-913\nFA-C40R2 \u00b7 Secondary DC\n97%\n+0.8 pts\n5.1 TB\nkentwo-s19-470\nFB-E \u00b7 Secondary DC 3\n95%\n+0.7 pts\n168 TB\nkentwo-s20-536\nFA-X70R3 \u00b7 Primary DC 3\n94%\n+6.8 pts\n16.4 TB\nkentwo-s16-347\nFA-XL170 \u00b7 Old Mill 3\n93%\n+0.6 pts\n83.3 TB\nkentwo-s8-506\nFA-C40R2 \u00b7 Old Mill\n93%\n\u22120.2 pts\n10.3 TB\nkentwo-s2-576\nFA-X70R4 \u00b7 Secondary DC\n92%\n0.0 pts\n21.1 TB\nEverpure\nPowered by D&A\nSource \u00b7 Install base \u203a Capacity\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Capacity for Kentworth Biosciences\n15 / 19",
+          "first": {
+            "id": "cp",
+            "jobs": 77,
+            "figures": [
+              "43%",
+              "70 of 100",
+              "70 arrays",
+              "9%",
+              "515 PB",
+              "1,278"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rel",
+          "kind": "frame",
+          "master": true,
+          "children": 0,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 11,
+          "tooltipDetails": 11,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nReliability\n223 of 295 subscription licenses kept every promise; 68 missed at least one.\n\nOver the last 12 months, one mark a license. A ring marks a license that kept every promise but came close to missing one.\n\n76%\nof licenses kept every promise \u00b7 last 12 months\nUPTIME\n99.9932%\n4.2 nines \u00b7 the promise is six (99.9999%)\nMINUTES LOST\n19,743\n86 arrays lost time to outages and disruptive upgrades\nON END-OF-LIFE PURITY\n173\nof 578 arrays\nSAFEMODE OFF\n320\nof 578 arrays\nNOT PHONING HOME\n5\nnot reporting to Pure1\nKept every promise\n139\nKept, but came close\n84\nUnknown, not reporting\n4\nMissed at least one\n68\nOWNED FLEET \u00b7 1,202 ARRAYS\n1,007\nNo disruption \u00b7 84%\n195\nFelt a disruption \u00b7 16%\nEverpure\nPowered by D&A\nSource \u00b7 Cases, outages and upgrades registers, the Reliability tab\u2019s own units\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Reliability for Kentworth Biosciences\n16 / 19",
+          "first": {
+            "id": "rel",
+            "jobs": 21,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nService\n\n05\n\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\n14 open escalations, 698 cases opened in 90 days and case satisfaction of 3.8 out of 5.\n\nService\nSlide 18\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n17 / 19",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 30,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "svc",
+          "kind": "metric",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 55,
+          "tooltipDetails": 55,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nService\nService\nThe current service queue, with its category and case context below.\n\nCases open now\n\n530\n\nCurrent workbook \u00b7 as of 2026-08-18\n\nOpen cases \u00b7 severity and origin\n\n72\n192\n261\nSev 1\n5\nSev 2\nSev 3\nSev 4\n\nSolid: customer \u00b7 pale: systems\n\nCases on record\n\n5,682\n\nAll severities \u00b7 current workbook\n\nRaised by customer\n\n78\n\nOf the open cases \u00b7 Reactive origin\n\nQuarterly KPIs: FY27 Q2 (last full quarter). Open cases and escalations: as of 2026-08-18.\n\nCases opened\n\n715\n\nFY27 Q2 \u00b7 last full quarter\n\nCases per array\n\n0.40\n\nFY27 Q2 \u00b7 1,780 installed arrays\n\nFirst response in SLA\n\n84%\n\nFY27 Q2 \u00b7 Customer cases \u00b7 n=99\n\nMedian time to close\n\n15.6 days\n\nFY27 Q2 \u00b7 Customer closed cases \u00b7 n=84\n\nEscalations open\n\n14\n\n55 in the current register\n\nCases by category \u00b7 open now and last four full quarters\n\nCategory\tOpen now\tMedian age\tOpened\tP1 cases\nHW\t402\t324 d\t2,105\t0\nNetworking\t66\t312 d\t357\t4\nSW\t35\t354 d\t205\t17\nRest\t20\t337 d\t95\t7\nSW Upgrade\t7\t137 d\t48\t2\nHW Upgrade\t0\t\u2014\t0\t0\n\nOpened / P1 columns: FY26 Q3\u2013FY27 Q2. Category inferred from subject.\n\nCases opened by quarter \u00b7 current quarter is partial\n\nQ4\nFY25\nQ1\nFY26\n756\nQ2\nQ3\nQ4\nQ1\nFY27\nQ2\n140\nQ3\nSo far\nStill open\nClosed\nEverpure\nPowered by D&A\nSource \u00b7 Escalations and cases registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for Kentworth Biosciences\n18 / 19",
+          "first": {
+            "id": "svc",
+            "jobs": 55,
+            "figures": [
+              "530",
+              "715",
+              "0.40",
+              "84%",
+              "15.6 days",
+              "14"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nWhere this review is thin\n4 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nKentworth Biosciences\n4 sub-accounts\n\nA review that says where it cannot see is one a room can rely on.\n\n4\n4 subscription licenses cannot be measured: an array behind them is not reporting to Pure1.\n28\narrays are not phoning home (5 on subscription, 23 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n19 / 19",
+          "first": {
+            "id": "close",
+            "jobs": 23,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    },
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "count": 8,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nExecutive brief \u00b7 FY27 Q3\n\nKentworth Biosciences\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n4 sub-accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe company and the account\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n04\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n05\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n06\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n07\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 08",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 26,
+          "tooltipDetails": 26,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nOverview\nOur relationship footprint\nKentworth Biosciences is a $43.0B healthcare business, growing 16% a year.\n\nEverpure share \u00b7 $75.6M a year of their storage spend\n\n42%\n\nEverpure 42%\nStorage spend $178.1M\n\nWith Everpure since\n\nJul 2018\n\n8 years\n\nStorage spend\n\n$178.1M\n\n11 data centres \u00b7 56% owned\n\nStrategic\n\nTier 1 \u00b7 G2000\n\nProviders\n\n4 sub-accounts\n\nEMEA, APJ, Public Sector\n\nMiddle East, ASEAN, Defence\n\nAccount team\n\nYuki Novak\n\nSE Meredith Weatherall \u00b7 CSM Callum Orozco\n\nAccount health\n\n55 / 100\n\nahead of 21% of accounts\n\nThe company \u00b7 D&B firmographics \u00b7 confidence medium\n\nRevenue\n$43.0B\n+16% a year\nIT spend\n$1.3B\n3.0% of revenue \u00b7 sector 4.1%\nEmployees\n112,106\nin 29 countries\nHeadquarters\nDenver\nPrivate \u00b7 year ends 30 September\nData centres\nHybrid, consolidating\n11 data centres\nCloud\nCloud-native\n12% in cloud \u00b7 Google Cloud\n\nTheir priorities\n\nConsolidate clinical systems onto a single platform by 2028\nCut diagnostic turnaround times through imaging modernisation\nMeet retention obligations without growing the estate\n\nRisks they name\n\nRegulatory change\nData sovereignty\nCyber and resilience\nTalent\nEverpure\nPowered by D&A\nSource \u00b7 D&B firmographics (confidence medium) \u00b7 Accounts and team registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company \u203a Company profile; the accounts and team registers for Kentworth Biosciences\n02 / 08",
+          "first": {
+            "id": "ov",
+            "jobs": 35,
+            "figures": [
+              "42%",
+              "Tier 1 \u00b7 G2000",
+              "EMEA, APJ, Public Sector",
+              "Yuki Novak",
+              "55 / 100"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "health",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nOverview\nAccount health\nAccount health is 55, down from 73 in Feb 2025, and sits at the 21st percentile of 48 accounts.\n\nAccount health \u00b7 of 100\n\n55\n\n22 checks \u00b7 10 fail\n\nA year ago\n59\nAug 2025\nFeb 2025\n73\n18 months back, the start of the history\n\nSix dimensions, each the share of its checks that pass; the score is their composite.\n\nFinancial\n\n100\n\n3 checks pass\n\nCommercial\n\n75\n\n1 of 4 checks fail\n\nAdoption\n\n25\n\n3 of 4 checks fail\n\nService\n\n25\n\n3 of 4 checks fail\n\nExperience\n\n33\n\n2 of 3 checks fail\n\nRelationship\n\n75\n\n1 of 4 checks fail\n\nWhere it sits among the book\n\n70 and over\n55 to 69\nunder 55\nKentworth Biosciences \u00b7 55\n0\n25\n50\n75\n100\n\nAgainst the book\n\nPercentile10 of 48 accounts score lower\n21st\nChecks failingacross the six dimensions\n10 of 22\nEverpure\nPowered by D&A\nSource \u00b7 Account health, the Overview\u2019s own model\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Overview \u203a Account health for Kentworth Biosciences\n03 / 08",
+          "first": {
+            "id": "health",
+            "jobs": 80,
+            "figures": [
+              "55",
+              "100",
+              "75",
+              "25",
+              "25",
+              "33",
+              "75"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "area",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 40,
+          "tooltipDetails": 40,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\nCLV\n\n$550.5M\n\nmodelled lifetime value, net of cost\n\nThe highest of 49 accounts\n\nBy stage, one $ base\n\n$614.3M\n$342.3M\n$266.7M\nRealised\nContracted\nExpected\n\nBookings\n\n$55.2M\n\nnet bookings, last 12 months\n\nRenewals\n\n$9.1M\n\nrenewals due in the next 12 months\n\nCLV\nBookings\nRenewals\n\nAverage booking\n\n$339K\n\nfrom $49K to $1.2M\n\nRenewal rate\n\n83%\n\n126 of 152 kept\n\nPartner sourced bookings %\n\n20%\n\n68 of 334\n\nOn-time renewal rate\n\n86%\n\n204 of 238\n\nTo close a booking\n\n135 days\n\nthe median of 14 bookings, created to close\n\nInstall base under support\n\n92%\n\n309 of 335 systems\n\nBy product line, one $ scale\n\nFlashArray//X\n$24.1M\nFlashBlade//S\n$18.3M\nFlashArray//XL\n$7.5M\nFlashBlade//E\n$4.3M\nCloud Block Store\n$973K\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 08",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 34,
+            "figures": [
+              "$339K",
+              "83%",
+              "20%",
+              "86%",
+              "135 days",
+              "92%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "area",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 29,
+          "tooltipDetails": 29,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\nPipeline\n\n$16.6M\n\nopen pipeline\n\n9 open deals\n\nBy kind, one $ base\n\n$12.0M\n$4.6M\nGrowth\nRenewals\n\nPricing\n\n42%\n\noff list, every booking\n\nWin/loss\n\n56%\n\nof decided bids won\n\nPipeline\nPricing\nWin/loss\n\nIn advanced stages\n\n48%\n\nNet $ per TiB\n\n$564\n\n21% under the book median ($714)\n\nWin rate, growth bids\n\n50%\n\n4 of 8 won \u00b7 new business 1 of 4\n\nQuality pipeline\n\n45%\n\nOn large deals\n\n31.5%\n\n140 bookings, $750K and over\n\nWon value\n\n$5.9M\n\n58% of the $10.1M decided\n\nOn the native scale\n\n0%\nlarge deals\n70%\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n05 / 08",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 33,
+            "figures": [
+              "48%",
+              "$564",
+              "50%",
+              "45%",
+              "31.5%",
+              "$5.9M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "area",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 44,
+          "tooltipDetails": 44,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nInstall base\n\n76% of licenses kept every promise.\n\nFleet\n\n1,780\n\narrays installed\n\nMedian age 3.8 years\n\nBy support status, one mark an array\n\n1,214\n444\nIn support\nEnd of life by FY28\nSupport lapsed\n122\n\nLifecycle\n\n399\n\narrays whose support ends within 12 months\n\nCapacity\n\n43%\n\nof usable capacity used\n\nReliability\n\n76%\n\nof licenses kept every promise\n\nFleet\nLifecycle\nCapacity\nReliability\n\nInstall base health\n\n70 of 100\n\nSupport coverage\n\n1,259 of 1,780\n\nWatch \u00b7 covered\n\nRun-out, 12 months\n\n70 arrays\n\nOn track\n\nRaw capacity\n\n1190 PB\n\nOn Evergreen\n\n100%\n\n1,780 of 1,780\n\nArray load\n\n9%\n\nOn track\n\nBy when support ends, one mark an array\n\n228\nWithin 6 months\n\n171\n6 to 12 months\n\n1,259\nLater\n\n122\nLapsed\n\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n06 / 08",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 41,
+            "figures": [
+              "70 of 100",
+              "1,259 of 1,780",
+              "70 arrays",
+              "1190 PB",
+              "100%",
+              "9%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "area",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 17,
+          "tooltipDetails": 17,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nService\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\nEscalations\n\n14\n\nopen escalations\n\n5 Sev 1 cases open\n\nOne mark an escalation, by days open\n\n0 days\n491 days open\n\nCases\n\n698\n\ncases opened in the last 90 days\n\nExperience\n\n3.8/ 5\n\ncase satisfaction, last 12 months\n\nService\n\nWho raises them\n\n14%\n\nraised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30\n\nHow fast\n\n14.7 days\n\nmedian to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days\n\nWhere\n\n0.75\n\ncustomer cases per system at Fairview \u00b7 the most of 56 sites\n\nOne native whole\n\nClosedLast 90 days\n646\nOpen todayCurrent case queue\n530\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n07 / 08",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 41,
+            "figures": [
+              "14%",
+              "14.7 days",
+              "0.75"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nKentworth Biosciences\nP-002\nWhere this review is thin\n4 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nKentworth Biosciences\n4 sub-accounts\n\nA review that says where it cannot see is one a room can rely on.\n\n4\n4 subscription licenses cannot be measured: an array behind them is not reporting to Pure1.\n28\narrays are not phoning home (5 on subscription, 23 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n08 / 08",
+          "first": {
+            "id": "close",
+            "jobs": 23,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "count": 20,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nPortfolio brief \u00b7 FY27 Q3\n\nKentworth Biosciences and Granholm Logistics\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n2 accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe portfolio and where to look\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n05\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n09\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n13\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n18\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 20",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 16,
+          "tooltipDetails": 16,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nThe portfolio\n2 accounts booked $57.7M in 12 months, 132% more than the 12 months before.\n\nBookings, 12 months\n\n$57.7M\n\n\u25b2 132% on the 12 months before\n\nAccounts\n\n2\n\nmedian health 59\n\nOpen pipeline\n\n$20.7M\n\n13 open deals\n\nRenewals due, 12 months\n\n$10.1M\n\n101 renewals \u00b7 40 within 90 days\n\nArrays installed\n\n1,845\n\n123 with support lapsed\n\nOpen escalations\n\n14\n\n5 Sev 1 cases open\n\nAccount composition \u00b7 one node per selected account\n\nKentworth Biosciences\nP-002\nHealthcare \u00b7 Providers\n4 sub-accounts \u00b7 Account health 55 / 100\nGranholm Logistics\nP-008\nTransport & logistics \u00b7 Rail\n6 sub-accounts \u00b7 Account health 59 / 100\n\nAccount health, each account on the scale\n\nUnder 55 \u00b7 0\n55 to 69 \u00b7 2\n70 and over \u00b7 0\nKentworth Biosciences \u00b7 55\nGranholm Logistics \u00b7 59\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model, added up \u00b7 accounts register\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company profile for one of the 2 accounts\n02 / 20",
+          "first": {
+            "id": "ov",
+            "jobs": 38,
+            "figures": [
+              "$57.7M",
+              "$20.7M",
+              "$10.1M",
+              "1,845",
+              "14"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-book",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 19,
+          "tooltipDetails": 19,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nWhere the book sits\n\nEach figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.\n\nBookings, 12 months\n\n$57.7M\n\n169 bookings\n\nRenewals due, next 12 months\n\n$10.1M\n\n101 renewals\n\nOpen pipeline\n\n$20.7M\n\n13 open deals\n\nEach figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$55.2M\nKentworth Biosciences \u00b7 96%\nGranholm Logistics\n$2.5M \u00b7 4%\n\nRenewals due, next 12 months\n\n$9.1M\nKentworth Biosciences \u00b7 90%\n$962K\n10%\nGranholm Logistics\n$962K \u00b7 10%\n\nOpen pipeline\n\n$16.6M\nKentworth Biosciences \u00b7 80%\n$4.1M\nGranholm Logistics \u00b7 20%\nKentworth Biosciences\nGranholm Logistics\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model: bookings, renewals and pipeline registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n03 / 20",
+          "first": {
+            "id": "p-book",
+            "jobs": 27,
+            "figures": [
+              "$57.7M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-look",
+          "kind": "story",
+          "master": true,
+          "children": 3,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 12,
+          "tooltipDetails": 12,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nWhat needs a look\n2 of 2 accounts carry at least one of these facts; Kentworth Biosciences carries 5.\n\nEach fact read from the register its tab reads, as of 18 Aug 2026. A fact, not a judgement: what to do about it stays with the people in the room.\n\nAccount\nHealth\nRenewal due in 90 days\nDeal slipping\nBookings down a fifth or more\nSupport ends in 6 months\nArray 90% full\nSev 1 open\nKentworth Biosciences\n55\n40 \u00b7 $4.5M\n5 \u00b7 $9.2M\n\u00b7\n228 arrays\n8 arrays\n5 cases\nGranholm Logistics\n59\n\u00b7\n1 \u00b7 $2.4M\n\u00b7\n4 arrays\n\u00b7\n\u00b7\nEverpure\nPowered by D&A\nSource \u00b7 Renewals, pipeline, bookings, systems and cases registers, each account as its own tab reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 20",
+          "first": {
+            "id": "p-look",
+            "jobs": 18,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nFinance\n\n02\n\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\nAcross 2 accounts: $57.7M booked in the last 12 months, $10.1M of renewals due in the next 12 and a modelled lifetime value of $578.3M.\n\nCLV$578.3M modelled lifetime value, net of cost\nSlide 06\nBookings$57.7M net bookings, last 12 months\nSlide 07\nRenewals$10.1M renewals due in the next 12 months\nSlide 08\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n05 / 20",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ltv",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 25,
+          "tooltipDetails": 25,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nFinance\nLifetime value\n\nLifetime value, account by account, each read as its own CLV tab reads it; an account the same colour on every slide.\n\nLifetime value \u00b7 In all\n\n$578.3M\n\nWhat it is made of \u00b7 native total\n\n$638.4M\n$364.1M\n$280.7M\nRealised\nContracted\nExpected\n\nAccounts modelled\n\n2\n\nNative lifetime-value model\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 $550.5M\n\n$614.3M\nRealised\n$342.3M\nContracted\n$266.7M\nExpected\n\nGranholm Logistics \u00b7 $27.7M\n\n$24.1M\nRealised\n$21.8M\nContracted\n$13.9M\nExpected\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own CLV tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens CLV for one of the 2 accounts\n06 / 20",
+          "first": {
+            "id": "ltv",
+            "jobs": 31,
+            "figures": [
+              "$578.3M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "bk",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 32,
+          "tooltipDetails": 32,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nFinance\nBookings\n\nBookings, last 12 months, account by account, each read as its own Bookings tab reads it; an account the same colour on every slide.\n\nBookings, last 12 months \u00b7 In all\n\n$57.7M\n\nWhat it is made of \u00b7 native total\n\n$24.1M\n$19.0M\n$9.3M\nFlashArray//X\nFlashBlade//S\nFlashArray//XL\nFlashBlade//E\n$4.3M\nCloud Block Store\n$973K\n\nBooking count\n\n169\n\nLast 12 months\n\nBookings before\n\n$24.9M\n\nThe 12 months before\n\nAccount by account, each read as its own Bookings tab reads it\n\nAccounts with a record\n\n2\n\nNative Bookings model\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 $55.2M\n\n$24.1M\nFlashArray//X\n$18.3M\nFlashBlade//S\n$7.5M\nFlashArray//XL\n$4.3M\nFlashBlade//E\nCloud Block Store\n$973K\n\nGranholm Logistics \u00b7 $2.5M\n\n$1.8M\nFlashArray//XL\n$674K\nFlashBlade//S\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Bookings tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Bookings for one of the 2 accounts\n07 / 20",
+          "first": {
+            "id": "bk",
+            "jobs": 34,
+            "figures": [
+              "$57.7M",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rn",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 41,
+          "tooltipDetails": 41,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nFinance\nRenewals\n\nRenewals due, next 12 months, account by account, each read as its own Renewals tab reads it; an account the same colour on every slide.\n\nRenewals due, next 12 months \u00b7 In all\n\n$10.1M\n\nWhat it is made of \u00b7 native total\n\n$4.0M\n$3.2M\n$2.5M\nNot started\nQuote in progress\nQuote delivered\nNot available to renew\n$327K\n\nRenewals due\n\n101\n\nNext 12 months\n\nDue within 90 days\n\n$4.5M\n\nNext 90 days\n\nAccount by account, each read as its own Renewals tab reads it\n\nRenewals within 90 days\n\n40\n\nNext 90 days\n\nEvent renewal rate\n\n87%\n\nDecided renewal events \u00b7 last 12 months\n\nRenewed on time\n\n13\n\nEarly or on time \u00b7 last 12 months\n\nDecided renewal events\n\n89\n\nRenewed, lost or overdue \u00b7 last 12 months\n\nRenewed events\n\n77\n\nLast 12 months \u00b7 event count\n\nLost events\n\n1\n\nLast 12 months \u00b7 event count\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 $9.1M\n\n$3.8M\nNot started \u00b7 37 renewals\n$2.9M\nQuote in progress \u00b7 27 renewals\n$2.1M\nQuote delivered \u00b7 21 renewals\nNot available to renew\n$327K \u00b7 7 renewals\n\nGranholm Logistics \u00b7 $962K\n\n$180K\nNot started \u00b7 2 renewals\n$356K\nQuote in progress \u00b7 4 renewals\n$426K\nQuote delivered \u00b7 3 renewals\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Renewals tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Renewals for one of the 2 accounts\n08 / 20",
+          "first": {
+            "id": "rn",
+            "jobs": 38,
+            "figures": [
+              "$10.1M",
+              "40",
+              "87%",
+              "13",
+              "89",
+              "77",
+              "1"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nDeals\n\n03\n\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\nAcross 2 accounts: $20.7M of open pipeline, 58% of decided bids won and 42% off list.\n\nPipeline$20.7M open pipeline\nSlide 10\nPricing42% off list, every booking\nSlide 11\nWin/loss58% of decided bids won\nSlide 12\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n09 / 20",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pipe",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 21,
+          "tooltipDetails": 21,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nDeals\nOpen pipeline\n\nOpen pipeline, account by account, each read as its own Pipeline tab reads it; an account the same colour on every slide.\n\nOpen pipeline \u00b7 In all\n\n$20.7M\n\nWhat it is made of \u00b7 native total\n\n$13.8M\n$6.9M\nGrowth\nRenewals\n\nOpen deals\n\n13\n\nCurrent open pipeline\n\nAccounts with a record\n\n2\n\nNative Open pipeline model\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 $16.6M\n\n$12.0M\nGrowth\n$4.6M\nRenewals\n\nGranholm Logistics \u00b7 $4.1M\n\n$1.7M\nGrowth\n$2.4M\nRenewals\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Pipeline tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pipeline for one of the 2 accounts\n10 / 20",
+          "first": {
+            "id": "pipe",
+            "jobs": 28,
+            "figures": [
+              "$20.7M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pr",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 18,
+          "tooltipDetails": 18,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nDeals\nPricing\n\nOff list, every booking, account by account, each read as its own Pricing tab reads it; an account the same colour on every slide.\n\nOff list, every booking \u00b7 Across the portfolio\n\n42%\n\nEvery booking \u00b7 native pricing basis\n\nOff list\n\n0%\n35%\n70%\n\nNet at booking\n\n$638.4M\n\nEvery booking \u00b7 native pricing basis\n\nAt list\n\n$1.1B\n\nEvery booking \u00b7 native pricing basis\n\nAccount by account, each read as its own Pricing tab reads it\n\nApprovals in flight\n\n0\n\nCurrent approval records\n\nThe spread\n\n1 point\n\nAccounts with a record\n\n2\n\nNative Pricing model\n\nOff list, one scale \u00b7 0% to 70%\n\nKentworth Biosciences\n$614.3M net of $1.1B at list\n0%\nlarge deals\n70%\n42%\nGranholm Logistics\n$24.1M net of $40.5M at list\n0%\nlarge deals\n70%\n40%\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Pricing tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pricing for one of the 2 accounts\n11 / 20",
+          "first": {
+            "id": "pr",
+            "jobs": 35,
+            "figures": [
+              "42%",
+              "0",
+              "1 point",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "wl",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 24,
+          "tooltipDetails": 24,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nDeals\nWin/loss\n\nDecided bids won, account by account, each read as its own Win/loss tab reads it; an account the same colour on every slide.\n\nDecided bids won \u00b7 Across the portfolio\n\n58%\n\nDecided bids \u00b7 won and lost\n\n7\n5\nWon\nLost\n\nWon value\n\n$6.9M\n\nAll decided bids on record\n\nLost value\n\n$7.0M\n\nAll decided bids on record\n\nAccount by account, each read as its own Win/loss tab reads it\n\nDecided bids\n\n12\n\nAll bids on record\n\nBid value\n\n$13.9M\n\nAll decided bids on record\n\nThe spread\n\n11 points\n\nAccounts with a record\n\n2\n\nNative Win/loss model\n\nDecided bids won, one scale \u00b7 every bid a mark\n\nGranholm Logistics\n2 won \u00b7 1 lost\n67%\nKentworth Biosciences\n5 won \u00b7 4 lost\n56%\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Win/loss tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Win/loss for one of the 2 accounts\n12 / 20",
+          "first": {
+            "id": "wl",
+            "jobs": 27,
+            "figures": [
+              "58%",
+              "12",
+              "$13.9M",
+              "11 points",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\n\n04\n\nInstall base\n\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n\nAcross 2 accounts: 1,845 arrays, 407 with support ending within 12 months, 43% of usable capacity used and 76% of licenses kept every promise.\n\nFleet1,845 arrays installed\nSlide 14\nLifecycle407 arrays whose support ends within 12 months\nSlide 15\nCapacity43% of usable capacity used\nSlide 16\nReliability76% of licenses kept every promise\nSlide 17\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n13 / 20",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 33,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "fleet",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\nInstalled base\n\nArrays installed, account by account, each read as its own Fleet tab reads it; an account the same colour on every slide.\n\nArrays installed \u00b7 In all\n\n1,845\n\nWhat it is made of \u00b7 native total\n\n1,261\n461\nIn support\nEnd of life by FY28\nSupport lapsed\n123\n\nAccounts with a record\n\n2\n\nNative Installed base model\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 1,780\n\n1,214\nIn support\n444\nEnd of life by FY28\nSupport lapsed\n122\nSupport lapsed\n122\n\nGranholm Logistics \u00b7 65\n\n47\nIn support\n17\nEnd of life by FY28\nSupport lapsed\n1\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Fleet tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Fleet for one of the 2 accounts\n14 / 20",
+          "first": {
+            "id": "fleet",
+            "jobs": 31,
+            "figures": [
+              "1,845"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "lc",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 40,
+          "tooltipDetails": 40,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\nLifecycle\n\nSupport ends within 12 months, account by account, each read as its own Lifecycle tab reads it; an account the same colour on every slide.\n\nSupport ends within 12 months \u00b7 In all\n\n407\n\nWhat it is made of \u00b7 native total\n\n232\n175\n1,315\nWithin 6 months\n6 to 12 months\nLater\nLapsed\n123\n\nSupport ARR due\n\n$30.2M\n\nNext 12 months\n\nHardware ends first\n\n76\n\nAmong support ends due in 12 months\n\nAccount by account, each read as its own Lifecycle tab reads it\n\nSupport ARR due soon\n\n$17.2M\n\nWithin 6 months\n\nHardware-first records\n\n683\n\nAll non-lapsed support records\n\nLapsed support ARR\n\n$8.7M\n\nAlready-lapsed support records\n\nSupport records\n\n1,845\n\nAll native support-term records\n\nAccounts with a record\n\n2\n\nNative Lifecycle model\n\nAccount by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 399\n\n228\nWithin 6 months\n171\n6 to 12 months\n1,259\nLater\nLapsed\n122\n\nGranholm Logistics \u00b7 8\n\n4\n4\n56\nLater\nWithin 6 months\n4\n6 to 12 months\n4\nLapsed\n1\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Lifecycle tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Lifecycle for one of the 2 accounts\n15 / 20",
+          "first": {
+            "id": "lc",
+            "jobs": 38,
+            "figures": [
+              "407",
+              "$17.2M",
+              "683",
+              "$8.7M",
+              "1,845",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "cp",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 39,
+          "tooltipDetails": 39,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\nCapacity\n\nUsable capacity used, account by account, each read as its own Capacity tab reads it; an account the same colour on every slide.\n\nUsable capacity used \u00b7 Across the portfolio\n\n43%\n\nWhat it is made of \u00b7 native total\n\n1,438\n316\nUnder 60%\n60 to 79%\n80 to 89%\n55\n90% or more\n8\n\nUsable capacity\n\n933.1 PB\n\nReporting arrays \u00b7 native usable basis\n\nCapacity used\n\n400.4 PB\n\nReporting arrays \u00b7 native usable basis\n\nAccount by account, each read as its own Capacity tab reads it\n\nRaw capacity\n\n1.21 EB\n\nNative capacity-model fleet\n\nNot reporting\n\n28\n\nArrays without a capacity reading\n\nSites\n\n67\n\nNative capacity-model sites\n\nFilling up\n\n1,331\n\nReporting arrays \u00b7 positive 30-day growth\n\nAt least 80% full\n\n63\n\nReporting arrays\n\nArrays in scope\n\n1,845\n\nReporting and non-reporting arrays\n\nAccount by account \u00b7 each band its own whole\n\nGranholm Logistics \u00b7 49%\n\n48\nUnder 60%\n13\n60 to 79%\n4\n80 to 89%\n\nKentworth Biosciences \u00b7 43%\n\n1,390\nUnder 60%\n303\n60 to 79%\n80 to 89%\n51\n90% or more\n8\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Capacity tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Capacity for one of the 2 accounts\n16 / 20",
+          "first": {
+            "id": "cp",
+            "jobs": 38,
+            "figures": [
+              "43%",
+              "1.21 EB",
+              "28",
+              "67",
+              "1,331",
+              "63",
+              "1,845"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rel",
+          "kind": "frame",
+          "master": true,
+          "children": 0,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\nReliability\nReliability: 76% kept every promise across 2 accounts; Granholm Logistics 85%, Kentworth Biosciences 76%.\n\nKept every promise, account by account, each read as its own Reliability tab reads it; an account the same colour on every slide.\n\n76%\nAcross the portfolio\n315 licenses read\nTHE SPREAD\n9 points\nfrom 76% to 85%\n\nACCOUNT CONTRIBUTION \u00b7 NATIVE SCALE\n\nGranholm Logistics\n3 missed \u00b7 20 licenses\n85%\n14\nKept\n3\nClose call\n3\nMissed\nKentworth Biosciences\n68 missed \u00b7 295 licenses\n76%\n139\nKept\n84\nClose call\n68\nMissed\n\nUnknown 4\n\nAll 76%\nWHAT IT IS MADE OF\n153\nKept\n87\nClose call\n71\nMissed\n\nUnknown 4\n\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Reliability tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Reliability for one of the 2 accounts\n17 / 20",
+          "first": {
+            "id": "rel",
+            "jobs": 17,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nService\n\n05\n\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\nAcross 2 accounts: 14 open escalations, 719 cases opened in 90 days and case satisfaction of 3.8 out of 5.\n\nService\nSlide 19\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n18 / 20",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 30,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "svc",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 36,
+          "tooltipDetails": 36,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nService\nService\n\nOpen escalations, account by account, each read as its own Service tab reads it; an account the same colour on every slide.\n\nOpen escalations \u00b7 In all\n\n14\n\nOpen escalations \u00b7 days open\n\n0 days\n491 days open\n\nSev 1 cases\n\n5\n\nOpen now\n\nCases open\n\n530\n\nCurrent case queue\n\nAccount by account, each read as its own Service tab reads it\n\nEscalations on record\n\n55\n\nOpen and closed escalation records\n\nCases on record\n\n5,682\n\nAll native case records\n\nCase surveys\n\n38\n\nCSAT surveys \u00b7 last 12 months\n\nCase satisfaction\n\n3.8 / 5\n\nCSAT surveys \u00b7 last 12 months\n\nCases opened\n\n719\n\nLast 90 days\n\nCases closed\n\n665\n\nLast 90 days\n\nAccount by account \u00b7 native member figures and context\n\nKentworth Biosciences5 Sev 1 cases open\n14\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Service tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for one of the 2 accounts\n19 / 20",
+          "first": {
+            "id": "svc",
+            "jobs": 44,
+            "figures": [
+              "14",
+              "55",
+              "5,682",
+              "38",
+              "3.8 / 5",
+              "719",
+              "665"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nWhere this review is thin\n4 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nKentworth Biosciences and Granholm Logistics\n\nA review that says where it cannot see is one a room can rely on.\n\n4\n4 subscription licenses cannot be measured: an array behind them is not reporting to Pure1.\n28\narrays are not phoning home (5 on subscription, 23 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n20 / 20",
+          "first": {
+            "id": "close",
+            "jobs": 23,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "count": 9,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nPortfolio brief \u00b7 FY27 Q3\n\nKentworth Biosciences and Granholm Logistics\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n2 accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe portfolio and where to look\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n05\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n06\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n07\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n08\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 09",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 16,
+          "tooltipDetails": 16,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nThe portfolio\n2 accounts booked $57.7M in 12 months, 132% more than the 12 months before.\n\nBookings, 12 months\n\n$57.7M\n\n\u25b2 132% on the 12 months before\n\nAccounts\n\n2\n\nmedian health 59\n\nOpen pipeline\n\n$20.7M\n\n13 open deals\n\nRenewals due, 12 months\n\n$10.1M\n\n101 renewals \u00b7 40 within 90 days\n\nArrays installed\n\n1,845\n\n123 with support lapsed\n\nOpen escalations\n\n14\n\n5 Sev 1 cases open\n\nAccount composition \u00b7 one node per selected account\n\nKentworth Biosciences\nP-002\nHealthcare \u00b7 Providers\n4 sub-accounts \u00b7 Account health 55 / 100\nGranholm Logistics\nP-008\nTransport & logistics \u00b7 Rail\n6 sub-accounts \u00b7 Account health 59 / 100\n\nAccount health, each account on the scale\n\nUnder 55 \u00b7 0\n55 to 69 \u00b7 2\n70 and over \u00b7 0\nKentworth Biosciences \u00b7 55\nGranholm Logistics \u00b7 59\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model, added up \u00b7 accounts register\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company profile for one of the 2 accounts\n02 / 09",
+          "first": {
+            "id": "ov",
+            "jobs": 38,
+            "figures": [
+              "$57.7M",
+              "$20.7M",
+              "$10.1M",
+              "1,845",
+              "14"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-book",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 19,
+          "tooltipDetails": 19,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nWhere the book sits\n\nEach figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.\n\nBookings, 12 months\n\n$57.7M\n\n169 bookings\n\nRenewals due, next 12 months\n\n$10.1M\n\n101 renewals\n\nOpen pipeline\n\n$20.7M\n\n13 open deals\n\nEach figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$55.2M\nKentworth Biosciences \u00b7 96%\nGranholm Logistics\n$2.5M \u00b7 4%\n\nRenewals due, next 12 months\n\n$9.1M\nKentworth Biosciences \u00b7 90%\n$962K\n10%\nGranholm Logistics\n$962K \u00b7 10%\n\nOpen pipeline\n\n$16.6M\nKentworth Biosciences \u00b7 80%\n$4.1M\nGranholm Logistics \u00b7 20%\nKentworth Biosciences\nGranholm Logistics\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model: bookings, renewals and pipeline registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n03 / 09",
+          "first": {
+            "id": "p-book",
+            "jobs": 27,
+            "figures": [
+              "$57.7M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-look",
+          "kind": "story",
+          "master": true,
+          "children": 3,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 12,
+          "tooltipDetails": 12,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nOverview\nWhat needs a look\n2 of 2 accounts carry at least one of these facts; Kentworth Biosciences carries 5.\n\nEach fact read from the register its tab reads, as of 18 Aug 2026. A fact, not a judgement: what to do about it stays with the people in the room.\n\nAccount\nHealth\nRenewal due in 90 days\nDeal slipping\nBookings down a fifth or more\nSupport ends in 6 months\nArray 90% full\nSev 1 open\nKentworth Biosciences\n55\n40 \u00b7 $4.5M\n5 \u00b7 $9.2M\n\u00b7\n228 arrays\n8 arrays\n5 cases\nGranholm Logistics\n59\n\u00b7\n1 \u00b7 $2.4M\n\u00b7\n4 arrays\n\u00b7\n\u00b7\nEverpure\nPowered by D&A\nSource \u00b7 Renewals, pipeline, bookings, systems and cases registers, each account as its own tab reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 09",
+          "first": {
+            "id": "p-look",
+            "jobs": 18,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 31,
+          "tooltipDetails": 31,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nFinance\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\nCLV \u00b7 modelled lifetime value, net of cost\n\n$578.3M\n\n2 accounts modelled\n\nWhat it is made of \u00b7 native total\n\n$550.5M\nKentworth Biosciences\nGranholm Logistics\n$27.7M\n\nBookings\n\n$57.7M\n\nnet bookings, last 12 months\n\nRenewals\n\n$10.1M\n\nrenewals due in the next 12 months\n\nCLV\nOn this slide\nBookings\nOn this slide\nRenewals\nOn this slide\n\nBooking count\n\n169\n\nLast 12 months\n\nRenewals due\n\n101\n\nNext 12 months\n\nBookings before\n\n$24.9M\n\nThe 12 months before\n\nDue within 90 days\n\n$4.5M\n\nNext 90 days\n\nRenewals within 90 days\n\n40\n\nNext 90 days\n\nEvent renewal rate\n\n87%\n\nDecided renewal events \u00b7 last 12 months\n\nWho holds the other figures \u00b7 each band its own whole\n\nBookings\n\n$55.2M\nKentworth Biosciences\nGranholm Logistics\n$2.5M\n\nRenewals\n\n$9.1M\nKentworth Biosciences\n$962K\nGranholm Logistics\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens CLV for one of the 2 accounts\n05 / 09",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 37,
+            "figures": [
+              "$578.3M",
+              "169",
+              "101",
+              "$24.9M",
+              "$4.5M",
+              "40",
+              "87%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 26,
+          "tooltipDetails": 26,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nDeals\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\nPipeline \u00b7 open pipeline\n\n$20.7M\n\n13 open deals\n\nWhat it is made of \u00b7 native total\n\n$16.6M\n$4.1M\nKentworth Biosciences\nGranholm Logistics\n\nPricing\n\n42%\n\noff list, every booking\n\nWin/loss\n\n58%\n\nof decided bids won\n\nPipeline\nOn this slide\nPricing\nOn this slide\nWin/loss\nOn this slide\n\nOpen deals\n\n13\n\nCurrent open pipeline\n\nNet at booking\n\n$638.4M\n\nEvery booking \u00b7 native pricing basis\n\nWon value\n\n$6.9M\n\nAll decided bids on record\n\nAt list\n\n$1.1B\n\nEvery booking \u00b7 native pricing basis\n\nLost value\n\n$7.0M\n\nAll decided bids on record\n\nApprovals in flight\n\n0\n\nCurrent approval records\n\nPricing \u00b7 off list, every booking\n\nEvery booking \u00b7 native pricing basis\n\nOff list\n\n0%\n35%\n70%\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pipeline for one of the 2 accounts\n06 / 09",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 31,
+            "figures": [
+              "$20.7M",
+              "13",
+              "$638.4M",
+              "$6.9M",
+              "$1.1B",
+              "$7.0M",
+              "0"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 29,
+          "tooltipDetails": 29,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nInstall base\nInstall base\n\n76% of licenses kept every promise.\n\nFleet \u00b7 arrays installed\n\n1,845\n\nWhat it is made of \u00b7 native total\n\n1,780\nKentworth Biosciences\nGranholm Logistics\n65\n\nLifecycle\n\n407\n\narrays whose support ends within 12 months\n\nCapacity\n\n43%\n\nof usable capacity used\n\nReliability\n\n76%\n\nof licenses kept every promise\n\nFleet\nOn this slide\nLifecycle\nOn this slide\nCapacity\nOn this slide\nReliability\nOn this slide\n\nReliability\n\n315\n\nlicenses read\n\nReliability\n\n5\n\nnot reporting\n\nSupport ARR due\n\n$30.2M\n\nNext 12 months\n\nUsable capacity\n\n933.1 PB\n\nReporting arrays \u00b7 native usable basis\n\nHardware ends first\n\n76\n\nAmong support ends due in 12 months\n\nCapacity used\n\n400.4 PB\n\nReporting arrays \u00b7 native usable basis\n\nWho holds the other figures \u00b7 by account\n\nLifecycle\n\n399\nKentworth Biosciences\nGranholm Logistics\n8\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Fleet for one of the 2 accounts\n07 / 09",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 33,
+            "figures": [
+              "1,845",
+              "315",
+              "5",
+              "$30.2M",
+              "933.1 PB",
+              "76",
+              "400.4 PB"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 23,
+          "tooltipDetails": 23,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nService\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\nEscalations \u00b7 open escalations\n\n14\n\n5 Sev 1 cases open\n\nWhat it is made of \u00b7 native total\n\n14\nKentworth Biosciences\n\nCases\n\n719\n\ncases opened in the last 90 days\n\nExperience\n\n3.8 / 5\n\ncase satisfaction, last 12 months\n\nService\nOn this slide\n\nCases open\n\n530\n\nCurrent case queue\n\nEscalations on record\n\n55\n\nOpen and closed escalation records\n\nCases on record\n\n5,682\n\nAll native case records\n\nCase surveys\n\n38\n\nCSAT surveys \u00b7 last 12 months\n\nCases closed\n\n665\n\nLast 90 days\n\nWho holds the other figures \u00b7 by account\n\nCases\n\n698\nKentworth Biosciences\nGranholm Logistics\n21\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for one of the 2 accounts\n08 / 09",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 31,
+            "figures": [
+              "14",
+              "530",
+              "55",
+              "5,682",
+              "38",
+              "665"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nPORTFOLIO\nKentworth Biosciences and Granholm Logistics\n2 accounts\nWhere this review is thin\n4 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nKentworth Biosciences and Granholm Logistics\n\nA review that says where it cannot see is one a room can rely on.\n\n4\n4 subscription licenses cannot be measured: an array behind them is not reporting to Pure1.\n28\narrays are not phoning home (5 on subscription, 23 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n09 / 09",
+          "first": {
+            "id": "close",
+            "jobs": 23,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "count": 19,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nTerritory brief \u00b7 FY27 Q3\n\nEMEA \u00b7 France\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n2 accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe portfolio and where to look\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n05\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n09\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n12\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n17\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 19",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 16,
+          "tooltipDetails": 16,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nThe portfolio\nEMEA \u00b7 France\u2019s 2 accounts booked $1.2M in 12 months, 66% more than the 12 months before.\n\nBookings, 12 months\n\n$1.2M\n\n\u25b2 66% on the 12 months before\n\nAccounts\n\n2\n\nmedian health 68\n\nOpen pipeline\n\n$4.4M\n\n3 open deals\n\nRenewals due, 12 months\n\n$2.4M\n\n32 renewals \u00b7 10 within 90 days\n\nArrays installed\n\n113\n\n6 with support lapsed\n\nOpen escalations\n\n0\n\n1 Sev 1 case open\n\nAccount composition \u00b7 one node per selected account\n\nAlderman Digital\nA-0003\nRetail \u00b7 Grocery\n0 sub-accounts \u00b7 Account health 68 / 100\nHarrowgate Materials\nA-0034\nManufacturing \u00b7 Automotive\n0 sub-accounts \u00b7 Account health 68 / 100\n\nAccount health, each account on the scale\n\nUnder 55 \u00b7 0\n55 to 69 \u00b7 2\n70 and over \u00b7 0\nAlderman Digital \u00b7 68\nHarrowgate Materials \u00b7 68\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model, added up \u00b7 accounts register\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company profile for one of the 2 accounts\n02 / 19",
+          "first": {
+            "id": "ov",
+            "jobs": 38,
+            "figures": [
+              "$1.2M",
+              "$4.4M",
+              "$2.4M",
+              "113",
+              "0"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-book",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 18,
+          "tooltipDetails": 18,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nWhere the book sits\n\nEach figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.\n\nBookings, 12 months\n\n$1.2M\n\n4 bookings\n\nRenewals due, next 12 months\n\n$2.4M\n\n32 renewals\n\nOpen pipeline\n\n$4.4M\n\n3 open deals\n\nEach figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$770K\nAlderman Digital \u00b7 65%\n$409K\nHarrowgate Materials \u00b7 35%\n\nRenewals due, next 12 months\n\n$2.4M\nAlderman Digital \u00b7 98%\nHarrowgate Materials\n$50K \u00b7 2%\n\nOpen pipeline\n\n$4.2M\nAlderman Digital \u00b7 95%\nHarrowgate Materials\n$217K \u00b7 5%\nAlderman Digital\nHarrowgate Materials\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model: bookings, renewals and pipeline registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n03 / 19",
+          "first": {
+            "id": "p-book",
+            "jobs": 27,
+            "figures": [
+              "$1.2M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-look",
+          "kind": "story",
+          "master": true,
+          "children": 3,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 7,
+          "tooltipDetails": 7,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nWhat needs a look\n1 of 2 accounts carry at least one of these facts; Alderman Digital carries 4.\n\nEach fact read from the register its tab reads, as of 18 Aug 2026. A fact, not a judgement: what to do about it stays with the people in the room.\n\nAccount\nHealth\nRenewal due in 90 days\nDeal slipping\nBookings down a fifth or more\nSupport ends in 6 months\nArray 90% full\nSev 1 open\nAlderman Digital\n68\n10 \u00b7 $866K\n1 \u00b7 $2.6M\n\u00b7\n12 arrays\n\u00b7\n1 case\n\n1 account carries none of these: Harrowgate Materials.\n\nEverpure\nPowered by D&A\nSource \u00b7 Renewals, pipeline, bookings, systems and cases registers, each account as its own tab reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 19",
+          "first": {
+            "id": "p-look",
+            "jobs": 18,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nFinance\n\n02\n\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\nAcross 2 accounts: $1.2M booked in the last 12 months, $2.4M of renewals due in the next 12 and a modelled lifetime value of $36.8M.\n\nCLV$36.8M modelled lifetime value, net of cost\nSlide 06\nBookings$1.2M net bookings, last 12 months\nSlide 07\nRenewals$2.4M renewals due in the next 12 months\nSlide 08\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n05 / 19",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ltv",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 25,
+          "tooltipDetails": 25,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nFinance\nLifetime value\n\nLifetime value, account by account, each read as its own CLV tab reads it; an account the same colour on every slide.\n\nLifetime value \u00b7 In all\n\n$36.8M\n\nWhat it is made of \u00b7 native total\n\n$37.8M\n$24.8M\n$18.9M\nRealised\nContracted\nExpected\n\nAccounts modelled\n\n2\n\nNative lifetime-value model\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 $32.4M\n\n$33.8M\nRealised\n$19.7M\nContracted\n$16.9M\nExpected\n\nHarrowgate Materials \u00b7 $4.5M\n\n$4.0M\nRealised\n$5.1M\nContracted\n$2.1M\nExpected\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own CLV tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens CLV for one of the 2 accounts\n06 / 19",
+          "first": {
+            "id": "ltv",
+            "jobs": 31,
+            "figures": [
+              "$36.8M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "bk",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nFinance\nBookings\n\nBookings, last 12 months, account by account, each read as its own Bookings tab reads it; an account the same colour on every slide.\n\nBookings, last 12 months \u00b7 In all\n\n$1.2M\n\nWhat it is made of \u00b7 native total\n\n$663K\n$409K\nFlashBlade//E\nFlashBlade//S\nFlashArray//X\n$107K\n\nBooking count\n\n4\n\nLast 12 months\n\nBookings before\n\n$710K\n\nThe 12 months before\n\nAccount by account, each read as its own Bookings tab reads it\n\nAccounts with a record\n\n2\n\nNative Bookings model\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 $770K\n\n$663K\nFlashBlade//E\n$107K\nFlashArray//X\n\nHarrowgate Materials \u00b7 $409K\n\n$409K\nFlashBlade//S\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Bookings tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Bookings for one of the 2 accounts\n07 / 19",
+          "first": {
+            "id": "bk",
+            "jobs": 28,
+            "figures": [
+              "$1.2M",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rn",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 31,
+          "tooltipDetails": 31,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nFinance\nRenewals\n\nRenewals due, next 12 months, account by account, each read as its own Renewals tab reads it; an account the same colour on every slide.\n\nRenewals due, next 12 months \u00b7 In all\n\n$2.4M\n\nWhat it is made of \u00b7 native total\n\n$2.1M\n$341K\nNot started\nNot available to renew\n\nRenewals due\n\n32\n\nNext 12 months\n\nDue within 90 days\n\n$866K\n\nNext 90 days\n\nAccount by account, each read as its own Renewals tab reads it\n\nRenewals within 90 days\n\n10\n\nNext 90 days\n\nEvent renewal rate\n\n67%\n\nDecided renewal events \u00b7 last 12 months\n\nRenewed on time\n\n0\n\nEarly or on time \u00b7 last 12 months\n\nDecided renewal events\n\n3\n\nRenewed, lost or overdue \u00b7 last 12 months\n\nRenewed events\n\n2\n\nLast 12 months \u00b7 event count\n\nLost events\n\n0\n\nLast 12 months \u00b7 event count\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 $2.4M\n\n$2.0M\nNot started \u00b7 25 renewals\n$341K\n6 renewals\nNot available to renew\n$341K \u00b7 6 renewals\n\nHarrowgate Materials \u00b7 $50K\n\n$50K\nNot started \u00b7 1 renewal\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Renewals tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Renewals for one of the 2 accounts\n08 / 19",
+          "first": {
+            "id": "rn",
+            "jobs": 32,
+            "figures": [
+              "$2.4M",
+              "10",
+              "67%",
+              "0",
+              "3",
+              "2",
+              "0"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 7,
+          "tooltipDetails": 7,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nDeals\n\n03\n\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\nAcross 2 accounts: $4.4M of open pipeline and 42% off list.\n\nPipeline$4.4M open pipeline\nSlide 10\nPricing42% off list, every booking\nSlide 11\nWin/loss\nNothing on record\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n09 / 19",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 32,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pipe",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 14,
+          "tooltipDetails": 14,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nDeals\nOpen pipeline\n\nOpen pipeline, account by account, each read as its own Pipeline tab reads it; an account the same colour on every slide.\n\nOpen pipeline \u00b7 In all\n\n$4.4M\n\nWhat it is made of \u00b7 native total\n\n$4.4M\nGrowth\n\nOpen deals\n\n3\n\nCurrent open pipeline\n\nAccounts with a record\n\n2\n\nNative Open pipeline model\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 $4.2M\n\n$4.2M\nGrowth\n\nHarrowgate Materials \u00b7 $217K\n\n$217K\nGrowth\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Pipeline tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pipeline for one of the 2 accounts\n10 / 19",
+          "first": {
+            "id": "pipe",
+            "jobs": 25,
+            "figures": [
+              "$4.4M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "pr",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 18,
+          "tooltipDetails": 18,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nDeals\nPricing\n\nOff list, every booking, account by account, each read as its own Pricing tab reads it; an account the same colour on every slide.\n\nOff list, every booking \u00b7 Across the portfolio\n\n42%\n\nEvery booking \u00b7 native pricing basis\n\nOff list\n\n0%\n35%\n70%\n\nNet at booking\n\n$37.8M\n\nEvery booking \u00b7 native pricing basis\n\nAt list\n\n$65.4M\n\nEvery booking \u00b7 native pricing basis\n\nAccount by account, each read as its own Pricing tab reads it\n\nApprovals in flight\n\n0\n\nCurrent approval records\n\nThe spread\n\n5 points\n\nAccounts with a record\n\n2\n\nNative Pricing model\n\nOff list, one scale \u00b7 0% to 70%\n\nHarrowgate Materials\n$4.0M net of $7.5M at list\n0%\n70%\n47%\nAlderman Digital\n$33.8M net of $57.9M at list\n0%\nlarge deals\n70%\n42%\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Pricing tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pricing for one of the 2 accounts\n11 / 19",
+          "first": {
+            "id": "pr",
+            "jobs": 35,
+            "figures": [
+              "42%",
+              "0",
+              "5 points",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 10,
+          "tooltipDetails": 10,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\n\n04\n\nInstall base\n\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n\nAcross 2 accounts: 113 arrays, 26 with support ending within 12 months, 39% of usable capacity used and 87% of licenses kept every promise.\n\nFleet113 arrays installed\nSlide 13\nLifecycle26 arrays whose support ends within 12 months\nSlide 14\nCapacity39% of usable capacity used\nSlide 15\nReliability87% of licenses kept every promise\nSlide 16\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n12 / 19",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 33,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "fleet",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\nInstalled base\n\nArrays installed, account by account, each read as its own Fleet tab reads it; an account the same colour on every slide.\n\nArrays installed \u00b7 In all\n\n113\n\nWhat it is made of \u00b7 native total\n\n80\n27\n6\nIn support\nEnd of life by FY28\nSupport lapsed\n\nAccounts with a record\n\n2\n\nNative Installed base model\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 100\n\n72\nIn support\n22\nEnd of life by FY28\nSupport lapsed\n6\nSupport lapsed\n6\n\nHarrowgate Materials \u00b7 13\n\n8\nIn support\n5\nEnd of life by FY28\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Fleet tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Fleet for one of the 2 accounts\n13 / 19",
+          "first": {
+            "id": "fleet",
+            "jobs": 30,
+            "figures": [
+              "113"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "lc",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 38,
+          "tooltipDetails": 38,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\nLifecycle\n\nSupport ends within 12 months, account by account, each read as its own Lifecycle tab reads it; an account the same colour on every slide.\n\nSupport ends within 12 months \u00b7 In all\n\n26\n\nWhat it is made of \u00b7 native total\n\n12\n14\n81\n6\nWithin 6 months\n6 to 12 months\nLater\nLapsed\n\nSupport ARR due\n\n$1.5M\n\nNext 12 months\n\nHardware ends first\n\n5\n\nAmong support ends due in 12 months\n\nAccount by account, each read as its own Lifecycle tab reads it\n\nSupport ARR due soon\n\n$713K\n\nWithin 6 months\n\nHardware-first records\n\n45\n\nAll non-lapsed support records\n\nLapsed support ARR\n\n$243K\n\nAlready-lapsed support records\n\nSupport records\n\n113\n\nAll native support-term records\n\nAccounts with a record\n\n2\n\nNative Lifecycle model\n\nAccount by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 25\n\n12\nWithin 6 months\n13\n6 to 12 months\n69\nLater\nLapsed\n6\n\nHarrowgate Materials \u00b7 1\n\n1\n6 to 12 months\n12\nLater\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Lifecycle tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Lifecycle for one of the 2 accounts\n14 / 19",
+          "first": {
+            "id": "lc",
+            "jobs": 36,
+            "figures": [
+              "26",
+              "$713K",
+              "45",
+              "$243K",
+              "113",
+              "2"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "cp",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 39,
+          "tooltipDetails": 39,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\nCapacity\n\nUsable capacity used, account by account, each read as its own Capacity tab reads it; an account the same colour on every slide.\n\nUsable capacity used \u00b7 Across the portfolio\n\n39%\n\nWhat it is made of \u00b7 native total\n\n90\n11\n8\nUnder 60%\n60 to 79%\n80 to 89%\n\nUsable capacity\n\n56.7 PB\n\nReporting arrays \u00b7 native usable basis\n\nCapacity used\n\n22.3 PB\n\nReporting arrays \u00b7 native usable basis\n\nAccount by account, each read as its own Capacity tab reads it\n\nRaw capacity\n\n73.8 PB\n\nNative capacity-model fleet\n\nNot reporting\n\n4\n\nArrays without a capacity reading\n\nSites\n\n7\n\nNative capacity-model sites\n\nFilling up\n\n78\n\nReporting arrays \u00b7 positive 30-day growth\n\nAt least 80% full\n\n8\n\nReporting arrays\n\nArrays in scope\n\n113\n\nReporting and non-reporting arrays\n\nAccount by account \u00b7 each band its own whole\n\nHarrowgate Materials \u00b7 51%\n\n9\nUnder 60%\n1\n60 to 79%\n3\n80 to 89%\n\nAlderman Digital \u00b7 37%\n\n81\nUnder 60%\n10\n60 to 79%\n5\n80 to 89%\n5\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Capacity tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Capacity for one of the 2 accounts\n15 / 19",
+          "first": {
+            "id": "cp",
+            "jobs": 36,
+            "figures": [
+              "39%",
+              "73.8 PB",
+              "4",
+              "7",
+              "78",
+              "8",
+              "113"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "rel",
+          "kind": "frame",
+          "master": true,
+          "children": 0,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\nReliability\nReliability: 87% kept every promise across 2 accounts; Alderman Digital 92%, Harrowgate Materials 60%.\n\nKept every promise, account by account, each read as its own Reliability tab reads it; an account the same colour on every slide.\n\n87%\nAcross the portfolio\n30 licenses read\nTHE SPREAD\n32 points\nfrom 60% to 92%\n\nACCOUNT CONTRIBUTION \u00b7 NATIVE SCALE\n\nAlderman Digital\n2 missed \u00b7 25 licenses\n92%\n21\nKept\n\nClose call 2\nMissed 2\n\nHarrowgate Materials\n2 missed \u00b7 5 licenses\n60%\n2\nKept\n1\nClose call\n2\nMissed\nAll 87%\nWHAT IT IS MADE OF\n23\nKept\n4\nMissed\n\nClose call 3\n\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own Reliability tab, as its review reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Reliability for one of the 2 accounts\n16 / 19",
+          "first": {
+            "id": "rel",
+            "jobs": 17,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "divider",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nService\n\n05\n\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\nAcross 2 accounts: 0 open escalations, 41 cases opened in 90 days and case satisfaction of 4.4 out of 5.\n\nService\nSlide 18\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n17 / 19",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 30,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "svc",
+          "kind": "story",
+          "master": true,
+          "children": 3,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 3,
+          "tooltipDetails": 3,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nService\nService\n\nNothing of this kind on file for these accounts.\n\nNothing of this kind on file for these accounts.\n\n2 accounts read\n\nAlderman Digital\nHarrowgate Materials\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for one of the 2 accounts\n18 / 19",
+          "first": {
+            "id": "svc",
+            "jobs": 20,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nWhere this review is thin\n3 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nEMEA \u00b7 France\n\nA review that says where it cannot see is one a room can rely on.\n\n4\narrays are not phoning home (0 on subscription, 4 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n19 / 19",
+          "first": {
+            "id": "close",
+            "jobs": 21,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "count": 9,
+      "slides": [
+        {
+          "id": "cover",
+          "kind": "cover",
+          "master": true,
+          "children": 1,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 2,
+          "tooltipDetails": 2,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\n\nTerritory brief \u00b7 FY27 Q3\n\nEMEA \u00b7 France\n\nPresented by Ankur Pansara, Sales \u00b7 Sales leadership\n\n2 accounts \u00b7 Registers as of 18 Aug 2026 \u00b7 Internal \u00b7 Confidential\n\n01\nOverview\nThe portfolio and where to look\n02\n02\nFinance\nCLV \u00b7 Bookings \u00b7 Renewals\n05\n03\nDeals\nPipeline \u00b7 Pricing \u00b7 Win/loss\n06\n04\nInstall base\nFleet \u00b7 Lifecycle \u00b7 Capacity \u00b7 Reliability\n07\n05\nService\nEscalations \u00b7 Cases \u00b7 Experience\n08\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n01 / 09",
+          "first": {
+            "id": "cover",
+            "jobs": 0,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ov",
+          "kind": "story",
+          "master": true,
+          "children": 5,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 16,
+          "tooltipDetails": 16,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nThe portfolio\nEMEA \u00b7 France\u2019s 2 accounts booked $1.2M in 12 months, 66% more than the 12 months before.\n\nBookings, 12 months\n\n$1.2M\n\n\u25b2 66% on the 12 months before\n\nAccounts\n\n2\n\nmedian health 68\n\nOpen pipeline\n\n$4.4M\n\n3 open deals\n\nRenewals due, 12 months\n\n$2.4M\n\n32 renewals \u00b7 10 within 90 days\n\nArrays installed\n\n113\n\n6 with support lapsed\n\nOpen escalations\n\n0\n\n1 Sev 1 case open\n\nAccount composition \u00b7 one node per selected account\n\nAlderman Digital\nA-0003\nRetail \u00b7 Grocery\n0 sub-accounts \u00b7 Account health 68 / 100\nHarrowgate Materials\nA-0034\nManufacturing \u00b7 Automotive\n0 sub-accounts \u00b7 Account health 68 / 100\n\nAccount health, each account on the scale\n\nUnder 55 \u00b7 0\n55 to 69 \u00b7 2\n70 and over \u00b7 0\nAlderman Digital \u00b7 68\nHarrowgate Materials \u00b7 68\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model, added up \u00b7 accounts register\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Company profile for one of the 2 accounts\n02 / 09",
+          "first": {
+            "id": "ov",
+            "jobs": 38,
+            "figures": [
+              "$1.2M",
+              "$4.4M",
+              "$2.4M",
+              "113",
+              "0"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-book",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 18,
+          "tooltipDetails": 18,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nWhere the book sits\n\nEach figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.\n\nBookings, 12 months\n\n$1.2M\n\n4 bookings\n\nRenewals due, next 12 months\n\n$2.4M\n\n32 renewals\n\nOpen pipeline\n\n$4.4M\n\n3 open deals\n\nEach figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$770K\nAlderman Digital \u00b7 65%\n$409K\nHarrowgate Materials \u00b7 35%\n\nRenewals due, next 12 months\n\n$2.4M\nAlderman Digital \u00b7 98%\nHarrowgate Materials\n$50K \u00b7 2%\n\nOpen pipeline\n\n$4.2M\nAlderman Digital \u00b7 95%\nHarrowgate Materials\n$217K \u00b7 5%\nAlderman Digital\nHarrowgate Materials\nEverpure\nPowered by D&A\nSource \u00b7 Each account\u2019s own review model: bookings, renewals and pipeline registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n03 / 09",
+          "first": {
+            "id": "p-book",
+            "jobs": 27,
+            "figures": [
+              "$1.2M"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "p-look",
+          "kind": "story",
+          "master": true,
+          "children": 3,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 7,
+          "tooltipDetails": 7,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nOverview\nWhat needs a look\n1 of 2 accounts carry at least one of these facts; Alderman Digital carries 4.\n\nEach fact read from the register its tab reads, as of 18 Aug 2026. A fact, not a judgement: what to do about it stays with the people in the room.\n\nAccount\nHealth\nRenewal due in 90 days\nDeal slipping\nBookings down a fifth or more\nSupport ends in 6 months\nArray 90% full\nSev 1 open\nAlderman Digital\n68\n10 \u00b7 $866K\n1 \u00b7 $2.6M\n\u00b7\n12 arrays\n\u00b7\n1 case\n\n1 account carries none of these: Harrowgate Materials.\n\nEverpure\nPowered by D&A\nSource \u00b7 Renewals, pipeline, bookings, systems and cases registers, each account as its own tab reads it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n04 / 09",
+          "first": {
+            "id": "p-look",
+            "jobs": 18,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-fin",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 32,
+          "tooltipDetails": 32,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nFinance\nFinance\n\nCLV \u00b7 Bookings \u00b7 Renewals\n\nCLV \u00b7 modelled lifetime value, net of cost\n\n$36.8M\n\n2 accounts modelled\n\nWhat it is made of \u00b7 native total\n\n$32.4M\n$4.5M\nAlderman Digital\nHarrowgate Materials\n\nBookings\n\n$1.2M\n\nnet bookings, last 12 months\n\nRenewals\n\n$2.4M\n\nrenewals due in the next 12 months\n\nCLV\nOn this slide\nBookings\nOn this slide\nRenewals\nOn this slide\n\nBooking count\n\n4\n\nLast 12 months\n\nRenewals due\n\n32\n\nNext 12 months\n\nBookings before\n\n$710K\n\nThe 12 months before\n\nDue within 90 days\n\n$866K\n\nNext 90 days\n\nRenewals within 90 days\n\n10\n\nNext 90 days\n\nEvent renewal rate\n\n67%\n\nDecided renewal events \u00b7 last 12 months\n\nWho holds the other figures \u00b7 each band its own whole\n\nBookings\n\n$770K\nAlderman Digital\n$409K\nHarrowgate Materials\n\nRenewals\n\n$2.4M\nAlderman Digital\nHarrowgate Materials\n$50K\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 CLV, Bookings, Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens CLV for one of the 2 accounts\n05 / 09",
+          "first": {
+            "id": "ch-fin",
+            "jobs": 37,
+            "figures": [
+              "$36.8M",
+              "4",
+              "32",
+              "$710K",
+              "$866K",
+              "10",
+              "67%"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-deals",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 19,
+          "tooltipDetails": 19,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nDeals\nDeals\n\nPipeline \u00b7 Pricing \u00b7 Win/loss\n\nPipeline \u00b7 open pipeline\n\n$4.4M\n\n3 open deals\n\nWhat it is made of \u00b7 native total\n\n$4.2M\nAlderman Digital\nHarrowgate Materials\n$217K\n\nPricing\n\n42%\n\noff list, every booking\n\nPipeline\nOn this slide\nPricing\nOn this slide\nWin/loss\nNothing on record\n\nOpen deals\n\n3\n\nCurrent open pipeline\n\nNet at booking\n\n$37.8M\n\nEvery booking \u00b7 native pricing basis\n\nAt list\n\n$65.4M\n\nEvery booking \u00b7 native pricing basis\n\nApprovals in flight\n\n0\n\nCurrent approval records\n\nPricing \u00b7 off list, every booking\n\nEvery booking \u00b7 native pricing basis\n\nOff list\n\n0%\n35%\n70%\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Pipeline, Pricing, Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Pipeline for one of the 2 accounts\n06 / 09",
+          "first": {
+            "id": "ch-deals",
+            "jobs": 29,
+            "figures": [
+              "$4.4M",
+              "3",
+              "$37.8M",
+              "$65.4M",
+              "0"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-ib",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 31,
+          "tooltipDetails": 31,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nInstall base\nInstall base\n\n87% of licenses kept every promise.\n\nFleet \u00b7 arrays installed\n\n113\n\nWhat it is made of \u00b7 native total\n\n100\n13\nAlderman Digital\nHarrowgate Materials\n\nLifecycle\n\n26\n\narrays whose support ends within 12 months\n\nCapacity\n\n39%\n\nof usable capacity used\n\nReliability\n\n87%\n\nof licenses kept every promise\n\nFleet\nOn this slide\nLifecycle\nOn this slide\nCapacity\nOn this slide\nReliability\nOn this slide\n\nReliability\n\n30\n\nlicenses read\n\nSupport ARR due\n\n$1.5M\n\nNext 12 months\n\nUsable capacity\n\n56.7 PB\n\nReporting arrays \u00b7 native usable basis\n\nHardware ends first\n\n5\n\nAmong support ends due in 12 months\n\nCapacity used\n\n22.3 PB\n\nReporting arrays \u00b7 native usable basis\n\nSupport ARR due soon\n\n$713K\n\nWithin 6 months\n\nWho holds the other figures \u00b7 by account\n\nLifecycle\n\n25\nAlderman Digital\n1\nHarrowgate Materials\n1\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Fleet, Lifecycle, Capacity, Reliability\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Fleet for one of the 2 accounts\n07 / 09",
+          "first": {
+            "id": "ch-ib",
+            "jobs": 33,
+            "figures": [
+              "113",
+              "30",
+              "$1.5M",
+              "56.7 PB",
+              "5",
+              "22.3 PB",
+              "$713K"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "ch-svc",
+          "kind": "story",
+          "master": true,
+          "children": 6,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 22,
+          "tooltipDetails": 22,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nService\nService\n\nEscalations \u00b7 Cases \u00b7 Experience\n\nEscalations \u00b7 open escalations\n\n0\n\n1 Sev 1 case open\n\nNative record\n\nNo primary breakdown on file for this metric\n\nCases\n\n41\n\ncases opened in the last 90 days\n\nExperience\n\n4.4 / 5\n\ncase satisfaction, last 12 months\n\nService\nOn this slide\n\nCases open\n\n31\n\nCurrent case queue\n\nEscalations on record\n\n1\n\nOpen and closed escalation records\n\nCases on record\n\n310\n\nAll native case records\n\nCase surveys\n\n8\n\nCSAT surveys \u00b7 last 12 months\n\nCases closed\n\n37\n\nLast 90 days\n\nWho holds the other figures \u00b7 by account\n\nCases\n\n37\nAlderman Digital\n4\nHarrowgate Materials\n4\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel \u00b7 Escalations, Cases, Experience\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for one of the 2 accounts\n08 / 09",
+          "first": {
+            "id": "ch-svc",
+            "jobs": 30,
+            "figures": [
+              "0",
+              "31",
+              "1",
+              "310",
+              "8",
+              "37"
+            ]
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        },
+        {
+          "id": "close",
+          "kind": "story",
+          "master": true,
+          "children": 4,
+          "invisible": [],
+          "jobs": 0,
+          "outs": 0,
+          "animations": 0,
+          "tooltipTargets": 8,
+          "tooltipDetails": 8,
+          "tooltipKinds": [
+            null
+          ],
+          "missing": 0,
+          "invalid": [],
+          "text": "Sentinel\nTERRITORY\nEMEA \u00b7 France\n2 accounts\nWhere this review is thin\n3 things limit what this review can show.\nRegisters as of\n18 Aug 2026\nFY27 Q3\nAccount\nEMEA \u00b7 France\n\nA review that says where it cannot see is one a room can rely on.\n\n4\narrays are not phoning home (0 on subscription, 4 owned), so their health, fill and uptime go unseen.\nModelled\nEnergy efficiency on subscription licenses is modelled: the register holds no reading of it (KI-70).\n6\nregisters are mocked in this prototype: revenue quality, trend, opportunity risk, forecast calls, team, targets.\nEverpure\nPowered by D&A\nSource \u00b7 Sentinel registers as of 18 Aug 2026\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\n09 / 09",
+          "first": {
+            "id": "close",
+            "jobs": 23,
+            "figures": []
+          },
+          "replay": {
+            "invisible": [],
+            "jobs": 0,
+            "animations": 0
+          }
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "bk": {
+      "text": "Bookings on record \u00b7 since May 2023\n$138.1M\n\ncustomer since Jul 2018\n\nBy fiscal quarter \u00b7 every booking on record\n\nFY24 Q2\n$20.3M\nFY24 Q3\n$20.0M\nFY24 Q4\n$17.9M\nFY26 Q2\n$21.3M\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings \u2026",
+      "rows": 0,
+      "x": 66,
+      "y": 397,
+      "w": 310,
+      "h": 275.734375,
+      "within": true
+    },
+    "rn": {
+      "text": "Q1 FY28\n$3.4M\n\nDue by quarter \u00b7 Q3 FY27 to Q2 FY28\n\nQ3 FY27\n$4.5M\nQ4 FY27\n$1.1M\nQ1 FY28\n$3.4M\nQ2 FY28\n$0\n\nAs of 18 Aug 2026 \u00b7 Financials \u203a Renewals",
+      "rows": 0,
+      "x": 494,
+      "y": 67,
+      "w": 310,
+      "h": 224.734375,
+      "within": true
+    },
+    "ltv": {
+      "text": "Realised\n$614.3M\n\nModel revenue by status\n\nRealised\n$614.3M\nContracted\n$342.3M\nExpected\n$266.7M\n\nAs of 18 Aug 2026 \u00b7 Overview lifetime value, a model: rates are inputs, not register data",
+      "rows": 0,
+      "x": 400,
+      "y": 89,
+      "w": 310,
+      "h": 213.375,
+      "within": true
+    },
+    "pipe": {
+      "text": "In advanced stages\n48%\n\nNegotiating, Finalising decision, Awaiting PO\n\nNative percentage scale\n\nRecorded amount\n$7.9M\nDeals\n4\n\nAs of 18 Aug 2026 \u00b7 Opportunities register, the Deals tab\u2019s own model",
+      "rows": 2,
+      "x": 73,
+      "y": 169,
+      "w": 310,
+      "h": 217.6875,
+      "within": true
+    },
+    "lc": {
+      "text": "Installed 2018\n91 arrays\n\nCalendar year installed\n\nSupport ends first\n55\nHardware ends first\n20\nLapsed\n16\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+      "rows": 3,
+      "x": 16,
+      "y": 432,
+      "w": 310,
+      "h": 197.53125,
+      "within": true
+    },
+    "cp": {
+      "text": "Install base health\n70 of 100\n\nRecorded scale\n\nStatus\nWatch\nmeasures on track\n3 / 5\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+      "rows": 2,
+      "x": 48,
+      "y": 206,
+      "w": 310,
+      "h": 180.6875,
+      "within": true
+    },
+    "svc": {
+      "text": "HW \u00b7 Median age\n324 d\n\nAge of currently open cases \u00b7 at the as-of date\n\nOpen now\n402\n\nAs of 18 Aug 2026 \u00b7 Escalations and cases registers",
+      "rows": 1,
+      "x": 243,
+      "y": 384,
+      "w": 310,
+      "h": 137.84375,
+      "within": true
+    }
+  },
+  "findings": [
+    "bk: keyboard focus detail",
+    "ltv: keyboard focus detail",
+    "pipe: keyboard focus detail",
+    "lc: keyboard focus detail",
+    "cp: keyboard focus detail",
+    "svc: keyboard focus detail",
+    "fullscreen tooltip portal",
+    "touch long-press detail",
+    "narrow tooltip bounds"
+  ],
+  "errors": [],
+  "skipped": [
+    "70-account sweep",
+    "full role matrix",
+    "real-device/FPS certification",
+    "content edits to Reliability",
+    "PDF export certification"
+  ],
+  "instances": 84
+}

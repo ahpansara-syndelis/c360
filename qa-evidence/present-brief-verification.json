@@ -1,0 +1,2356 @@
+{
+ "url": "http://127.0.0.1:8772/present-brief.html?quick#a/P-002",
+ "errors": [],
+ "findings": [],
+ "checks": {
+  "first_render": {
+   "id": "cover",
+   "depth": "brief",
+   "n": 9,
+   "ids": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "ch-deals",
+    "ch-ib",
+    "ch-svc",
+    "close"
+   ],
+   "go": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "ch-deals",
+    "ch-ib",
+    "ch-svc",
+    "close"
+   ],
+   "strips": 9,
+   "needed": [
+    "dk2b:bk",
+    "rn",
+    "pipe",
+    "pr",
+    "wl",
+    "fleet",
+    "lc",
+    "cp",
+    "svc"
+   ]
+  },
+  "slides_1440": {
+   "cover": {
+    "kind": "cover",
+    "leaves": 33,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ov": {
+    "kind": "story",
+    "leaves": 69,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "since": {
+    "kind": "story",
+    "leaves": 68,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "health": {
+    "kind": "story",
+    "leaves": 64,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-fin": {
+    "kind": "area",
+    "leaves": 52,
+    "chart": {
+     "native": true,
+     "kind": "product-bars",
+     "metric": "bk",
+     "trace": [
+      {
+       "shown": "$24.1M",
+       "label": "FlashArray//X",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$18.3M",
+       "label": "FlashBlade//S",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$7.5M",
+       "label": "FlashArray//XL",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$4.3M",
+       "label": "FlashBlade//E",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$973K",
+       "label": "Cloud Block Store",
+       "src": "native area strip part (title)"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-deals": {
+    "kind": "area",
+    "leaves": 49,
+    "chart": {
+     "native": true,
+     "kind": "band",
+     "metric": "pipe",
+     "trace": [
+      {
+       "shown": "$12.0M",
+       "label": "Growth",
+       "line": "",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$4.6M",
+       "label": "Renewals",
+       "line": "",
+       "src": "native area strip part (title)"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-ib": {
+    "kind": "area",
+    "leaves": 56,
+    "chart": {
+     "native": true,
+     "kind": "field",
+     "metric": "fleet",
+     "trace": [
+      {
+       "shown": "1,214",
+       "label": "In support",
+       "marks": 1214,
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "444",
+       "label": "End of life by FY28",
+       "marks": 444,
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "122",
+       "label": "Support lapsed",
+       "marks": 122,
+       "src": "native area strip part (title)"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-svc": {
+    "kind": "area",
+    "leaves": 47,
+    "chart": {
+     "native": true,
+     "kind": "escalation-days",
+     "metric": "esc",
+     "trace": [
+      {
+       "shown": "0 days … 491 days open",
+       "label": "axis",
+       "src": "native track labels"
+      },
+      {
+       "shown": "14 marks",
+       "label": "Escalations",
+       "src": "native track marks (count = 14)"
+      },
+      {
+       "shown": "The oldest open 491 days",
+       "label": "oldest",
+       "src": "native row fact"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "close": {
+    "kind": "story",
+    "leaves": 28,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   }
+  },
+  "full_depth_chapter": {
+   "depth": "full",
+   "n": 19,
+   "kind": "divider",
+   "drill": false
+  },
+  "tab_routes": {
+   "bk": [
+    "revenue",
+    "Bookings"
+   ],
+   "cp": [
+    "install-base",
+    "Capacity"
+   ],
+   "fleet": [
+    "install-base",
+    "Fleet"
+   ],
+   "lc": [
+    "install-base",
+    "Lifecycle"
+   ],
+   "pipe": [
+    "deals",
+    "Pipeline"
+   ],
+   "pr": [
+    "deals",
+    "Pricing"
+   ],
+   "rn": [
+    "revenue",
+    "Renewals"
+   ],
+   "svc": [
+    "service",
+    null
+   ],
+   "wl": [
+    "deals",
+    "Win/loss"
+   ]
+  },
+  "rel_row": {
+   "native": [
+    {
+     "tab": "rel",
+     "k": "Reliability",
+     "fig": "76%",
+     "cap": "of licenses kept every promise",
+     "chip": "Uptime 99.9932%",
+     "facts": [
+      "295 licenses read",
+      "5 not reporting"
+     ]
+    }
+   ],
+   "shown": [
+    {
+     "id": "rel",
+     "tab": "rel",
+     "k": "Reliability",
+     "fig": "76%",
+     "unit": "",
+     "cap": "of licenses kept every promise",
+     "chip": "",
+     "role": "sup"
+    }
+   ]
+  },
+  "drill_comments_alerts": {
+   "cover": {
+    "want": null,
+    "button": false,
+    "parts": 2,
+    "tagged": "Title · Kentworth Biosciences",
+    "pins": 1,
+    "alerts": {
+     "all": 0,
+     "preset": 0,
+     "keys": []
+    }
+   },
+   "ov": {
+    "want": [
+     "company",
+     "Company profile"
+    ],
+    "button": true,
+    "route": {
+     "section": "company",
+     "view": "Company profile",
+     "url": "#a/P-002?s=company&v=Company%20profile"
+    },
+    "reopened_on": "ov",
+    "parts": 24,
+    "tagged": "Tile · Strategic",
+    "pins": 1,
+    "alerts": {
+     "all": 20,
+     "preset": 0,
+     "keys": []
+    }
+   },
+   "since": {
+    "want": [
+     "overview",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "overview",
+     "view": null,
+     "url": "#a/P-002"
+    },
+    "reopened_on": "since",
+    "parts": 21,
+    "tagged": "Tile · Escalations open",
+    "pins": 1,
+    "alerts": {
+     "all": 29,
+     "preset": 0,
+     "keys": []
+    }
+   },
+   "health": {
+    "want": [
+     "overview",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "overview",
+     "view": null,
+     "url": "#a/P-002"
+    },
+    "reopened_on": "health",
+    "parts": 16,
+    "tagged": "Tile · Financial",
+    "pins": 1,
+    "alerts": {
+     "all": 38,
+     "preset": 0,
+     "keys": []
+    }
+   },
+   "ch-fin": {
+    "want": [
+     "revenue",
+     "Bookings"
+    ],
+    "button": true,
+    "route": {
+     "section": "revenue",
+     "view": "Bookings",
+     "url": "#a/P-002?s=revenue&v=Bookings"
+    },
+    "reopened_on": "ch-fin",
+    "parts": 16,
+    "tagged": "Tile · Average booking",
+    "pins": 1,
+    "alerts": {
+     "all": 22,
+     "preset": 2,
+     "keys": [
+      "row:Bookings",
+      "row:Renewals"
+     ]
+    }
+   },
+   "ch-deals": {
+    "want": [
+     "deals",
+     "Pipeline"
+    ],
+    "button": true,
+    "route": {
+     "section": "deals",
+     "view": "Pipeline",
+     "url": "#a/P-002?s=deals&v=Pipeline"
+    },
+    "reopened_on": "ch-deals",
+    "parts": 14,
+    "tagged": "Tile · In advanced stages",
+    "pins": 1,
+    "alerts": {
+     "all": 22,
+     "preset": 3,
+     "keys": [
+      "row:Pipeline",
+      "row:Pricing",
+      "row:Win/loss"
+     ]
+    }
+   },
+   "ch-ib": {
+    "want": [
+     "install-base",
+     "Fleet"
+    ],
+    "button": true,
+    "route": {
+     "section": "install-base",
+     "view": "Fleet",
+     "url": "#a/P-002?s=install-base&v=Fleet"
+    },
+    "reopened_on": "ch-ib",
+    "parts": 20,
+    "tagged": "Tile · Install base health",
+    "pins": 1,
+    "alerts": {
+     "all": 22,
+     "preset": 4,
+     "keys": [
+      "row:Fleet",
+      "row:Lifecycle",
+      "row:Capacity",
+      "row:Reliability"
+     ]
+    }
+   },
+   "ch-svc": {
+    "want": [
+     "service",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "service",
+     "view": null,
+     "url": "#a/P-002?s=service"
+    },
+    "reopened_on": "ch-svc",
+    "parts": 11,
+    "tagged": "Tile · Open now",
+    "pins": 1,
+    "alerts": {
+     "all": 17,
+     "preset": 3,
+     "keys": [
+      "row:Escalations",
+      "row:Cases",
+      "row:Experience"
+     ]
+    }
+   },
+   "close": {
+    "want": null,
+    "button": false,
+    "parts": 8,
+    "tagged": "Figure · Registers as of 18 Aug 2026",
+    "pins": 1,
+    "alerts": {
+     "all": 0,
+     "preset": 0,
+     "keys": []
+    }
+   }
+  },
+  "roles": {
+   "checks": {
+    "sales.dm CLV locked": true,
+    "tech.mgr Bookings locked": true,
+    "fin.an Install base locked": true,
+    "no row or tile from a locked tab": true
+   },
+   "slides": {
+    "sales.dm|ch-fin": {
+     "kind": "area",
+     "rows": [
+      "bk",
+      "rn"
+     ],
+     "tiles": [
+      "bk",
+      "rn",
+      "bk",
+      "rn"
+     ],
+     "index": [
+      "CLV:lk",
+      "Bookings:on",
+      "Renewals:on"
+     ],
+     "lead": "bk",
+     "locked": [
+      "ltv"
+     ],
+     "full": [
+      "bk",
+      "rn"
+     ],
+     "outside": 2,
+     "drill": true
+    },
+    "sales.dm|ch-deals": {
+     "kind": "area",
+     "rows": [
+      "pipe",
+      "pr",
+      "wl"
+     ],
+     "tiles": [
+      "pipe",
+      "pr",
+      "wl",
+      "pipe"
+     ],
+     "index": [
+      "Pipeline:on",
+      "Pricing:on",
+      "Win/loss:on"
+     ],
+     "lead": "pipe",
+     "locked": [],
+     "full": [
+      "pipe",
+      "pr",
+      "wl"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "sales.dm|ch-ib": {
+     "kind": "area",
+     "rows": [
+      "fleet",
+      "lc",
+      "cp",
+      "rel"
+     ],
+     "tiles": [
+      "fleet",
+      "lc",
+      "cp",
+      "fleet"
+     ],
+     "index": [
+      "Fleet:on",
+      "Lifecycle:on",
+      "Capacity:on",
+      "Reliability:on"
+     ],
+     "lead": "fleet",
+     "locked": [],
+     "full": [
+      "fleet",
+      "lc",
+      "cp",
+      "rel"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "sales.dm|ch-svc": {
+     "kind": "area",
+     "rows": [
+      "svc",
+      "svc",
+      "svc"
+     ],
+     "tiles": [
+      "svc",
+      "svc",
+      "svc",
+      "svc"
+     ],
+     "index": [
+      "Service:on"
+     ],
+     "lead": "svc",
+     "locked": [],
+     "full": [
+      "svc"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "tech.mgr|ch-fin": {
+     "kind": "area",
+     "rows": [
+      "rn"
+     ],
+     "tiles": [
+      "rn",
+      "rn",
+      "rn",
+      "rn"
+     ],
+     "index": [
+      "CLV:lk",
+      "Bookings:lk",
+      "Renewals:on"
+     ],
+     "lead": "rn",
+     "locked": [
+      "ltv",
+      "bk"
+     ],
+     "full": [
+      "rn"
+     ],
+     "outside": 4,
+     "drill": true
+    },
+    "tech.mgr|ch-deals": {
+     "kind": "area",
+     "rows": [
+      "pipe"
+     ],
+     "tiles": [],
+     "index": [
+      "Pipeline:on",
+      "Pricing:lk",
+      "Win/loss:lk"
+     ],
+     "lead": "pipe",
+     "locked": [
+      "pr",
+      "wl"
+     ],
+     "full": [],
+     "outside": 4,
+     "drill": true
+    },
+    "tech.mgr|ch-ib": {
+     "kind": "area",
+     "rows": [
+      "fleet",
+      "lc",
+      "cp",
+      "rel"
+     ],
+     "tiles": [
+      "fleet",
+      "lc",
+      "cp",
+      "fleet"
+     ],
+     "index": [
+      "Fleet:on",
+      "Lifecycle:on",
+      "Capacity:on",
+      "Reliability:on"
+     ],
+     "lead": "fleet",
+     "locked": [],
+     "full": [
+      "fleet",
+      "lc",
+      "cp",
+      "rel"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "tech.mgr|ch-svc": {
+     "kind": "area",
+     "rows": [
+      "svc",
+      "svc",
+      "svc"
+     ],
+     "tiles": [
+      "svc",
+      "svc",
+      "svc",
+      "svc"
+     ],
+     "index": [
+      "Service:on"
+     ],
+     "lead": "svc",
+     "locked": [],
+     "full": [
+      "svc"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "fin.an|ch-fin": {
+     "kind": "area",
+     "rows": [
+      "bk",
+      "rn"
+     ],
+     "tiles": [
+      "bk",
+      "rn",
+      "bk",
+      "rn"
+     ],
+     "index": [
+      "CLV:lk",
+      "Bookings:on",
+      "Renewals:on"
+     ],
+     "lead": "bk",
+     "locked": [
+      "ltv"
+     ],
+     "full": [
+      "bk",
+      "rn"
+     ],
+     "outside": 2,
+     "drill": true
+    },
+    "fin.an|ch-deals": {
+     "kind": "area",
+     "rows": [
+      "pipe",
+      "pr",
+      "wl"
+     ],
+     "tiles": [
+      "pipe",
+      "pr",
+      "wl",
+      "pipe"
+     ],
+     "index": [
+      "Pipeline:on",
+      "Pricing:on",
+      "Win/loss:on"
+     ],
+     "lead": "pipe",
+     "locked": [],
+     "full": [
+      "pipe",
+      "pr",
+      "wl"
+     ],
+     "outside": 0,
+     "drill": true
+    },
+    "fin.an|ch-ib": {
+     "kind": "divider",
+     "rows": [],
+     "tiles": [],
+     "index": null,
+     "lead": null,
+     "locked": [
+      "fleet",
+      "lc",
+      "cp",
+      "rel"
+     ],
+     "full": [],
+     "outside": 4,
+     "drill": false
+    },
+    "fin.an|ch-svc": {
+     "kind": "divider",
+     "rows": [],
+     "tiles": [],
+     "index": null,
+     "lead": null,
+     "locked": [
+      "svc"
+     ],
+     "full": [],
+     "outside": 1,
+     "drill": false
+    }
+   }
+  },
+  "contrast": {
+   "cover": {
+    "lowest": 4.97,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "ov": {
+    "lowest": 3.2,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "11 data centres · 56% owned"
+    ],
+    "n_over_mesh": 1
+   },
+   "since": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "health": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "ch-fin": {
+    "lowest": 4.98,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "ch-deals": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "ch-ib": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "of licenses kept every promise.",
+     "Reliability",
+     "76",
+     "%",
+     "of licenses kept every promise"
+    ],
+    "n_over_mesh": 5
+   },
+   "ch-svc": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   },
+   "close": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0
+   }
+  },
+  "motion": {
+   "open_replay": {
+    "n": 25,
+    "longest": 1540,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "scale",
+     "translate"
+    ],
+    "frame": 5,
+    "band": 1,
+    "mesh": 0,
+    "cells": 6,
+    "cellDelays": 6,
+    "titleFrom": [
+     "0px 8px"
+    ],
+    "outs": 0,
+    "slides": 1
+   },
+   "open_end": {
+    "slides": 1,
+    "id": "cover",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "strips_before_walk": 9,
+   "walk": {
+    "ov": {
+     "anims": {
+      "n": 30,
+      "longest": 1160,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 10,
+      "cellDelays": 10,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ov",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "since": {
+     "anims": {
+      "n": 16,
+      "longest": 770,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "since",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "health": {
+     "anims": {
+      "n": 19,
+      "longest": 800,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "health",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-fin": {
+     "anims": {
+      "n": 18,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-fin",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-deals": {
+     "anims": {
+      "n": 19,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-deals",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-ib": {
+     "anims": {
+      "n": 20,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-ib",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-svc": {
+     "anims": {
+      "n": 19,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-svc",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "close": {
+     "anims": {
+      "n": 12,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "close",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    }
+   },
+   "walk_longtasks_over_50ms": [],
+   "longtasks_inside_transitions": [],
+   "back": {
+    "n": 20,
+    "longest": 740,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "translate"
+    ],
+    "frame": 0,
+    "band": 0,
+    "mesh": 1,
+    "cells": 0,
+    "cellDelays": 0,
+    "titleFrom": [
+     "-22px"
+    ],
+    "outs": 1,
+    "slides": 2
+   },
+   "interrupt": {
+    "n": 19,
+    "longest": 740,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "translate"
+    ],
+    "frame": 0,
+    "band": 0,
+    "mesh": 1,
+    "cells": 0,
+    "cellDelays": 0,
+    "titleFrom": [
+     "22px"
+    ],
+    "outs": 1,
+    "slides": 2
+   },
+   "interrupt_end": {
+    "slides": 1,
+    "id": "ch-deals",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "rapid_6": {
+    "slides": 1,
+    "id": "ch-ib",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0,
+    "instant": 5
+   },
+   "held_key": {
+    "slides": 1,
+    "id": "cover",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "stress_30": {
+    "slides": 1,
+    "id": "cover",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "scan_after_stress": [],
+   "stats": {
+    "changes": 42,
+    "instant": 18,
+    "swap": 23,
+    "band": 5,
+    "plain": 0,
+    "open": 2,
+    "prebuilt": 34,
+    "built": 8
+   },
+   "tiles_normal_vs_reduced": {
+    "ov": {
+     "normal": [
+      "Tier 1 · G2000",
+      "EMEA, APJ, Public Sector",
+      "Yuki Novak",
+      "55 / 100"
+     ],
+     "reduced": [
+      "Tier 1 · G2000",
+      "EMEA, APJ, Public Sector",
+      "Yuki Novak",
+      "55 / 100"
+     ],
+     "ok": true
+    },
+    "since": {
+     "normal": [
+      "14",
+      "9",
+      "176",
+      "3",
+      "5"
+     ],
+     "reduced": [
+      "14",
+      "9",
+      "176",
+      "3",
+      "5"
+     ],
+     "ok": true
+    },
+    "health": {
+     "normal": [
+      "100",
+      "75",
+      "25",
+      "25",
+      "33",
+      "75"
+     ],
+     "reduced": [
+      "100",
+      "75",
+      "25",
+      "25",
+      "33",
+      "75"
+     ],
+     "ok": true
+    },
+    "ch-fin": {
+     "normal": [
+      "$339K",
+      "83%",
+      "20%",
+      "86%"
+     ],
+     "reduced": [
+      "$339K",
+      "83%",
+      "20%",
+      "86%"
+     ],
+     "ok": true
+    },
+    "ch-deals": {
+     "normal": [
+      "48%",
+      "$564",
+      "50%",
+      "45%"
+     ],
+     "reduced": [
+      "48%",
+      "$564",
+      "50%",
+      "45%"
+     ],
+     "ok": true
+    },
+    "ch-ib": {
+     "normal": [
+      "70 of 100",
+      "1,259 of 1,780",
+      "70 arrays",
+      "3.8 yrs"
+     ],
+     "reduced": [
+      "70 of 100",
+      "1,259 of 1,780",
+      "70 arrays",
+      "3.8 yrs"
+     ],
+     "ok": true
+    },
+    "ch-svc": {
+     "normal": [
+      "236",
+      "14%",
+      "14.7 days",
+      "530"
+     ],
+     "reduced": [
+      "236",
+      "14%",
+      "14.7 days",
+      "530"
+     ],
+     "ok": true
+    }
+   }
+  },
+  "reduced": {
+   "ov": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "ch-fin": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "ch-deals": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "ch-ib": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "ch-svc": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "close": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "cover": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "replay": 0
+  },
+  "narrow_390": {
+   "cover": {
+    "docW": 390,
+    "vw": 390,
+    "canvas": [
+     0,
+     390,
+     390
+    ],
+    "master": true,
+    "op": "none",
+    "mode": "narrow",
+    "scan": []
+   },
+   "ch-ib": {
+    "docW": 390,
+    "vw": 390,
+    "canvas": [
+     0,
+     390,
+     390
+    ],
+    "master": true,
+    "op": "none",
+    "mode": "narrow",
+    "scan": []
+   }
+  },
+  "thin_accounts": {
+   "P-010": {
+    "deck": [
+     "cover",
+     "ov",
+     "since",
+     "health",
+     "ch-fin",
+     "ch-deals",
+     "ch-ib",
+     "ch-svc",
+     "close"
+    ],
+    "depth": "brief",
+    "slides": {
+     "cover": {
+      "kind": "cover",
+      "rows": [],
+      "chart": null,
+      "tiles": [],
+      "drill": false,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ov": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "Tier 3",
+       "APJ, EMEA, Public Sector",
+       "Marcus Ibrahim",
+       "59 / 100"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "since": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "1",
+       "1",
+       "5"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "health": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "100",
+       "75",
+       "25",
+       "50",
+       "33",
+       "75"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-fin": {
+      "kind": "area",
+      "rows": [
+       "Bookings $1.1M",
+       "Renewals $354K"
+      ],
+      "chart": "product-bars",
+      "tiles": [
+       "$253K",
+       "88%",
+       "18%",
+       "78%"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-deals": {
+      "kind": "area",
+      "rows": [
+       "Pipeline $370K",
+       "Pricing 42%",
+       "Win/loss 0%"
+      ],
+      "chart": "band",
+      "tiles": [
+       "80%",
+       "$652",
+       "100%",
+       "44.6%"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-ib": {
+      "kind": "area",
+      "rows": [
+       "Fleet 25",
+       "Lifecycle 6",
+       "Capacity 36%",
+       "Reliability 33%"
+      ],
+      "chart": "field",
+      "tiles": [
+       "70 of 100",
+       "18 of 25",
+       "0 arrays",
+       "3.0 yrs"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-svc": {
+      "kind": "area",
+      "rows": [
+       "Cases 5",
+       "Experience 3.9"
+      ],
+      "chart": "track",
+      "tiles": [
+       "7",
+       "13%",
+       "13.3 days",
+       "9"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "close": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [],
+      "drill": false,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     }
+    }
+   },
+   "P-008": {
+    "deck": [
+     "cover",
+     "ov",
+     "since",
+     "health",
+     "ch-fin",
+     "ch-deals",
+     "ch-ib",
+     "ch-svc",
+     "close"
+    ],
+    "depth": "brief",
+    "slides": {
+     "cover": {
+      "kind": "cover",
+      "rows": [],
+      "chart": null,
+      "tiles": [],
+      "drill": false,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ov": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "Tier 3",
+       "APJ, Strategics, Americas, EMEA",
+       "Callum Osei",
+       "59 / 100"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "since": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "1",
+       "6"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "health": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [
+       "100",
+       "50",
+       "25",
+       "75",
+       "33",
+       "75"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-fin": {
+      "kind": "area",
+      "rows": [
+       "Bookings $2.5M",
+       "Renewals $962K"
+      ],
+      "chart": "product-bars",
+      "tiles": [
+       "$357K",
+       "86%",
+       "0%",
+       "88%"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-deals": {
+      "kind": "area",
+      "rows": [
+       "Pipeline $4.1M",
+       "Pricing 40%",
+       "Win/loss 0%"
+      ],
+      "chart": "band",
+      "tiles": [
+       "42%",
+       "$558",
+       "$1.1M",
+       "29%"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-ib": {
+      "kind": "area",
+      "rows": [
+       "Fleet 65",
+       "Lifecycle 8",
+       "Capacity 49%",
+       "Reliability 85%"
+      ],
+      "chart": "field",
+      "tiles": [
+       "90 of 100",
+       "56 of 65",
+       "1 array",
+       "1.7 yrs"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-svc": {
+      "kind": "area",
+      "rows": [
+       "Cases 21",
+       "Experience 3.8"
+      ],
+      "chart": "track",
+      "tiles": [
+       "8",
+       "15%",
+       "13.3 days",
+       "22"
+      ],
+      "drill": true,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "close": {
+      "kind": "story",
+      "rows": [],
+      "chart": null,
+      "tiles": [],
+      "drill": false,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     }
+    }
+   }
+  }
+ },
+ "figure_trace": {
+  "cover": {
+   "tokens": 21,
+   "by_source": {
+    "slide": 21
+   },
+   "not_native": [],
+   "chart": null
+  },
+  "ov": {
+   "tokens": 33,
+   "by_source": {
+    "slide": 32,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": null
+  },
+  "since": {
+   "tokens": 45,
+   "by_source": {
+    "slide": 44,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": null
+  },
+  "health": {
+   "tokens": 51,
+   "by_source": {
+    "slide": 50,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": null
+  },
+  "ch-fin": {
+   "tokens": 33,
+   "by_source": {
+    "tab rn": 6,
+    "tab bk": 5,
+    "slide": 21,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "$24.1M",
+     "label": "FlashArray//X",
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "$18.3M",
+     "label": "FlashBlade//S",
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "$7.5M",
+     "label": "FlashArray//XL",
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "$4.3M",
+     "label": "FlashBlade//E",
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "$973K",
+     "label": "Cloud Block Store",
+     "src": "native area strip part (title)"
+    }
+   ],
+   "area": {
+    "rows_equal_native": true,
+    "big_is_first_row": true,
+    "lead_chip_native": true,
+    "index_equal_native": true,
+    "tiles_no_header_or_kpi_repeat": true,
+    "tiles_dom_equal_strip": true,
+    "tiles_in_their_tab": true,
+    "no_tile_at_zero": true,
+    "chart_native": true,
+    "drill_target": [
+     "revenue",
+     "Bookings"
+    ]
+   },
+   "tiles": [
+    {
+     "tab": "bk",
+     "k": "average booking",
+     "v": "$339K",
+     "line": "from $49K to $1.2M",
+     "shown": "from $49K to $1.2M"
+    },
+    {
+     "tab": "rn",
+     "k": "renewal rate",
+     "v": "83%",
+     "line": "126 of 152 kept",
+     "shown": "126 of 152 kept"
+    },
+    {
+     "tab": "bk",
+     "k": "partner sourced bookings %",
+     "v": "20%",
+     "line": "68 of 334 bookings through partners",
+     "shown": "68 of 334 bookings through partners"
+    },
+    {
+     "tab": "rn",
+     "k": "on-time renewal rate",
+     "v": "86%",
+     "line": "204 of 238 renewed by the end of the quarter they were due",
+     "shown": "204 of 238"
+    }
+   ]
+  },
+  "ch-deals": {
+   "tokens": 28,
+   "by_source": {
+    "tab pipe": 4,
+    "tab wl": 1,
+    "slide": 22,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "$12.0M",
+     "label": "Growth",
+     "line": "",
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "$4.6M",
+     "label": "Renewals",
+     "line": "",
+     "src": "native area strip part (title)"
+    }
+   ],
+   "area": {
+    "rows_equal_native": true,
+    "big_is_first_row": true,
+    "lead_chip_native": true,
+    "index_equal_native": true,
+    "tiles_no_header_or_kpi_repeat": true,
+    "tiles_dom_equal_strip": true,
+    "tiles_in_their_tab": true,
+    "no_tile_at_zero": true,
+    "chart_native": true,
+    "drill_target": [
+     "deals",
+     "Pipeline"
+    ]
+   },
+   "tiles": [
+    {
+     "tab": "pipe",
+     "k": "In advanced stages",
+     "v": "48%",
+     "line": "$7.9M · 4 deals",
+     "shown": "$7.9M · 4 deals"
+    },
+    {
+     "tab": "pr",
+     "k": "net $ per TiB",
+     "v": "$564",
+     "line": "21% under the book median ($714)",
+     "shown": "21% under the book median ($714)"
+    },
+    {
+     "tab": "wl",
+     "k": "win rate, growth bids",
+     "v": "50%",
+     "line": "4 of 8 won · new business 1 of 4",
+     "shown": "4 of 8 won · new business 1 of 4"
+    },
+    {
+     "tab": "pipe",
+     "k": "Quality pipeline",
+     "v": "45%",
+     "line": "$7.4M · 4 deals",
+     "shown": "$7.4M · 4 deals"
+    }
+   ]
+  },
+  "ch-ib": {
+   "tokens": 33,
+   "by_source": {
+    "tab fleet": 3,
+    "slide": 27,
+    "tab cp": 2,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "1,214",
+     "label": "In support",
+     "marks": 1214,
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "444",
+     "label": "End of life by FY28",
+     "marks": 444,
+     "src": "native area strip part (title)"
+    },
+    {
+     "shown": "122",
+     "label": "Support lapsed",
+     "marks": 122,
+     "src": "native area strip part (title)"
+    }
+   ],
+   "area": {
+    "rows_equal_native": true,
+    "big_is_first_row": true,
+    "lead_chip_native": true,
+    "index_equal_native": true,
+    "tiles_no_header_or_kpi_repeat": true,
+    "tiles_dom_equal_strip": true,
+    "tiles_in_their_tab": true,
+    "no_tile_at_zero": true,
+    "chart_native": true,
+    "drill_target": [
+     "install-base",
+     "Fleet"
+    ]
+   },
+   "tiles": [
+    {
+     "tab": "fleet",
+     "k": "Install base health",
+     "v": "70 of 100",
+     "line": "Watch · 3 of 5 measures on track",
+     "shown": "Watch · 3 of 5 measures on track"
+    },
+    {
+     "tab": "lc",
+     "k": "Support coverage",
+     "v": "1,259 of 1,780",
+     "line": "Watch · covered · 399 ending in 12 months · 122 lapsed",
+     "shown": "Watch · covered · 399 ending in 12 months"
+    },
+    {
+     "tab": "cp",
+     "k": "Run-out, 12 months",
+     "v": "70 arrays",
+     "line": "On track · of 1,752 with a projection · 13 within 6 months",
+     "shown": "On track · of 1,752 with a projection"
+    },
+    {
+     "tab": "fleet",
+     "k": "median age",
+     "v": "3.8 yrs",
+     "line": "634 past five years · maturing",
+     "shown": "634 past five years · maturing"
+    }
+   ]
+  },
+  "ch-svc": {
+   "tokens": 31,
+   "by_source": {
+    "tab svc": 6,
+    "slide": 24,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "0 days … 491 days open",
+     "label": "axis",
+     "src": "native track labels"
+    },
+    {
+     "shown": "14 marks",
+     "label": "Escalations",
+     "src": "native track marks (count = 14)"
+    },
+    {
+     "shown": "The oldest open 491 days",
+     "label": "oldest",
+     "src": "native row fact"
+    }
+   ],
+   "area": {
+    "rows_equal_native": true,
+    "big_is_first_row": true,
+    "lead_chip_native": true,
+    "index_equal_native": true,
+    "tiles_no_header_or_kpi_repeat": true,
+    "tiles_dom_equal_strip": true,
+    "tiles_in_their_tab": true,
+    "no_tile_at_zero": true,
+    "chart_native": true,
+    "drill_target": [
+     "service",
+     null
+    ]
+   },
+   "tiles": [
+    {
+     "tab": "svc",
+     "k": "Open now",
+     "v": "236",
+     "line": "opened more than a year ago · of the 530 open · 77 at severity 1 or 2",
+     "shown": "opened more than a year ago · of the 530 open"
+    },
+    {
+     "tab": "svc",
+     "k": "Who raises them",
+     "v": "14%",
+     "line": "raised by the customer · 819 of 5,682 · 0.47 per system, peers 0.30",
+     "shown": "raised by the customer · 819 of 5,682"
+    },
+    {
+     "tab": "svc",
+     "k": "How fast",
+     "v": "14.7 days",
+     "line": "median to close the customer’s cases · the systems’ 6.0 days · 7% reopened",
+     "shown": "median to close the customer’s cases"
+    },
+    {
+     "tab": "svc",
+     "k": "Open today",
+     "v": "530",
+     "line": "of 5,682 cases since 18 Aug 2024",
+     "shown": "of 5,682 cases since 18 Aug 2024"
+    }
+   ]
+  },
+  "close": {
+   "tokens": 26,
+   "by_source": {
+    "slide": 25,
+    "page": 1
+   },
+   "not_native": [],
+   "chart": null
+  }
+ },
+ "media": {
+  "present-brief-2x-a.png": "94bd0402c6acbc1c62f8f4633cf7d76d",
+  "present-brief-2x-b.png": "77d9d268bc99b3412b3c603b0cd465fb",
+  "video": {
+   "path": "out/shots/present-brief.webm",
+   "seconds_recorded": 18.9,
+   "md5": "8d2a326cdc692625f2b07c6425e5299e"
+  }
+ },
+ "hashes": {
+  "out/present-gpt.html": [
+   "eea35ed8aa4fcbc3655b7097324b7b28",
+   true
+  ],
+  "out/studio-hero.html": [
+   "015e99f9e7247e4072d129d6d64ad85e",
+   true
+  ],
+  "source-round5/r5_pm_slides.css": [
+   "2f61ac0f8a4afa4f5b8cb769937b0ec6",
+   true
+  ],
+  "source-round5/r5_pm_slides.js": [
+   "6ceac7095fd00789309900f42749a26c",
+   true
+  ],
+  "source-round5/build.py": [
+   "3df5ae5f23280c0d5957abd7cf023bd7",
+   true
+  ],
+  "out/bookings-ppt.html": [
+   "b89f05cc0c104e2f797ee363a3ecd541",
+   true
+  ],
+  "out/bookings-ppt.css": [
+   "e6023efca6782375b28589a8beef5a62",
+   true
+  ],
+  "out/bookings-ppt.js": [
+   "df0d9957133f67a064debc3a32b627a9",
+   true
+  ],
+  "out/bookings-brand.html": [
+   "d76b4025da5de64ad3ba183941b4b223",
+   true
+  ],
+  "out/bookings-brand.css": [
+   "ae452e8c129dd917a95857f401b1a57a",
+   true
+  ],
+  "out/bookings-brand.js": [
+   "e13f61347e03aafd1d75f75ac80992d6",
+   true
+  ],
+  "out/bookings-master.html": [
+   "656fbabeda1bd52332281660f94498fb",
+   true
+  ],
+  "out/bookings-master.css": [
+   "f36ec0256b2c2986dbf29827badb836a",
+   true
+  ],
+  "out/bookings-master.js": [
+   "5eab7a2ad93ea049eb98d4a965cafe00",
+   true
+  ],
+  "out/bookings-field.html": [
+   "352faa4328a9a6ecfd433795fbe29dc3",
+   true
+  ],
+  "out/bookings-field.css": [
+   "0f642fca448543e01c2e98ef8bccc5e6",
+   true
+  ],
+  "out/bookings-field.js": [
+   "dc5bb2d48e631c41289ba954a3bb87e4",
+   true
+  ],
+  "out/bookings-split.html": [
+   "f86386941cdf6c5022a1ab8f01ea8362",
+   true
+  ],
+  "out/bookings-split.css": [
+   "c52272fbfe0617154bfab5ef64abf4f5",
+   true
+  ],
+  "out/bookings-split.js": [
+   "15bed3218465f3272daae373cfb4b370",
+   true
+  ],
+  "out/bookings-band.html": [
+   "ebc292dc42d0de621dc55e271c661cc6",
+   true
+  ],
+  "out/bookings-band.css": [
+   "9a7cfaa07da5df79cc4b80314cad58b2",
+   true
+  ],
+  "out/bookings-band.js": [
+   "3c619687a73ec1cec88c9894b2315dc1",
+   true
+  ],
+  "out/bookings-tone.html": [
+   "4a6684b69e92048e5c8d05eaf6d92b35",
+   true
+  ],
+  "out/bookings-tone.css": [
+   "4590b2d9b76bdc3744fabdc558c3bd92",
+   true
+  ],
+  "out/bookings-tone.js": [
+   "db194f24f38ccdf51a0542357c9dcb24",
+   true
+  ],
+  "out/bookings-petrol.html": [
+   "7a8cd90082c8b3060c4bca5e09be785f",
+   true
+  ],
+  "out/bookings-petrol.css": [
+   "822d78af0897efbda83084d74755a6bb",
+   true
+  ],
+  "out/bookings-petrol.js": [
+   "8ebebea318be3ea7d0eede94aa4c29e8",
+   true
+  ],
+  "out/bookings-sky.html": [
+   "5a608826f6413798e309a2a98e18fd40",
+   true
+  ],
+  "out/bookings-sky.css": [
+   "7feddfa225076fde326688c28fe71f51",
+   true
+  ],
+  "out/bookings-sky.js": [
+   "7ecf10a60472e461576d514ffccd6832",
+   true
+  ],
+  "out/bookings-hero.html": [
+   "0d4e50ed0d6809085d7a3363e7ff6611",
+   true
+  ],
+  "out/bookings-hero.css": [
+   "f7c7901fcf1ef0ff1eadbe25fab8243a",
+   true
+  ],
+  "out/bookings-hero.js": [
+   "78e654db0c9db910d0e05d9826576bad",
+   true
+  ],
+  "out/bookings-crown.html": [
+   "9120280a3878c7b0f9f9a90298063c8d",
+   true
+  ],
+  "out/bookings-crown.css": [
+   "8b9aaf96779ac6620ff71de8be076c5d",
+   true
+  ],
+  "out/bookings-crown.js": [
+   "cc86e35a0bcf94338849b43913c33376",
+   true
+  ],
+  "out/bookings-tiles.html": [
+   "c910e16c4b523e6478ca886d1964c016",
+   true
+  ],
+  "out/bookings-tiles.css": [
+   "239c77ebb96966e6df9114832c7038a8",
+   true
+  ],
+  "out/bookings-tiles.js": [
+   "b885410fcaa30d67f15995b6ba5adde4",
+   true
+  ],
+  "out/bookings-calm.html": [
+   "bcda16f5bad8e32ed717053726187877",
+   true
+  ],
+  "out/bookings-calm.css": [
+   "93bd87a7a93688a42bd3c50dc0051d54",
+   true
+  ],
+  "out/bookings-calm.js": [
+   "659adaac98da8f066fcac1e538278f76",
+   true
+  ],
+  "out/bookings-crest.html": [
+   "aaad6cf98ebf7bc63c7eddcc4782c4c8",
+   true
+  ],
+  "out/bookings-crest.css": [
+   "26ac8a495358adabce43fe5f7007f151",
+   true
+  ],
+  "out/bookings-crest.js": [
+   "920bf5e9442c5b4e9460b451043aae21",
+   true
+  ],
+  "out/brand-template/mesh-cover.svg": [
+   "2a46a3cb2ee3f5900e86aee4dd477697",
+   true
+  ],
+  "out/bookings-mesh.html": [
+   "c10c3d0669258a855353a50a921e0ee0",
+   true
+  ],
+  "out/bookings-mesh.css": [
+   "175293c108a24d052410de1941afdc4b",
+   true
+  ],
+  "out/bookings-mesh.js": [
+   "5690fc80110947e69d926ddddd858354",
+   true
+  ],
+  "out/bookings-mesh2.html": [
+   "7a7fe15a86bebeb62434860785eda8f7",
+   true
+  ],
+  "out/bookings-mesh2.css": [
+   "6f9c0ab9d421e099405ae65b9c2f61dd",
+   true
+  ],
+  "out/bookings-mesh2.js": [
+   "adae9fea9a177edcb0afdc851a440139",
+   true
+  ],
+  "out/present-collab.html": [
+   "d784f0699cc6f906fc69416a2c93cce3",
+   true
+  ],
+  "out/present-collab.css": [
+   "130ca8d09f88409e24ee99c6ed2bb80f",
+   true
+  ],
+  "out/present-collab.js": [
+   "9d5205d074ff451973b2ff54d857aee7",
+   true
+  ],
+  "out/present-deck.html": [
+   "f2d95033db08ff1be3eb7da5d7ed756d",
+   true
+  ],
+  "out/present-deck.css": [
+   "bce33b03cae4b326901555578643fda8",
+   true
+  ],
+  "out/present-deck.js": [
+   "d6890b2357f582b5b65a4a53e1354b49",
+   true
+  ],
+  "out/deck-master.css": [
+   "39f04a64955a9a50c12d6eb09d33c68e",
+   true
+  ],
+  "out/deck-master.js": [
+   "0d5edece9592e92322391c9ac4d5a50b",
+   true
+  ],
+  "out/deck-adapters.js": [
+   "87b5c03b0319d81bdc7a4aee73944c3e",
+   true
+  ],
+  "out/present-motion.html": [
+   "78632ffedb63471a234bbb0325326aeb",
+   true
+  ],
+  "out/present-motion.css": [
+   "55f53f97332b7bb1800657bd24fdb9f4",
+   true
+  ],
+  "out/present-motion.js": [
+   "88186b8c4033e0306f5d8eee8b953ed4",
+   true
+  ],
+  "out/present-full.html": [
+   "043e225ff9a9a68c06792ffd4dc547df",
+   true
+  ],
+  "out/present-full.css": [
+   "fa112fa4e9977a6ffe60e23232676cd1",
+   true
+  ],
+  "out/present-full.js": [
+   "212dc248ea457e8788030a205a512101",
+   true
+  ],
+  "out/deck2-master.css": [
+   "b82e857511421cb38785b48d7b26b444",
+   true
+  ],
+  "out/deck2-master.js": [
+   "9765ba376f9e7ffd7f1286dd20042595",
+   true
+  ],
+  "out/deck2-adapters.js": [
+   "3a92798ec4d92ba0a1ca2b6dfc4a08d2",
+   true
+  ],
+  "out/deck2-story.js": [
+   "e8fb121a432e5f66594dcf5acff09ab9",
+   true
+  ],
+  "out/present-brief.html": "193449ae690db402ea53e5b31d6ecbe4",
+  "out/present-brief.css": "92bc6fe21229786433854b1d00eacd71",
+  "out/present-brief.js": "d2d012a456a20eafe6a8f07444558dc5",
+  "out/deck2-brief.css": "3a341bf183ddb81f00fd82bd67c769a3",
+  "out/deck2-brief.js": "d76c4b7ee711287069480328bbae9957"
+ },
+ "saved_unchanged": true
+}

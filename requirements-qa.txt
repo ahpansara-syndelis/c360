@@ -1,0 +1,3 @@
+# Optional browser/screenshot QA only. Viewing and canonical build do not require these.
+playwright==1.65.2
+Pillow==12.3.0

@@ -1,0 +1,569 @@
+/* Bookings PPT candidate: the saved editorial Bookings slide as a physical slide on the stage.
+   Light Sentinel surfaces (#F6F4F1 stage, #FFFFFF paper, #E7E2D9 lines), George's inks (#121317, #3C3F47), blue #006BA2
+   as the one accent. Depth from stacked sheets, a bevel, a tinted contact edge and a soft slate/blue ambient: no dark
+   shadow. Everything (sheets, shadows, pool) stays inside the 1920 x 1080 canvas, so prsFit scales it whole. */
+.unfx-slide.bpx-slide {
+  --bpx-stage:#F6F4F1; --bpx-paper:#FFFFFF; --bpx-band:#FAF9F7; --bpx-line:#E7E2D9; --bpx-line2:#D3CCBF; --bpx-hair:#EEEAE4;
+  --bpx-ink:#121317; --bpx-ink2:#3C3F47; --bpx-ink3:#68645D; --bpx-blue:#006BA2; --bpx-wash:#EEF5F9; --bpx-slate:117,141,153;
+  --bpx-ease:cubic-bezier(.22,1,.36,1);
+  background:var(--bpx-stage); color:var(--bpx-ink);
+}
+/* The room around the canvas takes the stage colour while this slide is up, so the slide reads as an object on it. */
+.prs-stage:has(> .prs-canvas > .bpx-slide:not(.prs-leave)) { background:#F6F4F1; }
+.bpx-sr { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+
+/* ── the object: pool of tinted ambient, two sheets beneath, the slide box with a bevel ── */
+.bpx-pool { position:absolute; inset:0; pointer-events:none; background:radial-gradient(900px 30px at 960px 1046px, rgba(var(--bpx-slate),.24), rgba(var(--bpx-slate),0) 100%); }
+.bpx-deck { position:absolute; left:80px; top:30px; width:1760px; height:990px; }
+.bpx-sheet { position:absolute; display:block; border-radius:20px; border:1px solid #DDD6CB; background:linear-gradient(180deg,#FDFCFB 0%,#F1EEE9 100%);
+  box-shadow:inset 0 -1px 0 rgba(255,255,255,.7), 0 1px 2px rgba(60,63,71,.06), 0 8px 14px -10px rgba(var(--bpx-slate),.36); }
+.bpx-sheet-1 { left:22px; right:22px; top:10px; bottom:-10px; }
+.bpx-sheet-2 { left:46px; right:46px; top:19px; bottom:-19px; border-color:#D8D1C5; background:linear-gradient(180deg,#F8F6F3 0%,#ECE8E1 100%); }
+.bpx-box { position:absolute; inset:0; box-sizing:border-box; border-radius:20px; overflow:hidden; background:var(--bpx-paper);
+  border:1px solid #E2DDD4; border-bottom-color:#D6D0C5;
+  box-shadow:0 1px 0 #E3DED5, 0 2px 0 rgba(var(--bpx-slate),.26), 0 2px 4px rgba(60,63,71,.06), 0 14px 26px -16px rgba(60,63,71,.18), 0 30px 50px -28px rgba(0,82,125,.24); }
+.bpx-bevel { position:absolute; inset:0; z-index:4; display:block; pointer-events:none; border-radius:19px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95), inset 0 0 0 1px rgba(255,255,255,.55), inset 0 -1px 0 rgba(var(--bpx-slate),.10); }
+/* Pronounced: deeper stack, a visible slab edge, a fuller (still pale, still tinted) ambient. */
+.bpx-slide[data-bpx-depth="pronounced"] .bpx-pool { background:radial-gradient(940px 28px at 960px 1052px, rgba(var(--bpx-slate),.34), rgba(var(--bpx-slate),0) 100%); }
+.bpx-slide[data-bpx-depth="pronounced"] .bpx-sheet-1 { left:16px; right:16px; top:15px; bottom:-15px; }
+.bpx-slide[data-bpx-depth="pronounced"] .bpx-sheet-2 { left:34px; right:34px; top:29px; bottom:-29px; }
+.bpx-slide[data-bpx-depth="pronounced"] .bpx-sheet { box-shadow:inset 0 -1px 0 rgba(255,255,255,.7), 0 2px 0 #E1DBD0, 0 3px 0 rgba(var(--bpx-slate),.22), 0 10px 16px -10px rgba(var(--bpx-slate),.44); }
+/* The slide's own thickness: a five-step extruded edge in warm greys ending on a slate contact line. */
+.bpx-slide[data-bpx-depth="pronounced"] .bpx-box { border-bottom-color:#CEC7BA;
+  box-shadow:0 1px 0 #E9E4DB, 0 2px 0 #E4DED4, 0 3px 0 #DED7CC, 0 4px 0 #D8D1C5, 0 5px 0 rgba(var(--bpx-slate),.42), 0 6px 6px -2px rgba(60,63,71,.10), 0 18px 32px -14px rgba(60,63,71,.22), 0 34px 54px -28px rgba(0,82,125,.30); }
+
+/* ── header band: the slide master's top. Its bottom rule is the deck: chapters as segments, filled to this slide. ── */
+.bpx-hd { position:absolute; left:0; top:0; right:0; height:72px; padding:0 95px; display:flex; align-items:center; justify-content:space-between; background:var(--bpx-band); }
+.bpx-hd-l { display:flex; align-items:center; gap:18px; min-width:0; }
+.bpx-brand { display:flex; align-items:center; gap:10px; }
+.bpx-mark { display:block; width:24px; height:24px; color:var(--bpx-ink); }
+.bpx-mark svg { display:block; width:24px; height:24px; }
+.bpx-brand b { font:600 19px/1 var(--prs-sans); letter-spacing:-.01em; color:var(--bpx-ink); }
+.bpx-vr { display:block; width:1px; height:22px; background:#DCD6CC; }
+.bpx-acct { display:flex; align-items:baseline; gap:10px; white-space:nowrap; }
+.bpx-acct b { font:500 19px/1 var(--prs-sans); letter-spacing:-.01em; color:var(--bpx-ink); }
+.bpx-acct small { font:400 13px/1 var(--prs-mono); letter-spacing:.04em; color:var(--bpx-ink3); }
+.bpx-crumb { display:flex; align-items:center; gap:10px; white-space:nowrap; font:400 17px/1 var(--prs-sans); color:var(--bpx-ink3); }
+.bpx-crumb-ic { display:grid; place-items:center; width:26px; height:26px; border-radius:7px; background:var(--bpx-wash); color:var(--bpx-blue); }
+.bpx-crumb-ic .bpx-icn { width:17px; height:17px; }
+.bpx-crumb > i { font-style:normal; color:#B3AC9F; }
+.bpx-crumb > b { font-weight:600; color:var(--bpx-ink); letter-spacing:-.005em; }
+.bpx-rail { position:absolute; left:0; right:0; bottom:0; height:2px; display:flex; gap:6px; }
+.bpx-rail-g { display:flex; height:2px; background:#E3DED5; }
+.bpx-rail-g > i { display:block; flex:1 1 0; height:2px; }
+.bpx-rail-g > i.bpx-past { background:var(--bpx-blue); }
+.bpx-rail-g > i.bpx-now { position:relative; background:var(--bpx-blue); transform-origin:0 50%; }
+.bpx-rail-g > i.bpx-now::after { content:''; position:absolute; right:-4px; top:-3px; width:8px; height:8px; border-radius:50%; background:var(--bpx-blue); box-shadow:0 0 0 2px var(--bpx-band); }
+.bpx-icn { display:block; width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+
+/* ── body: the saved order and the saved native nodes, on one left edge (95px inside the box) ── */
+.unfx-slide.bpx-slide .bpx-body > * { position:absolute; left:95px; right:auto; bottom:auto; width:1568px; margin:0; }
+.unfx-slide.bpx-slide .bpx-title { top:104px; height:52px; font:500 50px/52px var(--prs-sans); letter-spacing:-.03em; color:var(--bpx-ink); }
+.unfx-slide.bpx-slide .bpx-claim { top:168px; height:72px; }
+.unfx-slide.bpx-slide .bpx-claim h1 { color:var(--bpx-ink); }
+.unfx-slide.bpx-slide .bpx-claim h1 .prs-fig { color:var(--bpx-ink); }
+.unfx-slide.bpx-slide .bpx-claim p { margin-top:7px; font:400 21px/1.3 var(--prs-sans); color:var(--bpx-ink3); }
+.unfx-slide.bpx-slide .bpx-primary { top:252px; height:152px; }
+.unfx-slide.bpx-slide .bpx-primary .unfx-total { display:block; height:118px; font:500 128px/118px var(--prs-sans); letter-spacing:-.055em; color:var(--bpx-ink); }
+.unfx-slide.bpx-slide .bpx-primary .unfx-basis { margin-top:10px; font:400 17px/1.2 var(--prs-sans); color:var(--bpx-ink3); }
+
+/* Tiles: the native facts with their native-style icon, a clear value, the native detail, a micro-visual on a real base. */
+.unfx-slide.bpx-slide .bpx-support { top:428px; height:140px; }
+.unfx-slide.bpx-slide .bpx-support .prs-facts { display:grid; grid-template-columns:repeat(var(--bpx-n,5),minmax(0,1fr)); gap:20px; height:140px; }
+.unfx-slide.bpx-slide .prs-fact.bpx-tile { position:relative; box-sizing:border-box; display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-template-rows:28px 42px 22px; column-gap:12px; row-gap:9px;
+  height:140px; padding:15px 18px 14px; border:1px solid #ECE8E1; border-radius:14px; background:linear-gradient(180deg,#FFFFFF 0%,#FCFBF9 100%);
+  box-shadow:0 1px 0 rgba(60,63,71,.03); outline-offset:4px; transition:transform .22s var(--bpx-ease), box-shadow .22s var(--bpx-ease), border-color .22s var(--bpx-ease); }
+.bpx-chip { grid-area:1 / 1 / 2 / 2; display:grid; place-items:center; width:28px; height:28px; border-radius:8px; background:var(--bpx-wash); color:var(--bpx-blue); transition:background-color .22s var(--bpx-ease), color .22s var(--bpx-ease); }
+.bpx-chip .bpx-icn { width:18px; height:18px; }
+.unfx-slide.bpx-slide .bpx-tile dt { grid-area:1 / 2 / 2 / 4; align-self:center; font:400 12.5px/1.2 var(--prs-mono); letter-spacing:.06em; text-transform:uppercase; color:var(--bpx-ink3); white-space:nowrap; }
+.unfx-slide.bpx-slide .bpx-tile dd { grid-area:2 / 1 / 3 / 4; align-self:center; margin:0; font:500 36px/42px var(--prs-sans); letter-spacing:-.03em; font-variant-numeric:tabular-nums; color:var(--bpx-ink); white-space:nowrap; }
+.unfx-slide.bpx-slide .bpx-has-micro dd { grid-area:2 / 1 / 3 / 3; }
+.unfx-slide.bpx-slide .bpx-tile small { grid-area:3 / 1 / 4 / 4; margin:0; font:400 16.5px/22px var(--prs-sans); color:var(--bpx-ink3); white-space:nowrap; }
+.bpx-tile-mv { grid-area:2 / 3 / 3 / 4; align-self:center; justify-self:end; width:140px; height:40px; }
+.bpx-micro { display:block; overflow:visible; }
+.bpx-mp-now { fill:var(--bpx-ink2); }
+.bpx-mp-before { fill:#CFC8BC; }
+.bpx-mw-track { stroke:#D9D3C9; stroke-width:1.5; fill:none; }
+.bpx-mw-ticks { stroke:#C9C2B6; stroke-width:1; fill:none; }
+.bpx-mw-run { stroke:var(--bpx-ink2); stroke-width:1.5; fill:none; }
+.bpx-mw-dot { fill:var(--bpx-blue); stroke:#FFFFFF; stroke-width:2; }
+.bpx-mm-track { fill:#ECE8E1; }
+.bpx-mm-fill { fill:var(--bpx-ink2); }
+.bpx-mt { font:400 12.5px var(--prs-mono); fill:var(--bpx-ink3); }
+.unfx-slide.bpx-slide .bpx-tile:hover,.unfx-slide.bpx-slide .bpx-tile:focus-visible { transform:translateY(-2px); border-color:#DAD4C9; box-shadow:0 14px 26px -18px rgba(0,82,125,.32), 0 2px 5px rgba(60,63,71,.05); }
+.bpx-tile:hover .bpx-chip,.bpx-tile:focus-visible .bpx-chip { background:var(--bpx-blue); color:#FFFFFF; }
+
+/* Evidence: the native period bands on their one monetary scale (left), the native product-line register (right). */
+.unfx-slide.bpx-slide .bpx-ev { top:594px; height:306px; }
+.unfx-slide.bpx-slide .bpx-ev > .prs-ev-in { position:relative; display:block; width:1568px; height:306px; gap:0; }
+.unfx-slide.bpx-slide .bpx-ev .unfx-book-bands { position:absolute; left:0; top:0; width:1000px; height:306px; }
+.unfx-slide.bpx-slide .bpx-ev .unfx-book-register { position:absolute; left:1064px; top:0; width:504px; height:306px; }
+.unfx-slide.bpx-slide .bpx-ev .unfx-cap { margin:0; height:18px; font:400 13px/18px var(--prs-mono); letter-spacing:.06em; text-transform:uppercase; color:var(--bpx-ink3); }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row { position:absolute; left:0; width:1000px; display:flex; flex-direction:column; gap:8px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-0 { top:34px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 { top:164px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row .prs-row-k { height:20px; align-items:center; font:400 13px/20px var(--prs-mono); letter-spacing:.06em; color:var(--bpx-ink3); }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 .prs-row-k { height:26px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row .prs-row-k em { font:500 22px/26px var(--prs-sans); letter-spacing:-.02em; text-transform:none; color:var(--bpx-ink); }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band { gap:2px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-0 .bpx-band { height:84px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 .bpx-band { height:66px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp { padding:10px 12px; border-radius:3px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp:first-child { border-top-left-radius:8px; border-bottom-left-radius:8px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp:last-child { border-top-right-radius:8px; border-bottom-right-radius:8px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp b { font:500 24px/1 var(--prs-sans); letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp i { font:400 14px/1.2 var(--prs-sans); opacity:.9; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-band .prs-bp em { font:400 12.5px/1.1 var(--prs-mono); opacity:.78; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 .bpx-band .prs-bp { padding:8px 10px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 .bpx-band .prs-bp b { font-size:20px; }
+.unfx-slide.bpx-slide .unfx-book-bands .bpx-row-1 .bpx-band .prs-bp i { font-size:13px; line-height:1.15; }
+.bpx-thin { position:absolute; display:flex; align-items:center; gap:22px; height:20px; white-space:nowrap; }
+.bpx-thin-top { right:0; top:0; }
+.bpx-thin-side { top:57px; }
+.bpx-thin-i { display:inline-flex; align-items:center; gap:7px; transition:opacity .25s; }
+.bpx-thin-i > i { display:block; width:9px; height:9px; border-radius:2px; }
+.bpx-thin-i > b { font:500 14px/1 var(--prs-sans); color:var(--bpx-ink2); }
+.bpx-thin-i > span { font:400 13px/1 var(--prs-mono); color:var(--bpx-ink3); }
+.bpx-axis { position:absolute; left:0; top:276px; width:1000px; height:26px; border-top:1px solid #E3DED5; }
+.bpx-tick { position:absolute; top:0; padding-top:8px; transform:translateX(-50%); font:400 12.5px/1 var(--prs-mono); color:var(--bpx-ink3); white-space:nowrap; }
+.bpx-tick::before { content:''; position:absolute; left:50%; top:0; width:1px; height:5px; background:#C9C2B6; }
+.bpx-tick:first-child { transform:none; }
+.bpx-tick:first-child::before { left:0; }
+.unfx-slide.bpx-slide .unfx-register-context { margin-top:8px; height:20px; font:400 16px/20px var(--prs-sans); color:var(--bpx-ink3); }
+.unfx-slide.bpx-slide .unfx-product-key.bpx-reg { margin-top:16px; display:flex; flex-direction:column; gap:0; border-bottom:1px solid var(--bpx-hair); }
+.unfx-slide.bpx-slide .unfx-product-key.bpx-reg li.bpx-reg-r { display:grid; grid-template-columns:10px minmax(0,1fr) 92px 88px 80px; grid-template-rows:46px; column-gap:12px; align-items:center; height:46px; padding:0; border-top:1px solid var(--bpx-hair); }
+.unfx-slide.bpx-slide .bpx-reg li.bpx-reg-r > i { grid-column:1; grid-row:1; width:10px; height:10px; border-radius:2.5px; }
+.unfx-slide.bpx-slide .bpx-reg li.bpx-reg-r > span { grid-column:2; grid-row:1; font:400 19px/1.1 var(--prs-sans); color:var(--bpx-ink); white-space:nowrap; }
+.unfx-slide.bpx-slide .bpx-reg li.bpx-reg-r > b { display:contents; }
+.bpx-reg .bpx-v { grid-column:3; grid-row:1; text-align:right; font:500 19px/1 var(--prs-sans); letter-spacing:-.01em; font-variant-numeric:tabular-nums; color:var(--bpx-ink); white-space:nowrap; }
+.bpx-reg .bpx-d { grid-column:5; grid-row:1; text-align:right; font:400 14px/1 var(--prs-mono); letter-spacing:-.02em; color:var(--bpx-ink2); white-space:nowrap; }
+.bpx-reg .bpx-chg { grid-column:4; grid-row:1; justify-self:center; display:block; }
+.bpx-chg-zero { stroke:#D3CCBF; stroke-width:1; fill:none; }
+/* Register and bands answer each other: the saved slide dims only register rows; here the bands follow too. */
+.unfx-slide.bpx-slide.prs-hling .bpx-band .prs-bp { opacity:.22; transition:opacity .25s; }
+.unfx-slide.bpx-slide.prs-hling .bpx-band .prs-bp.prs-on { opacity:1; }
+.unfx-slide.bpx-slide .bpx-reg li.bpx-reg-r:hover { background:linear-gradient(90deg,rgba(250,249,247,0),#FAF9F7 12%,#FAF9F7 88%,rgba(250,249,247,0)); }
+
+/* ── footer band: the slide master's foot ── */
+.bpx-ft { position:absolute; left:0; right:0; bottom:0; height:70px; box-sizing:border-box; padding:0 95px; display:grid; grid-template-columns:270px minmax(0,1fr) auto 76px; column-gap:32px; align-items:center;
+  background:var(--bpx-band); border-top:1px solid #ECE8E1; }
+.bpx-ft-brand { display:flex; align-items:center; gap:14px; white-space:nowrap; }
+.bpx-ft-brand > b { font:600 18px/1 var(--prs-sans); letter-spacing:-.01em; color:var(--bpx-ink); }
+.bpx-ft-brand > i.bpx-vr { height:18px; }
+.bpx-ft-brand > span { font:400 14px/1 var(--prs-sans); color:var(--bpx-ink3); }
+.bpx-ft-brand abbr { text-decoration:none; font-weight:600; letter-spacing:.02em; color:var(--bpx-ink2); }
+.bpx-ft-meta { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.unfx-slide.bpx-slide .bpx-ft .prs-ft-src.bpx-src { display:block; text-align:left; font:400 14px/1.2 var(--prs-sans); color:var(--bpx-ink3); letter-spacing:0; }
+.bpx-ft-asof { display:flex; align-items:center; gap:10px; margin:0; font:400 12.5px/1 var(--prs-mono); letter-spacing:.02em; color:var(--bpx-ink3); white-space:nowrap; }
+.unfx-slide.bpx-slide .bpx-ft-asof .prs-tag.bpx-tag { font:400 12.5px/1 var(--prs-mono); letter-spacing:.02em; color:var(--bpx-ink3); }
+.bpx-ft-asof .prs-tag.bpx-tag::before { content:'·'; margin-right:10px; }
+.bpx-act { position:relative; display:flex; align-items:center; }
+.bpx-drill { display:inline-flex; align-items:center; gap:12px; height:42px; padding:0 7px 0 20px; border-radius:21px; border:1px solid #BCD5E4; background:#FFFFFF; color:var(--bpx-blue);
+  font:500 16px/1 var(--prs-sans); letter-spacing:-.005em; cursor:pointer; outline-offset:3px;
+  transition:background-color .2s var(--bpx-ease), border-color .2s var(--bpx-ease), box-shadow .2s var(--bpx-ease), transform .2s var(--bpx-ease); }
+.bpx-drill-ar { display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--bpx-blue); color:#FFFFFF; transition:transform .2s var(--bpx-ease); }
+.bpx-drill-ar .bpx-icn { width:16px; height:16px; stroke-width:1.8; }
+.bpx-drill:hover,.bpx-drill:focus-visible { background:var(--bpx-wash); border-color:var(--bpx-blue); box-shadow:0 8px 18px -10px rgba(0,82,125,.40); }
+.bpx-drill:hover .bpx-drill-ar,.bpx-drill:focus-visible .bpx-drill-ar { transform:translateX(3px); }
+.bpx-drill:active { transform:translateY(1px); }
+.bpx-tip { position:absolute; right:0; bottom:calc(100% + 12px); padding:9px 13px; border-radius:10px; border:1px solid #E2DDD4; background:#FFFFFF; white-space:nowrap;
+  font:400 14px/1.2 var(--prs-sans); color:var(--bpx-ink2); box-shadow:0 12px 26px -14px rgba(60,63,71,.28); opacity:0; transform:translateY(4px); pointer-events:none;
+  transition:opacity .18s var(--bpx-ease), transform .18s var(--bpx-ease); }
+.bpx-tip b { font-weight:500; color:var(--bpx-ink); }
+.bpx-act:hover .bpx-tip,.bpx-drill:focus-visible + .bpx-tip { opacity:1; transform:none; }
+.bpx-pg { text-align:right; white-space:nowrap; font:400 14px/1 var(--prs-mono); letter-spacing:.02em; color:var(--bpx-ink3); }
+.bpx-pg b { font-weight:700; color:var(--bpx-ink); }
+
+/* Quiet states: native print/still frames, reduced motion and forced colours. */
+.bpx-slide.prs-still .bpx-tip { display:none; }
+@media (prefers-reduced-motion: reduce) { .bpx-slide *, .bpx-slide *::after { transition:none !important; } }
+@media (forced-colors: active) { .bpx-box, .bpx-sheet, .bpx-tile, .bpx-drill { border-color:CanvasText; } .bpx-bevel, .bpx-pool { display:none; } }
+
+/* Local operator, outside the audience canvas (below the native chapter rail, left). */
+#bpx-operator { position:fixed; z-index:100005; top:38px; left:12px; box-sizing:border-box; height:22px; display:flex; align-items:center; gap:2px; padding:0 2px; border-radius:999px;
+  border:1px solid #E2DDD4; background:rgba(255,255,255,.94); box-shadow:0 4px 12px -8px rgba(60,63,71,.35); font:500 11.5px/1 system-ui, -apple-system, sans-serif; color:#3C3F47; }
+#bpx-operator > span { margin:0 2px 0 8px; color:#68645D; }
+#bpx-operator > i { width:1px; height:12px; margin:0 4px; background:#E2DDD4; }
+#bpx-operator button { font:inherit; height:18px; padding:0 9px; border-radius:999px; border:1px solid transparent; background:transparent; color:#3C3F47; cursor:pointer; }
+#bpx-operator button:hover { background:#F6F4F1; }
+#bpx-operator button[aria-pressed="true"] { border-color:#BCD5E4; background:#EEF5F9; color:#006BA2; }
+#bpx-operator button:focus-visible { outline:2px solid #006BA2; outline-offset:2px; }
+
+/* Bookings Field candidate (working base): bookings-brand's CSS with the Field only and no product renders.
+   Loaded after out/bookings-ppt.css (unchanged), whose bar (1000) and register (504) widths stand. */
+
+/* ── the official lockup in the footer (template light-cover geometry: Pure Orange mark, Ash Gray wordmark) ── */
+.ebx-lockup { display:inline-flex; align-items:center; height:20px; }
+.ebx-lockup-svg { display:block; height:20px; width:auto; aspect-ratio:7143.8 / 1232.9; }
+.ebx-slide .bpx-ft-brand { gap:16px; }
+
+/* ── template typography: interior titles in Familjen Grotesk Bold ── */
+.unfx-slide.bpx-slide .bpx-title.ebx-title { font-weight:700; letter-spacing:-.028em; }
+
+/* ── the mesh: the Field only, never over text or figures ── */
+.ebx-mesh { position:absolute; display:none; pointer-events:none; }
+.ebx-mesh-svg { display:block; width:100%; height:100%; overflow:hidden; }
+.ebx-slide[data-ebx-mesh="field"] .ebx-mesh-field { display:block; }
+/* Field: hangs from the header rule over the empty right of the title zone (text ends at x 994; tiles start at 428). */
+.ebx-mesh-field { right:0; top:72px; width:700px; height:330px; }
+@media (forced-colors: active) { .ebx-mesh { display:none !important; } }
+
+/* Bookings split candidate: two zones inside the slide box. Loaded after out/bookings-ppt.css and out/bookings-field.css
+   (both unchanged). Top band: the deck header, title, statement, subtitle and big number on Sentinel blue, the Field
+   lattice inside it on the right. Bottom zone: the light paper for tiles, chart, register and footer.
+   Band tones: Solid #005B8E (a deeper Sentinel blue, so the band never reads as the FlashArray//X data blue #006BA2;
+   white text 7.3:1) and Soft #E4EEF5 (a light blue tint, Sentinel inks). Heights: band 416 px (42% of the box) with the
+   tiles below it; 480 px with the tiles on the seam, where the blue visible above the tiles is 410 px (41%). */
+.unfx-slide.bpx-slide.slx-slide { --slx-band:#005B8E; --slx-lines:rgba(255,255,255,.17); }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="soft"] { --slx-band:#E4EEF5; --slx-lines:rgba(255,255,255,.92); }
+
+/* ── the band: the box's top, under every native node; the box's radius and overflow give it the top corners ── */
+.slx-band { position:absolute; left:0; top:0; right:0; height:416px; display:block; background:var(--slx-band); pointer-events:none; }
+.slx-slide[data-slx-tiles="seam"] .slx-band { height:480px; }
+.unfx-slide.bpx-slide.slx-slide .bpx-hd { background:transparent; }
+
+/* The Field inside the band: planes in the band colour, channels as light lines (the template's coloured covers:
+   the planes are the ground, the channels carry the contrast). It stays above the tiles and clear of the text. */
+.slx-slide .slx-lat > rect { fill:var(--slx-lines); }
+.slx-slide .slx-lat > path { fill:var(--slx-band); }
+.slx-slide .ebx-mesh-field { top:72px; height:344px; }
+.slx-slide[data-slx-tiles="seam"] .ebx-mesh-field { height:330px; }
+
+/* ── positions: the top part in the band; the data below ── */
+.unfx-slide.bpx-slide.slx-slide .bpx-title { top:92px; }
+.unfx-slide.bpx-slide.slx-slide .bpx-claim { top:156px; }
+.unfx-slide.bpx-slide.slx-slide .bpx-primary { top:240px; }
+.unfx-slide.bpx-slide.slx-slide .bpx-support { top:440px; }
+.unfx-slide.bpx-slide.slx-slide .bpx-ev { top:600px; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-tiles="seam"] .bpx-support { top:410px; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-tiles="seam"] .bpx-ev { top:574px; }
+/* On seam: the tile row straddles the band's lower edge; white tiles, a fine edge and a soft blue-tinted lift, no
+   heavy shadow. */
+.unfx-slide.bpx-slide.slx-slide[data-slx-tiles="seam"] .prs-fact.bpx-tile { border-color:#E4E0D8; box-shadow:0 1px 0 rgba(0,45,80,.05), 0 18px 30px -22px rgba(0,45,80,.42); }
+
+/* ── Solid: white and tinted-white text on the deep blue (AA or better, measured by the verifier) ── */
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-brand b, .unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-acct b { color:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-acct small { color:#CFE0EB; }
+.slx-slide[data-slx-band="solid"] .bpx-hd .bpx-vr { background:rgba(255,255,255,.3); }
+.slx-slide[data-slx-band="solid"] .bpx-crumb { color:#CFE0EB; }
+.slx-slide[data-slx-band="solid"] .bpx-crumb > i { color:#BFD6E6; }
+.slx-slide[data-slx-band="solid"] .bpx-crumb > b { color:#FFFFFF; }
+.slx-slide[data-slx-band="solid"] .bpx-crumb-ic { background:rgba(255,255,255,.14); color:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-rail-g { background:rgba(255,255,255,.24); }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-rail-g > i.bpx-past, .unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-rail-g > i.bpx-now { background:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-rail-g > i.bpx-now::after { background:#FFFFFF; box-shadow:0 0 0 2px var(--slx-band); }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-title { color:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-claim h1, .unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-claim h1 .prs-fig { color:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-claim p { color:#D3E4EF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-primary .unfx-total { color:#FFFFFF; }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="solid"] .bpx-primary .unfx-basis { color:#CFE0EB; }
+
+/* ── Soft: the light tint keeps Sentinel's inks; the deck rule's track darkens a touch to stay visible ── */
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="soft"] .bpx-rail-g { background:rgba(0,70,110,.16); }
+.unfx-slide.bpx-slide.slx-slide[data-slx-band="soft"] .bpx-rail-g > i.bpx-now::after { box-shadow:0 0 0 2px var(--slx-band); }
+.slx-slide[data-slx-band="soft"] .bpx-crumb-ic { background:#FFFFFF; }
+.slx-slide[data-slx-band="soft"] .bpx-crumb > i { color:#68645D; }
+
+@media (forced-colors: active) { .slx-band { background:Canvas; } }
+
+/* Bookings band candidate: the split band (Solid, tiles On seam) in a colour no other Sentinel colour is near (CIEDE2000
+   >= 20 to every rendered colour with chroma and to every meaning-carrying palette; see out/bookings-band-colours.json).
+   Loaded after bookings-ppt.css, bookings-field.css and bookings-split.css (all unchanged).
+   A Imperial violet #570093 (recommended), B Byzantium #87008D, C Mulberry #7B0069; translucent band: 94% at the top
+   left to 84% at the bottom right over the white paper. Every band text run is measured at the band's lightest point
+   (84%): white >= 6.6:1 in all three; the lowest run (the crumb's 80% separator) 5.8 / 4.75 / 5.3 for A / B / C. */
+.unfx-slide.bpx-slide.slx-slide.blx-slide { --blx-c:87,0,147; --slx-band:rgb(var(--blx-c)); --blx-tint:rgba(255,255,255,.86); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide[data-blx-colour="b"] { --blx-c:135,0,141; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide[data-blx-colour="c"] { --blx-c:123,0,105; }
+
+/* the band: translucent, fuller at the top left; the seam is the band's own clean lower edge */
+.blx-slide .slx-band { background:linear-gradient(135deg, rgba(var(--blx-c),.94) 0%, rgba(var(--blx-c),.84) 100%); }
+
+/* the Field inside the band: channel lines only, white at 22%; the bookings-field lattice is set aside here */
+.blx-slide .ebx-mesh-field { display:none !important; }
+.blx-lat { position:absolute; right:0; top:72px; width:700px; height:330px; pointer-events:none; }
+.blx-lat-svg { display:block; width:100%; height:100%; }
+.blx-chan { fill:#FFFFFF; fill-opacity:.22; }
+
+/* text in the band: white, and a neutral tinted white for the secondary lines (the split's blue-tinted whites would
+   read cold on the purple) */
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-acct small,
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-crumb,
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-claim p,
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-primary .unfx-basis { color:var(--blx-tint); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-crumb > i { color:rgba(255,255,255,.8); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide .bpx-crumb > b { color:#FFFFFF; }
+
+/* tiles on the seam: white, a fine edge, a soft lift tinted with the band colour */
+.unfx-slide.bpx-slide.slx-slide.blx-slide[data-slx-tiles="seam"] .prs-fact.bpx-tile { border-color:#E6E1E6; box-shadow:0 1px 0 rgba(var(--blx-c),.05), 0 18px 30px -22px rgba(var(--blx-c),.45); }
+
+@media (forced-colors: active) { .blx-lat { display:none; } }
+
+/* Bookings tone candidate: three band colours on bookings-band (loaded after bookings-ppt, -field, -split and -band CSS,
+   all unchanged). The band stays translucent (94% top left to 84% bottom right over the white paper), tiles On seam.
+   A Petrol #005A6C   Sentinel-adjacent  white text; secondary white 92%
+   B Cinnamon #BD673D Everpure template  the coloured cover: Pure Orange planes (34%) on Cinnamon channels; dark text
+   C Deep ocean #004A5C Sentinel-adjacent white text; secondary white 86%
+   Contrast is measured per colour at the band's lightest point by preview_bookings_tone.py. */
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide { --blx-c:0,90,108; --blx-tint:rgba(255,255,255,.92); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] { --blx-c:189,103,61; --tnx-ink:#121317; --tnx-ink-soft:rgba(18,19,23,.9); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="c"] { --blx-c:0,74,92; --blx-tint:rgba(255,255,255,.86); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide .bpx-crumb > i { color:var(--blx-tint); }
+
+/* The lattice: white channel lines on A and C (bookings-band); the template's cover on B (orange planes, the band's
+   Cinnamon as the channels). */
+.tnx-planes { display:none; }
+.tnx-planes path { fill:#FF7023; fill-opacity:.34; }
+.tnx-slide[data-blx-colour="b"] .tnx-planes { display:inline; }
+.tnx-slide[data-blx-colour="b"] .blx-chan { display:none; }
+
+/* B: dark text on Cinnamon (white is 3.3:1 there, under AA); the deck rule in ink so it stays visible. */
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-brand b,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-acct b,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-crumb > b,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-title,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-claim h1,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-claim h1 .prs-fig,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-primary .unfx-total { color:var(--tnx-ink); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-acct small,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-crumb,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-crumb > i,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-claim p,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-primary .unfx-basis { color:var(--tnx-ink-soft); }
+.tnx-slide[data-blx-colour="b"] .bpx-hd .bpx-vr { background:rgba(18,19,23,.25); }
+.tnx-slide[data-blx-colour="b"] .bpx-crumb-ic { background:rgba(255,255,255,.28); color:#121317; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-rail-g { background:rgba(18,19,23,.16); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-rail-g > i.bpx-past,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-rail-g > i.bpx-now,
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide[data-blx-colour="b"] .bpx-rail-g > i.bpx-now::after { background:#121317; }
+
+/* Bookings petrol candidate: Petrol, lighter, in three steps (loaded after the ppt, field, split, band and tone CSS, all
+   unchanged). The band keeps the top-left to bottom-right fall-off; contrast is measured per text run at its own place
+   on the gradient by preview_bookings_petrol.py.
+   1 Light     #006074  92% -> 80%  white text                  lattice: white lines 24%
+   2 Lighter   #7CC0F0  88% -> 72%  ink #121317 / ink-2 #3C3F47  lattice: petrol lines 26%
+   3 Lightest  #7CD8FC  72% -> 56%  ink #121317 / ink-2 #3C3F47  lattice: petrol lines 22% */
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide { --blx-c:0,96,116; --pnx-a0:.92; --pnx-a1:.80; --blx-tint:#FFFFFF; --pnx-ink:#121317; --pnx-ink2:#3C3F47; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide[data-pnx-step="2"] { --blx-c:124,192,240; --pnx-a0:.88; --pnx-a1:.72; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide[data-pnx-step="3"] { --blx-c:124,216,252; --pnx-a0:.72; --pnx-a1:.56; }
+.pnx-slide .slx-band { background:linear-gradient(135deg, rgba(var(--blx-c),var(--pnx-a0)) 0%, rgba(var(--blx-c),var(--pnx-a1)) 100%); }
+
+/* the lattice: white lines on the darker step, petrol lines on the light ones; the cover's orange planes never show */
+.pnx-slide .tnx-planes { display:none !important; }
+.pnx-slide .blx-chan { display:inline !important; fill:#FFFFFF; fill-opacity:.24; }
+.pnx-slide[data-pnx-step="2"] .blx-chan { fill:#005A6C; fill-opacity:.26; }
+.pnx-slide[data-pnx-step="3"] .blx-chan { fill:#005A6C; fill-opacity:.22; }
+
+/* steps 2 and 3: Sentinel inks on the light petrol (white is under AA there) */
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) :is(.bpx-brand b, .bpx-acct b, .bpx-crumb > b, .bpx-title, .bpx-claim h1, .bpx-claim h1 .prs-fig, .bpx-primary .unfx-total) { color:var(--pnx-ink); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) :is(.bpx-acct small, .bpx-crumb, .bpx-crumb > i, .bpx-claim p, .bpx-primary .unfx-basis) { color:var(--pnx-ink2); }
+.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) .bpx-hd .bpx-vr { background:rgba(18,19,23,.22); }
+.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) .bpx-crumb-ic { background:rgba(255,255,255,.55); color:#005A6C; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) .bpx-rail-g { background:rgba(0,90,108,.18); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) .bpx-rail-g > :is(i.bpx-past, i.bpx-now) { background:#005A6C; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide:is([data-pnx-step="2"],[data-pnx-step="3"]) .bpx-rail-g > i.bpx-now::after { background:#005A6C; }
+
+/* Bookings sky candidate: lighter than bookings-petrol's Lightest (#7CD8FC 72% -> 56%), two steps, Sentinel inks.
+   Loaded after the ppt, field, split, band, tone and petrol CSS (all unchanged).
+   Airy     #7CD8FC 50% -> 38%   lattice petrol lines 20%                       (recommended)
+   Whisper  #7CD8FC 36% -> 26%   lattice petrol lines 16%; a fine seam hairline
+   The band stays its own tinted part: ΔE00 to the white paper below >= 8 at its lightest point (measured).
+   White tiles on the seam take a fine petrol-tinted edge and a light lift so they don't dissolve into the pale band. */
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide.skx-slide { --blx-c:124,216,252; --pnx-a0:.5; --pnx-a1:.38; }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.tnx-slide.pnx-slide.skx-slide[data-skx-step="whisper"] { --pnx-a0:.36; --pnx-a1:.26; }
+.skx-slide[data-pnx-step="3"] .blx-chan { fill:#005A6C; fill-opacity:.2; }
+.skx-slide[data-skx-step="whisper"][data-pnx-step="3"] .blx-chan { fill-opacity:.16; }
+.skx-slide[data-skx-step="whisper"] .slx-band { box-shadow:inset 0 -1px 0 rgba(0,90,108,.16); }
+.unfx-slide.bpx-slide.slx-slide.blx-slide.skx-slide[data-slx-tiles="seam"] .prs-fact.bpx-tile { border-color:rgba(0,90,108,.2); box-shadow:0 1px 0 rgba(0,90,108,.06), 0 14px 26px -20px rgba(0,90,108,.32); }
+
+/* Bookings crown candidate: the Whisper band (bookings-sky, loaded unchanged before this file) with a new header
+   exhibit. Order: title, one native line as the subtitle, the record figure with its ruler, then the last 8 quarters
+   (total, eight bars) and the last quarter, all standing on one floor. Familjen Grotesk only; Sentinel inks; petrol
+   (#005A6C) marks only the record span, the last quarter's bar and its leader. Geometry in canvas px of the 1760 box:
+   band 0-520 (as bookings-hero), exhibit 212-424, tiles 451-591 on the seam, evidence from 611. */
+.unfx-slide.bpx-slide.slx-slide.crx-slide { --crx-ink:#121317; --crx-ink2:#3C3F47; --crx-petrol:#005A6C; --crx-bar:rgba(60,63,71,.3); --crx-floor:rgba(60,63,71,.42);
+  --crx-ease:cubic-bezier(.23,1,.32,1); }
+.slx-slide.crx-slide .slx-band { height:520px; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-support { top:450px; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-ev { top:610px; }
+
+/* title and the one-line subtitle (the slide's own statement; its second line and the 12-month big number leave the band) */
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-title { top:90px; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-claim { top:150px; height:34px; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-claim h1 { font:400 26px/34px var(--prs-sans) !important; letter-spacing:-.008em; color:var(--crx-ink2); text-wrap:nowrap; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-claim h1 .prs-fig { font-weight:600; color:var(--crx-ink); }
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-claim p,
+.unfx-slide.bpx-slide.slx-slide.crx-slide .bpx-primary { display:none; }
+
+/* the Field lattice as a canopy over the exhibit's top right, clear of the subtitle and of the label row: the band of the
+   template's lattice where its channels fork (art y 2750-5046 of 6858.6, set as the svg's viewBox by the crown script) */
+.slx-slide.crx-slide .blx-lat { top:72px; height:128px; width:680px; -webkit-mask-image:linear-gradient(180deg,#000 46%,transparent); mask-image:linear-gradient(180deg,#000 46%,transparent); }
+
+/* ── the exhibit ── */
+.unfx-slide.bpx-slide.crx-slide .bpx-body > .crx-ex { top:212px; height:212px; letter-spacing:0; color:var(--crx-ink); font-family:var(--prs-sans); }
+.crx-ex > * { position:absolute; margin:0; }
+.crx-k { margin:0; font:500 18px/24px var(--prs-sans); letter-spacing:0; color:var(--crx-ink2); white-space:nowrap; }
+.crx-v { margin:0; font:500 56px/56px var(--prs-sans); letter-spacing:-.03em; color:var(--crx-ink); white-space:nowrap; font-variant-numeric:lining-nums; }
+.crx-d { margin:0; font:400 16px/22px var(--prs-sans); letter-spacing:0; color:var(--crx-ink2); white-space:nowrap; }
+.crx-u { font-size:.52em; line-height:.8; letter-spacing:0; }
+.crx-v .crx-cur, .crx-big .crx-cur { vertical-align:.74em; margin-right:.015em; }
+.crx-v .crx-mag, .crx-big .crx-mag { margin-left:.06em; }
+
+/* the record: label, the figure, its ruler */
+.crx-rec { left:0; top:0; width:560px; height:212px; }
+.crx-rec .crx-k { position:absolute; left:0; top:0; }
+.crx-big { position:absolute; left:0; top:23px; margin:0; font:500 136px/112px var(--prs-sans); letter-spacing:-.04em; color:var(--crx-ink); white-space:nowrap; font-variant-numeric:lining-nums; }
+.crx-ruler { position:absolute; left:0; top:0; overflow:visible; }
+
+/* the last 8 quarters and the last quarter */
+.crx-q8 { left:640px; top:0; width:190px; }
+.crx-lq { left:1344px; top:0; width:224px; }
+.crx-q8 .crx-v, .crx-lq .crx-v { margin-top:6px; }
+.crx-q8 .crx-d, .crx-lq .crx-d { margin-top:6px; }
+.crx-chart { left:848px; top:0; overflow:visible; }
+.crx-lead { left:0; top:0; overflow:visible; pointer-events:none; }
+
+/* svg marks and labels */
+.crx-floor { stroke:var(--crx-floor); stroke-width:1; shape-rendering:crispEdges; }
+.crx-bar { fill:var(--crx-bar); transform-box:fill-box; transform-origin:50% 100%; transition:opacity 180ms ease, fill 180ms ease; }
+.crx-b-zero .crx-bar { fill:rgba(60,63,71,.34); }
+.crx-b-last .crx-bar { fill:var(--crx-petrol); }
+.crx-hit { fill:transparent; pointer-events:all; }
+.crx-ax { font:400 15px var(--prs-sans); letter-spacing:0; fill:var(--crx-ink2); transition:fill 180ms ease; }
+.crx-fy { font:600 14px var(--prs-sans); letter-spacing:.01em; fill:var(--crx-ink2); }
+.crx-fyt { stroke:var(--crx-floor); stroke-width:1; shape-rendering:crispEdges; }
+.crx-ro { font:500 15px var(--prs-sans); letter-spacing:0; fill:var(--crx-ink); visibility:hidden; opacity:0; transform:translateY(3px); transform-box:fill-box;
+  transition:opacity 160ms ease, transform 160ms var(--crx-ease), visibility 0s linear 160ms; }
+.crx-pre { stroke:rgba(60,63,71,.55); stroke-width:1.5; stroke-dasharray:.01 6; stroke-linecap:round; fill:none; }
+.crx-span { stroke:var(--crx-petrol); stroke-width:3; stroke-linecap:round; fill:none; }
+.crx-tk { stroke:var(--crx-ink2); stroke-width:1; shape-rendering:crispEdges; }
+.crx-tk-rec { stroke:var(--crx-petrol); stroke-width:1.5; }
+.crx-rl { font:400 15px var(--prs-sans); letter-spacing:0; fill:var(--crx-ink2); }
+.crx-rl-rec { fill:var(--crx-ink); font-weight:500; }
+.crx-ln { stroke:var(--crx-petrol); stroke-width:1.5; fill:none; transition:stroke-width 180ms ease; }
+.crx-dot { fill:var(--crx-petrol); transform-box:fill-box; transform-origin:50% 50%; }
+
+/* hover: read a quarter, dim the rest; the last quarter's figure lights the quarter it is compared with */
+@media (hover:hover) and (pointer:fine) {
+  .crx-chart:hover .crx-bar { opacity:.42; }
+  .crx-chart .crx-b:hover .crx-bar { opacity:1; }
+  .crx-b:hover .crx-ro { visibility:visible; opacity:1; transform:none; transition:opacity 160ms ease, transform 160ms var(--crx-ease), visibility 0s; }
+  .crx-b:hover .crx-ax { fill:var(--crx-ink); }
+  .crx-ex:has(.crx-lq:hover) .crx-b-cmp .crx-bar { fill:rgba(0,90,108,.55); }
+  .crx-ex:has(.crx-lq:hover) .crx-ln, .crx-ex:has(.crx-b-last:hover) .crx-ln { stroke-width:2.5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .crx-bar, .crx-ax, .crx-ro, .crx-ln { transition:none !important; }
+}
+@media (forced-colors: active) {
+  .crx-bar, .crx-dot { fill:CanvasText; } .crx-b-last .crx-bar { fill:Highlight; } .crx-span, .crx-ln { stroke:Highlight; }
+}
+
+/* Bookings tiles candidate: the row on the seam becomes the Bookings tab's own KPI tiles (cells 2-5 of its strip) as a
+   plate system. Loaded after the ppt ... sky and crown CSS (all unchanged). Row geometry as before: 450-590 in the
+   1760 box, the band's seam (520) through the middle. Plates: white face, petrol hairline, inner top highlight, a
+   two-layer petrol-tinted depth (contact + ambient); icon well in the band's own Whisper sky; Familjen only; inks; petrol only for glyphs and focus. */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide { --tlx-ink:#121317; --tlx-ink2:#3C3F47; --tlx-petrol:#005A6C; --tlx-sky:124,216,252; --tlx-hair:rgba(0,90,108,.16);
+  --tlx-ease:cubic-bezier(.23,1,.32,1); }
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide .bpx-support { display:none; }
+.unfx-slide.bpx-slide.tlx-slide .bpx-body > .tlx-row { top:450px; height:140px; display:grid; grid-template-columns:repeat(var(--tlx-n,4),minmax(0,1fr)); gap:24px; letter-spacing:0; }
+
+/* the plate */
+.tlx-tile { position:relative; isolation:isolate; box-sizing:border-box; height:140px; margin:0; padding:0; border-radius:18px; outline:none;
+  background:linear-gradient(180deg,#FFFFFF 0%,#FBFDFE 100%); border:1px solid var(--tlx-hair);
+  box-shadow:inset 0 1px 0 #FFFFFF, 0 1px 1px rgba(0,90,108,.06), 0 14px 28px -22px rgba(0,90,108,.38);
+  transition:transform 200ms var(--tlx-ease), box-shadow 200ms var(--tlx-ease), border-color 200ms ease; }
+/* icon well, title, period */
+.tlx-well { position:absolute; left:20px; top:18px; width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+  background:linear-gradient(160deg,rgba(var(--tlx-sky),.42),rgba(var(--tlx-sky),.16)); box-shadow:inset 0 0 0 1px rgba(0,90,108,.14), inset 0 1px 0 rgba(255,255,255,.9);
+  transition:background 200ms ease, box-shadow 200ms ease; }
+.tlx-ic { width:22px; height:22px; display:block; overflow:visible; transition:transform 200ms var(--tlx-ease); }
+.tlx-ic path { fill:none; stroke:var(--tlx-petrol); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+.tlx-t { position:absolute; left:70px; right:16px; top:17px; margin:0; font:500 17px/21px var(--prs-sans); letter-spacing:0; color:var(--tlx-ink); white-space:nowrap; }
+.tlx-p { position:absolute; left:70px; right:16px; top:38px; margin:0; font:400 14px/18px var(--prs-sans); letter-spacing:0; color:var(--tlx-ink2); white-space:nowrap; }
+
+/* the figure and its native line */
+.tlx-v { position:absolute; left:20px; top:64px; margin:0; font:500 42px/42px var(--prs-sans); letter-spacing:-.03em; color:var(--tlx-ink); white-space:nowrap; font-variant-numeric:tabular-nums lining-nums; }
+.tlx-u { font-size:.52em; line-height:.8; letter-spacing:0; }
+.tlx-cur { vertical-align:.74em; margin-right:.015em; }
+.tlx-mag { margin-left:.05em; }
+.tlx-word { font-size:.42em; letter-spacing:0; margin-left:.22em; font-weight:500; color:var(--tlx-ink2); }
+.tlx-s { position:absolute; left:20px; right:16px; top:109px; margin:0; font:400 15px/18px var(--prs-sans); letter-spacing:0; color:var(--tlx-ink2); white-space:nowrap; }
+
+/* hover (pointer only) and focus: a gentle lift, the hairline deepens, the well warms, the glyph lifts */
+@media (hover:hover) and (pointer:fine) {
+  .tlx-tile:hover { transform:translateY(-2px); border-color:rgba(0,90,108,.30); box-shadow:inset 0 1px 0 #FFFFFF, 0 1px 1px rgba(0,90,108,.07), 0 20px 34px -22px rgba(0,90,108,.46); }
+  .tlx-tile:hover .tlx-well { background:linear-gradient(160deg,rgba(var(--tlx-sky),.62),rgba(var(--tlx-sky),.26)); box-shadow:inset 0 0 0 1px rgba(0,90,108,.24), inset 0 1px 0 rgba(255,255,255,.9); }
+  .tlx-tile:hover .tlx-ic { transform:translateY(-1px) scale(1.06); }
+}
+.tlx-tile:focus-visible { transition:none; transform:translateY(-2px); border-color:rgba(0,90,108,.34); box-shadow:inset 0 1px 0 #FFFFFF, 0 0 0 3px #FFFFFF, 0 0 0 5px var(--tlx-petrol), 0 20px 34px -22px rgba(0,90,108,.46); }
+.tlx-tile:focus-visible .tlx-well, .tlx-tile:focus-visible .tlx-ic { transition:none; }
+@media (prefers-reduced-motion: reduce) {
+  .tlx-tile, .tlx-well, .tlx-ic { transition:none !important; }
+  .tlx-tile:hover, .tlx-tile:focus-visible { transform:none; }
+  .tlx-tile:hover .tlx-ic { transform:none; }
+}
+@media (forced-colors: active) { .tlx-tile { border-color:CanvasText; } .tlx-ic path { stroke:CanvasText; } }
+
+/* Bookings calm candidate: bookings-tiles (approved header and tiles) with the clutter taken out and the Field lattice
+   moved to the slide box's own top-right corner. Loaded after every earlier layer (all unchanged). Only presentation
+   text is hidden or merged; every native node stays in the DOM, and every fact that leaves the face is on the slide
+   once elsewhere, in the notes or on the Bookings tab (preview_bookings_calm.py proves each). One family (Familjen
+   Grotesk) across the slide; the bottom zone's mono capitals become sentence case. */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide { --clm-ink:#121317; --clm-ink2:#3C3F47; --clm-ink3:#68645D; --clm-petrol:#005A6C; }
+
+/* ── the mesh: from the box's top-right corner, behind the header strip, bleeding off the top and right edges; the box's
+   own rounded corner (overflow hidden, 20 px) clips it; it fades toward the content ── */
+.slx-slide.crx-slide.clm-slide .blx-lat { top:0; right:0; width:680px; height:204px;
+  -webkit-mask-image:radial-gradient(130% 150% at 100% 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 88%); mask-image:radial-gradient(130% 150% at 100% 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 88%); }
+
+/* ── the header strip: one group on the left (brand | account | chapter); the deck rule ends before the mesh ── */
+.unfx-slide.bpx-slide.clm-slide .bpx-hd { justify-content:flex-start; }
+.unfx-slide.bpx-slide.clm-slide .bpx-hd-l .bpx-crumb { display:inline-flex; align-items:center; margin:0; padding:0; }
+.unfx-slide.bpx-slide.clm-slide .bpx-crumb-ic, .unfx-slide.bpx-slide.clm-slide .bpx-crumb > i, .unfx-slide.bpx-slide.clm-slide .bpx-crumb > b { display:none; }
+.unfx-slide.bpx-slide.clm-slide .bpx-crumb-ch { font:500 18px/24px var(--prs-sans); letter-spacing:0; color:var(--clm-ink2); }
+.unfx-slide.bpx-slide.clm-slide .bpx-rail { right:700px; }
+
+/* ── the header exhibit: one label per figure, one period per group ── */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .crx-rl-rec, .unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .crx-rl[text-anchor="end"], .unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .crx-ax, .unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .crx-q8 .crx-d { display:none !important; }
+.clm-k-sub { font-weight:400; }
+
+/* ── the tiles: the window said once, for the row ── */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .tlx-p { display:none !important; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .tlx-t { top:27px; }
+.unfx-slide.bpx-slide.clm-slide .bpx-body > .clm-period { top:421px; left:95px; width:auto; height:22px; margin:0; font:500 15px/22px var(--prs-sans); letter-spacing:0; color:var(--clm-ink2); white-space:nowrap; }
+
+/* ── the bottom zone: one caption a side, bars carry value and share, the register is the key and the change ── */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .unfx-book-bands > .unfx-cap,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .unfx-book-register > .unfx-cap,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .prs-row-k em,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .prs-bp i,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .bpx-reg-r .bpx-v,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .bpx-reg-r > svg,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .bpx-reg-r .bpx-chg,
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .bpx-tick:not(:first-child):not(:last-child) { display:none !important; }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .clm-cap { margin:0 0 10px; font:500 15px/20px var(--prs-sans); letter-spacing:0; text-transform:none; color:var(--clm-ink2); }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .prs-row-k { font:500 14px/18px var(--prs-sans); letter-spacing:0; text-transform:none; color:var(--clm-ink3); }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .prs-bp em { font:400 14px/18px var(--prs-sans); letter-spacing:0; }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-thin-i, .unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-thin-i b, .unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-thin-i span { letter-spacing:0; }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-thin-i span { font:400 14px/18px var(--prs-sans); }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-tick { font:400 13px/16px var(--prs-sans); letter-spacing:0; }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .unfx-register-context { font:500 15px/20px var(--prs-sans); letter-spacing:0; color:var(--clm-ink2); }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-reg-r > span { letter-spacing:0; }
+.unfx-slide.bpx-slide.clm-slide .bpx-ev .bpx-reg-r .bpx-d { font:500 18px/24px var(--prs-sans); letter-spacing:-.01em; font-variant-numeric:tabular-nums; color:var(--clm-ink); }
+.unfx-slide.bpx-slide.clm-slide .bpx-ft-asof, .unfx-slide.bpx-slide.clm-slide .bpx-ft-asof * { font:400 13px/18px var(--prs-sans); letter-spacing:0; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide .bpx-ft-asof .bpx-tag { font:400 13px/18px var(--prs-sans) !important; letter-spacing:0 !important; }
+
+/* Bookings mesh2 candidate: bookings-calm (loaded unchanged before this file) with the Everpure mesh in Cell Form as the
+   header band's background from the box's top-right corner (out/brand-template/MESH-SPEC.md), and the deck rule at its
+   full length. Cells: the template cover lattice's own planes, filled white at 78% over the Whisper band (45% read too faint on the 2x shot); channels are
+   the band itself showing through (Cell Form: the mesh matches the background). One colour, no holes, no radial fade;
+   one linear fade on the inner (left) edge only. The mesh lives inside the band layer, so every native node, the rule
+   included, paints on top of it. */
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide.mx2-slide .blx-lat { display:none; }
+.unfx-slide.bpx-slide.slx-slide.crx-slide.tlx-slide.clm-slide.mx2-slide .bpx-rail { right:0; }
+.mx2-mesh { position:absolute; left:0; top:0; right:0; bottom:0; pointer-events:none; overflow:hidden; }
+.mx2-svg { display:block; width:100%; height:100%; overflow:hidden; }
+.mx2-cell { fill:#FFFFFF; fill-opacity:.78; }
+@media (forced-colors: active) { .mx2-mesh { display:none; } }

@@ -1,0 +1,1826 @@
+{
+ "dev": "794cd592af6ad935f90e8744dd7c735b",
+ "prod": "351eb5abaaa218d867ed8de6a7561f1b",
+ "findings": [],
+ "errors": [],
+ "checks": {
+  "health": {
+   "badge": "55",
+   "native": 55,
+   "score": 55
+  },
+  "level1_text": "Account snapshot |  | Kentworth Biosciences | Strategic \u00b7 Tier 1 \u00b7 4 sub-accounts \u00b7 Healthcare |  | Account health | Overview score \u00b7 as of 18 Aug 2026 | 55 | / 100 | Ahead of 21% of 48 accounts | 22 checks \u00b7 10 not passing | Explore business snapshot |  | Finance, Deals, Install base and Service, each read from its own tab. They are not parts of the health score.",
+  "layouts": {
+   "dossier": {
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "bk",
+      "fig": "$55.2M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$16.6M"
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   },
+   "ledger": {
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "bk",
+      "fig": "$55.2M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$16.6M"
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   },
+   "focus": {
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "bk",
+      "fig": "$55.2M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$16.6M"
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   }
+  },
+  "keyboard": {
+   "enter": [
+    "2",
+    "explore"
+   ],
+   "tab": "dom-fin",
+   "space": [
+    "3",
+    "fin",
+    "dom-fin"
+   ],
+   "esc1": [
+    "2",
+    "dom-fin"
+   ],
+   "esc2": [
+    "1",
+    "explore",
+    "welcome"
+   ],
+   "anims": 0
+  },
+  "pointer_motion": [
+   {
+    "d": 160,
+    "delay": 0,
+    "it": 1
+   },
+   {
+    "d": 160,
+    "delay": 0,
+    "it": 1
+   },
+   {
+    "d": 160,
+    "delay": 0,
+    "it": 1
+   },
+   {
+    "d": 160,
+    "delay": 0,
+    "it": 1
+   },
+   {
+    "d": 160,
+    "delay": 0,
+    "it": 1
+   },
+   {
+    "d": 200,
+    "delay": 0,
+    "it": 1
+   }
+  ],
+  "layout_switch": [
+   [
+    "dossier",
+    "3",
+    "fin",
+    0,
+    1
+   ],
+   [
+    "ledger",
+    "3",
+    "fin",
+    0,
+    1
+   ],
+   [
+    "focus",
+    "3",
+    "fin",
+    0,
+    1
+   ],
+   [
+    "dossier",
+    "3",
+    "fin",
+    0,
+    1
+   ],
+   [
+    "ledger",
+    "3",
+    "fin",
+    0,
+    1
+   ],
+   [
+    "focus",
+    "3",
+    "fin",
+    0,
+    1
+   ]
+  ],
+  "palette": {
+   "B": "B",
+   "C": "C",
+   "A": "A"
+  },
+  "geometry": {
+   "dossier@1440": [
+    false,
+    0
+   ],
+   "dossier@1280": [
+    false,
+    0
+   ],
+   "dossier@390": [
+    false,
+    0
+   ],
+   "ledger@1440": [
+    false,
+    0
+   ],
+   "ledger@1280": [
+    false,
+    0
+   ],
+   "ledger@390": [
+    false,
+    0
+   ],
+   "focus@1440": [
+    false,
+    0
+   ],
+   "focus@1280": [
+    false,
+    0
+   ],
+   "focus@390": [
+    false,
+    0
+   ]
+  },
+  "health_states": {
+   "missing": [
+    false,
+    "Account healthNo score on record",
+    true
+   ],
+   "zero": "0",
+   "customer": [
+    false,
+    "Account healthInternal only: not shown to a customer",
+    true
+   ]
+  },
+  "customer_deals": {
+   "area": "deals",
+   "from": "Internal only",
+   "labelled": true,
+   "ctl": [
+    "deals"
+   ],
+   "figs": [],
+   "lines": [],
+   "notes": [],
+   "msg": "Internal only: Pipeline, Win/loss and Pricing are not shown to a customer.",
+   "acc": false
+  },
+  "pick_unchanged": true,
+  "scan": [],
+  "flow": {
+   "scope": "scope",
+   "depth": "depth",
+   "metrics": "content",
+   "start": {
+    "mode": "stage",
+    "seq": 19,
+    "slides": 1,
+    "pwsx": 0
+   },
+   "setup": "content",
+   "back": "welcome",
+   "snapshot_after": [
+    "3",
+    1,
+    "1"
+   ],
+   "pick_kept": true
+  },
+  "reduced_anims": 0,
+  "release_files_checked": 110,
+  "source_changed_vs_prod": [
+   "presentation-src/layers/pwlc-script.js",
+   "presentation-src/layers/pwlc-style.css"
+  ]
+ },
+ "trace": {
+  "native_dm": {
+   "fin": [
+    {
+     "id": "ltv",
+     "locked": "locked"
+    },
+    {
+     "id": "bk",
+     "tab": "bk",
+     "form": "full",
+     "t": "$55.2M",
+     "u": "",
+     "cap": "net bookings, last 12 months",
+     "lines": [
+      "162 bookings",
+      "$24.9M the 12 months before (+122%)"
+     ],
+     "head": null
+    },
+    {
+     "id": "rn",
+     "tab": "rn",
+     "form": "full",
+     "t": "$9.1M",
+     "u": "",
+     "cap": "of renewals due in the next 12 months",
+     "lines": [
+      "92 renewals \u00b7 40 within 90 days",
+      "Last 12 months: 70 of 82 renewed, 11 overdue"
+     ],
+     "head": null
+    }
+   ],
+   "deals": [
+    {
+     "id": "pipe",
+     "tab": "pipe",
+     "form": "full",
+     "t": "$16.6M",
+     "u": "",
+     "cap": "open pipeline",
+     "lines": [
+      "9 open deals",
+      "Next renewal closes 11 Nov"
+     ],
+     "head": null
+    },
+    {
+     "id": "pr",
+     "tab": "pr",
+     "form": "full",
+     "t": "42%",
+     "u": "",
+     "cap": "discount off list, every booking",
+     "lines": [
+      "Net $564 a TiB \u00b7 21% under the book median ($714)",
+      "31.5% off list on large deals"
+     ],
+     "head": null
+    },
+    {
+     "id": "wl",
+     "tab": "wl",
+     "form": "full",
+     "t": "56%",
+     "u": "",
+     "cap": "of decided bids won",
+     "lines": [
+      "5 won, 4 lost \u00b7 $5.9M of $10.1M"
+     ],
+     "head": null
+    }
+   ],
+   "ib": [
+    {
+     "id": "fleet",
+     "tab": "fleet",
+     "form": "full",
+     "t": "1,780",
+     "u": "",
+     "cap": "arrays installed",
+     "lines": [
+      "122 with support lapsed",
+      "444 reach end of life by FY28"
+     ],
+     "head": null
+    },
+    {
+     "id": "lc",
+     "tab": "lc",
+     "form": "full",
+     "t": "399",
+     "u": "",
+     "cap": "arrays whose support ends within 12 months",
+     "lines": [
+      "$29.6M of support ARR due in 12 months",
+      "76 of them on hardware that ends first"
+     ],
+     "head": null
+    },
+    {
+     "id": "cp",
+     "tab": "cp",
+     "form": "full",
+     "t": "43%",
+     "u": "",
+     "cap": "of usable capacity used",
+     "lines": [
+      "59 arrays at 80% or more",
+      "28 do not report"
+     ],
+     "head": null
+    },
+    {
+     "id": "rel",
+     "tab": "rel",
+     "form": "full",
+     "t": "76%",
+     "u": "",
+     "cap": "of licenses kept every promise",
+     "lines": [
+      "Uptime 99.9932%",
+      "295 licenses read"
+     ],
+     "head": null
+    }
+   ],
+   "svc": [
+    {
+     "id": "esc",
+     "tab": "svc",
+     "form": "full",
+     "t": "14",
+     "u": "",
+     "cap": "open escalations",
+     "lines": [
+      "The oldest open 491 days",
+      "5 Sev 1 cases open"
+     ],
+     "head": null
+    },
+    {
+     "id": "cases",
+     "tab": "svc",
+     "form": "full",
+     "t": "698",
+     "u": "",
+     "cap": "cases opened in the last 90 days",
+     "lines": [
+      "646 closed in the same 90 days",
+      "530 open today"
+     ],
+     "head": null
+    },
+    {
+     "id": "cx",
+     "tab": "svc",
+     "form": "full",
+     "t": "3.8",
+     "u": "/ 5",
+     "cap": "case satisfaction, last 12 months",
+     "lines": [
+      "16 surveys \u00b7 69% scored 4 or 5"
+     ],
+     "head": null
+    }
+   ]
+  },
+  "leaves_dm": {
+   "fin": {
+    "area": "fin",
+    "from": "From the Bookings and Renewals tabs",
+    "labelled": true,
+    "ctl": [
+     "fin"
+    ],
+    "figs": [
+     {
+      "v": "$9.1M",
+      "m": "Renewals due",
+      "w": "Next 12 months \u00b7 Renewals tab",
+      "s": "92 renewals \u00b7 40 within 90 days"
+     }
+    ],
+    "lines": [
+     {
+      "t": "162 bookings",
+      "w": "Last 12 months \u00b7 Bookings tab"
+     },
+     {
+      "t": "$24.9M the 12 months before (+122%)",
+      "w": "Prior 12 months \u00b7 Bookings tab"
+     }
+    ],
+    "notes": [
+     "CLV outside your access"
+    ],
+    "msg": null,
+    "acc": true
+   },
+   "deals": {
+    "area": "deals",
+    "from": "From the Pipeline, Win/loss and Pricing tabs",
+    "labelled": true,
+    "ctl": [
+     "deals"
+    ],
+    "figs": [
+     {
+      "v": "56%",
+      "m": "Decided bids won",
+      "w": "As of 18 Aug 2026 \u00b7 Win/loss tab",
+      "s": null
+     },
+     {
+      "v": "42%",
+      "m": "Discount off list",
+      "w": "Every booking \u00b7 Pricing tab",
+      "s": null
+     }
+    ],
+    "lines": [
+     {
+      "t": "9 open deals",
+      "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+     },
+     {
+      "t": "Next renewal closes 11 Nov",
+      "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   },
+   "ib": {
+    "area": "ib",
+    "from": "From the Fleet, Lifecycle, Capacity and Reliability tabs",
+    "labelled": true,
+    "ctl": [
+     "ib"
+    ],
+    "figs": [
+     {
+      "v": "399",
+      "m": "Arrays whose support ends",
+      "w": "Within 12 months \u00b7 Lifecycle tab",
+      "s": null
+     },
+     {
+      "v": "43%",
+      "m": "Usable capacity used",
+      "w": "As of 18 Aug 2026 \u00b7 Capacity tab",
+      "s": null
+     },
+     {
+      "v": "76%",
+      "m": "Licenses that kept every promise",
+      "w": "As of 18 Aug 2026 \u00b7 Reliability tab",
+      "s": null
+     }
+    ],
+    "lines": [
+     {
+      "t": "122 with support lapsed",
+      "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+     },
+     {
+      "t": "444 reach end of life by FY28",
+      "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   },
+   "svc": {
+    "area": "svc",
+    "from": "From the Service tab",
+    "labelled": true,
+    "ctl": [
+     "svc"
+    ],
+    "figs": [
+     {
+      "v": "698",
+      "m": "Cases opened",
+      "w": "Last 90 days \u00b7 Service tab",
+      "s": null
+     },
+     {
+      "v": "3.8/ 5",
+      "m": "Case satisfaction",
+      "w": "Last 12 months \u00b7 Service tab",
+      "s": null
+     }
+    ],
+    "lines": [
+     {
+      "t": "The oldest open 491 days",
+      "w": "As of 18 Aug 2026 \u00b7 Service tab"
+     },
+     {
+      "t": "5 Sev 1 cases open",
+      "w": "As of 18 Aug 2026 \u00b7 Service tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   }
+  },
+  "dm_leaf": {
+   "fin": [
+    {
+     "shown": "$9.1M",
+     "measure": "Renewals due",
+     "window": "Next 12 months \u00b7 Renewals tab",
+     "native": {
+      "id": "rn",
+      "cap": "of renewals due in the next 12 months"
+     }
+    },
+    {
+     "shown": "162 bookings",
+     "window": "Last 12 months \u00b7 Bookings tab"
+    },
+    {
+     "shown": "$24.9M the 12 months before (+122%)",
+     "window": "Prior 12 months \u00b7 Bookings tab"
+    }
+   ],
+   "deals": [
+    {
+     "shown": "56%",
+     "measure": "Decided bids won",
+     "window": "As of 18 Aug 2026 \u00b7 Win/loss tab",
+     "native": {
+      "id": "wl",
+      "cap": "of decided bids won"
+     }
+    },
+    {
+     "shown": "42%",
+     "measure": "Discount off list",
+     "window": "Every booking \u00b7 Pricing tab",
+     "native": {
+      "id": "pr",
+      "cap": "discount off list, every booking"
+     }
+    },
+    {
+     "shown": "9 open deals",
+     "window": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+    },
+    {
+     "shown": "Next renewal closes 11 Nov",
+     "window": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+    }
+   ],
+   "ib": [
+    {
+     "shown": "399",
+     "measure": "Arrays whose support ends",
+     "window": "Within 12 months \u00b7 Lifecycle tab",
+     "native": {
+      "id": "lc",
+      "cap": "arrays whose support ends within 12 months"
+     }
+    },
+    {
+     "shown": "43%",
+     "measure": "Usable capacity used",
+     "window": "As of 18 Aug 2026 \u00b7 Capacity tab",
+     "native": {
+      "id": "cp",
+      "cap": "of usable capacity used"
+     }
+    },
+    {
+     "shown": "76%",
+     "measure": "Licenses that kept every promise",
+     "window": "As of 18 Aug 2026 \u00b7 Reliability tab",
+     "native": {
+      "id": "rel",
+      "cap": "of licenses kept every promise"
+     }
+    },
+    {
+     "shown": "122 with support lapsed",
+     "window": "As of 18 Aug 2026 \u00b7 Fleet tab"
+    },
+    {
+     "shown": "444 reach end of life by FY28",
+     "window": "As of 18 Aug 2026 \u00b7 Fleet tab"
+    }
+   ],
+   "svc": [
+    {
+     "shown": "698",
+     "measure": "Cases opened",
+     "window": "Last 90 days \u00b7 Service tab",
+     "native": {
+      "id": "cases",
+      "cap": "cases opened in the last 90 days"
+     }
+    },
+    {
+     "shown": "3.8/ 5",
+     "measure": "Case satisfaction",
+     "window": "Last 12 months \u00b7 Service tab",
+     "native": {
+      "id": "cx",
+      "cap": "case satisfaction, last 12 months"
+     }
+    },
+    {
+     "shown": "The oldest open 491 days",
+     "window": "As of 18 Aug 2026 \u00b7 Service tab"
+    },
+    {
+     "shown": "5 Sev 1 cases open",
+     "window": "As of 18 Aug 2026 \u00b7 Service tab"
+    }
+   ]
+  },
+  "roles": {
+   "sales.dm": {
+    "leaves": {
+     "fin": null,
+     "deals": {
+      "area": "deals",
+      "from": "From the Pipeline, Win/loss and Pricing tabs",
+      "labelled": true,
+      "ctl": [
+       "deals"
+      ],
+      "figs": [
+       {
+        "v": "56%",
+        "m": "Decided bids won",
+        "w": "As of 18 Aug 2026 \u00b7 Win/loss tab",
+        "s": null
+       },
+       {
+        "v": "42%",
+        "m": "Discount off list",
+        "w": "Every booking \u00b7 Pricing tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "9 open deals",
+        "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+       },
+       {
+        "t": "Next renewal closes 11 Nov",
+        "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     },
+     "ib": {
+      "area": "ib",
+      "from": "From the Fleet, Lifecycle, Capacity and Reliability tabs",
+      "labelled": true,
+      "ctl": [
+       "ib"
+      ],
+      "figs": [
+       {
+        "v": "399",
+        "m": "Arrays whose support ends",
+        "w": "Within 12 months \u00b7 Lifecycle tab",
+        "s": null
+       },
+       {
+        "v": "43%",
+        "m": "Usable capacity used",
+        "w": "As of 18 Aug 2026 \u00b7 Capacity tab",
+        "s": null
+       },
+       {
+        "v": "76%",
+        "m": "Licenses that kept every promise",
+        "w": "As of 18 Aug 2026 \u00b7 Reliability tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "122 with support lapsed",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       },
+       {
+        "t": "444 reach end of life by FY28",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     },
+     "svc": {
+      "area": "svc",
+      "from": "From the Service tab",
+      "labelled": true,
+      "ctl": [
+       "svc"
+      ],
+      "figs": [
+       {
+        "v": "698",
+        "m": "Cases opened",
+        "w": "Last 90 days \u00b7 Service tab",
+        "s": null
+       },
+       {
+        "v": "3.8/ 5",
+        "m": "Case satisfaction",
+        "w": "Last 12 months \u00b7 Service tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "The oldest open 491 days",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       },
+       {
+        "t": "5 Sev 1 cases open",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     }
+    },
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "bk",
+      "fig": "$55.2M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$16.6M"
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   },
+   "tech.mgr": {
+    "leaves": {
+     "fin": {
+      "area": "fin",
+      "from": "From the Renewals tab",
+      "labelled": true,
+      "ctl": [
+       "fin"
+      ],
+      "figs": [],
+      "lines": [
+       {
+        "t": "92 renewals \u00b7 40 within 90 days",
+        "w": "Next 12 months \u00b7 Renewals tab"
+       },
+       {
+        "t": "Last 12 months: 70 of 82 renewed, 11 overdue",
+        "w": "Last 12 months \u00b7 Renewals tab"
+       }
+      ],
+      "notes": [
+       "Bookings and CLV outside your access"
+      ],
+      "msg": null,
+      "acc": true
+     },
+     "deals": {
+      "area": "deals",
+      "from": "From the Pipeline tab",
+      "labelled": true,
+      "ctl": [
+       "deals"
+      ],
+      "figs": [],
+      "lines": [
+       {
+        "t": "2 deals \u00b7 next closes 11 Nov",
+        "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+       }
+      ],
+      "notes": [
+       "Win/loss and Pricing outside your access",
+       "Pipeline: renewals only on your profile"
+      ],
+      "msg": null,
+      "acc": true
+     },
+     "ib": {
+      "area": "ib",
+      "from": "From the Fleet, Lifecycle, Capacity and Reliability tabs",
+      "labelled": true,
+      "ctl": [
+       "ib"
+      ],
+      "figs": [
+       {
+        "v": "399",
+        "m": "Arrays whose support ends",
+        "w": "Within 12 months \u00b7 Lifecycle tab",
+        "s": null
+       },
+       {
+        "v": "43%",
+        "m": "Usable capacity used",
+        "w": "As of 18 Aug 2026 \u00b7 Capacity tab",
+        "s": null
+       },
+       {
+        "v": "76%",
+        "m": "Licenses that kept every promise",
+        "w": "As of 18 Aug 2026 \u00b7 Reliability tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "122 with support lapsed",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       },
+       {
+        "t": "444 reach end of life by FY28",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     },
+     "svc": {
+      "area": "svc",
+      "from": "From the Service tab",
+      "labelled": true,
+      "ctl": [
+       "svc"
+      ],
+      "figs": [
+       {
+        "v": "698",
+        "m": "Cases opened",
+        "w": "Last 90 days \u00b7 Service tab",
+        "s": null
+       },
+       {
+        "v": "3.8/ 5",
+        "m": "Case satisfaction",
+        "w": "Last 12 months \u00b7 Service tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "The oldest open 491 days",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       },
+       {
+        "t": "5 Sev 1 cases open",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     }
+    },
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "rn",
+      "fig": "$9.1M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$4.6M"
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   },
+   "fin.an": {
+    "leaves": {
+     "fin": {
+      "area": "fin",
+      "from": "From the Bookings and Renewals tabs",
+      "labelled": true,
+      "ctl": [
+       "fin"
+      ],
+      "figs": [
+       {
+        "v": "$9.1M",
+        "m": "Renewals due",
+        "w": "Next 12 months \u00b7 Renewals tab",
+        "s": "92 renewals \u00b7 40 within 90 days"
+       }
+      ],
+      "lines": [
+       {
+        "t": "162 bookings",
+        "w": "Last 12 months \u00b7 Bookings tab"
+       },
+       {
+        "t": "$24.9M the 12 months before (+122%)",
+        "w": "Prior 12 months \u00b7 Bookings tab"
+       }
+      ],
+      "notes": [
+       "CLV outside your access"
+      ],
+      "msg": null,
+      "acc": true
+     },
+     "deals": {
+      "area": "deals",
+      "from": "From the Pipeline, Win/loss and Pricing tabs",
+      "labelled": true,
+      "ctl": [
+       "deals"
+      ],
+      "figs": [
+       {
+        "v": "56%",
+        "m": "Decided bids won",
+        "w": "As of 18 Aug 2026 \u00b7 Win/loss tab",
+        "s": null
+       },
+       {
+        "v": "42%",
+        "m": "Discount off list",
+        "w": "Every booking \u00b7 Pricing tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "9 open deals",
+        "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+       },
+       {
+        "t": "Next renewal closes 11 Nov",
+        "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     },
+     "ib": {
+      "area": "ib",
+      "from": "Outside your access",
+      "labelled": true,
+      "ctl": [
+       "ib"
+      ],
+      "figs": [],
+      "lines": [],
+      "notes": [],
+      "msg": "Install base is outside your access. Fleet, Lifecycle, Capacity and Reliability are on request.",
+      "acc": true
+     },
+     "svc": {
+      "area": "svc",
+      "from": "Outside your access",
+      "labelled": true,
+      "ctl": [
+       "svc"
+      ],
+      "figs": [],
+      "lines": [],
+      "notes": [],
+      "msg": "Service is outside your access. Service is on request.",
+      "acc": true
+     }
+    },
+    "leads": [
+     {
+      "k": "fin",
+      "st": "fig",
+      "src": "bk",
+      "fig": "$55.2M"
+     },
+     {
+      "k": "deals",
+      "st": "fig",
+      "src": "pipe",
+      "fig": "$16.6M"
+     },
+     {
+      "k": "ib",
+      "st": "locked",
+      "src": null,
+      "fig": null
+     },
+     {
+      "k": "svc",
+      "st": "locked",
+      "src": null,
+      "fig": null
+     }
+    ]
+   },
+   "tech.se": {
+    "leaves": {
+     "fin": {
+      "area": "fin",
+      "from": "Outside your access",
+      "labelled": true,
+      "ctl": [
+       "fin"
+      ],
+      "figs": [],
+      "lines": [],
+      "notes": [],
+      "msg": "Finance is outside your access. CLV, Bookings and Renewals are on request.",
+      "acc": true
+     },
+     "deals": {
+      "area": "deals",
+      "from": "Outside your access",
+      "labelled": true,
+      "ctl": [
+       "deals"
+      ],
+      "figs": [],
+      "lines": [],
+      "notes": [],
+      "msg": "Deals is outside your access. Pipeline, Pricing and Win/loss are on request.",
+      "acc": true
+     },
+     "ib": {
+      "area": "ib",
+      "from": "From the Fleet, Lifecycle, Capacity and Reliability tabs",
+      "labelled": true,
+      "ctl": [
+       "ib"
+      ],
+      "figs": [
+       {
+        "v": "399",
+        "m": "Arrays whose support ends",
+        "w": "Within 12 months \u00b7 Lifecycle tab",
+        "s": null
+       },
+       {
+        "v": "43%",
+        "m": "Usable capacity used",
+        "w": "As of 18 Aug 2026 \u00b7 Capacity tab",
+        "s": null
+       },
+       {
+        "v": "76%",
+        "m": "Licenses that kept every promise",
+        "w": "As of 18 Aug 2026 \u00b7 Reliability tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "122 with support lapsed",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       },
+       {
+        "t": "444 reach end of life by FY28",
+        "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     },
+     "svc": {
+      "area": "svc",
+      "from": "From the Service tab",
+      "labelled": true,
+      "ctl": [
+       "svc"
+      ],
+      "figs": [
+       {
+        "v": "698",
+        "m": "Cases opened",
+        "w": "Last 90 days \u00b7 Service tab",
+        "s": null
+       },
+       {
+        "v": "3.8/ 5",
+        "m": "Case satisfaction",
+        "w": "Last 12 months \u00b7 Service tab",
+        "s": null
+       }
+      ],
+      "lines": [
+       {
+        "t": "The oldest open 491 days",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       },
+       {
+        "t": "5 Sev 1 cases open",
+        "w": "As of 18 Aug 2026 \u00b7 Service tab"
+       }
+      ],
+      "notes": [],
+      "msg": null,
+      "acc": false
+     }
+    },
+    "leads": [
+     {
+      "k": "fin",
+      "st": "locked",
+      "src": null,
+      "fig": null
+     },
+     {
+      "k": "deals",
+      "st": "locked",
+      "src": null,
+      "fig": null
+     },
+     {
+      "k": "ib",
+      "st": "fig",
+      "src": "fleet",
+      "fig": "1,780"
+     },
+     {
+      "k": "svc",
+      "st": "fig",
+      "src": "svc",
+      "fig": "14"
+     }
+    ]
+   }
+  },
+  "tm_partial_deals": {
+   "area": "deals",
+   "from": "From the Pipeline tab",
+   "labelled": true,
+   "ctl": [
+    "deals"
+   ],
+   "figs": [],
+   "lines": [
+    {
+     "t": "2 deals \u00b7 next closes 11 Nov",
+     "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+    }
+   ],
+   "notes": [
+    "Win/loss and Pricing outside your access",
+    "Pipeline: renewals only on your profile"
+   ],
+   "msg": null,
+   "acc": true
+  },
+  "p010": {
+   "leads": [
+    {
+     "k": "fin",
+     "st": "fig",
+     "src": "bk",
+     "fig": "$1.1M"
+    },
+    {
+     "k": "deals",
+     "st": "fig",
+     "src": "pipe",
+     "fig": "$370K"
+    },
+    {
+     "k": "ib",
+     "st": "fig",
+     "src": "fleet",
+     "fig": "25"
+    },
+    {
+     "k": "svc",
+     "st": "fig",
+     "src": "svc",
+     "fig": "5"
+    }
+   ],
+   "health": "59",
+   "fin": {
+    "area": "fin",
+    "from": "From the Bookings and Renewals tabs",
+    "labelled": true,
+    "ctl": [
+     "fin"
+    ],
+    "figs": [
+     {
+      "v": "$354K",
+      "m": "Renewals due",
+      "w": "Next 12 months \u00b7 Renewals tab",
+      "s": "7 renewals \u00b7 1 within 90 days"
+     }
+    ],
+    "lines": [
+     {
+      "t": "4 bookings",
+      "w": "Last 12 months \u00b7 Bookings tab"
+     },
+     {
+      "t": "nothing booked the 12 months before",
+      "w": "Prior 12 months \u00b7 Bookings tab"
+     }
+    ],
+    "notes": [
+     "CLV outside your access"
+    ],
+    "msg": null,
+    "acc": true
+   },
+   "deals": {
+    "area": "deals",
+    "from": "From the Pipeline, Win/loss and Pricing tabs",
+    "labelled": true,
+    "ctl": [
+     "deals"
+    ],
+    "figs": [
+     {
+      "v": "0%",
+      "m": "Decided bids won",
+      "w": "As of 18 Aug 2026 \u00b7 Win/loss tab",
+      "s": "4 won, 0 lost \u00b7 $5.9M of $5.9M"
+     },
+     {
+      "v": "42%",
+      "m": "Discount off list",
+      "w": "Every booking \u00b7 Pricing tab",
+      "s": "Net $652 a TiB \u00b7 9% under the book median ($714)"
+     }
+    ],
+    "lines": [
+     {
+      "t": "1 open deal",
+      "w": "As of 18 Aug 2026 \u00b7 Pipeline tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   },
+   "ib": {
+    "area": "ib",
+    "from": "From the Fleet, Lifecycle, Capacity and Reliability tabs",
+    "labelled": true,
+    "ctl": [
+     "ib"
+    ],
+    "figs": [
+     {
+      "v": "6",
+      "m": "Arrays whose support ends",
+      "w": "Within 12 months \u00b7 Lifecycle tab",
+      "s": null
+     },
+     {
+      "v": "36%",
+      "m": "Usable capacity used",
+      "w": "As of 18 Aug 2026 \u00b7 Capacity tab",
+      "s": null
+     },
+     {
+      "v": "33%",
+      "m": "Licenses that kept every promise",
+      "w": "As of 18 Aug 2026 \u00b7 Reliability tab",
+      "s": null
+     }
+    ],
+    "lines": [
+     {
+      "t": "1 with support lapsed",
+      "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+     },
+     {
+      "t": "5 reach end of life by FY28",
+      "w": "As of 18 Aug 2026 \u00b7 Fleet tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   },
+   "svc": {
+    "area": "svc",
+    "from": "From the Service tab",
+    "labelled": true,
+    "ctl": [
+     "svc"
+    ],
+    "figs": [
+     {
+      "v": "3.9/ 5",
+      "m": "Case satisfaction",
+      "w": "Last 12 months \u00b7 Service tab",
+      "s": "18 surveys \u00b7 72% scored 4 or 5"
+     }
+    ],
+    "lines": [
+     {
+      "t": "5 closed in the same 90 days",
+      "w": "Last 90 days \u00b7 Service tab"
+     },
+     {
+      "t": "9 open today",
+      "w": "As of 18 Aug 2026 \u00b7 Service tab"
+     }
+    ],
+    "notes": [],
+    "msg": null,
+    "acc": false
+   },
+   "scan": []
+  }
+ },
+ "skipped": [
+  "full 70/83-account sweep",
+  "all 15 roles (DM, TM, FA, SE checked)",
+  "pending-request plate inside Level 3 (names-only path exercised via FA)",
+  "video",
+  "View full tab (not built)"
+ ],
+ "status": "experiment-review-pending",
+ "customer_fix": {
+  "dev": "a4e7c8d0e36d6cfc311f13210ac5f03f",
+  "findings": [],
+  "errors": [],
+  "checks": {
+   "internal_unchanged": true,
+   "customer": {
+    "sales.dm/dossier": {
+     "leads": [
+      {
+       "k": "fin",
+       "st": "fig",
+       "src": "bk",
+       "fig": "$55.2M"
+      },
+      {
+       "k": "deals",
+       "st": "hidden",
+       "src": null,
+       "fig": "Customer room"
+      },
+      {
+       "k": "ib",
+       "st": "fig",
+       "src": "fleet",
+       "fig": "1,780"
+      },
+      {
+       "k": "svc",
+       "st": "fig",
+       "src": "svc",
+       "fig": "14"
+      }
+     ],
+     "deals_l3": "Internal only: Pipeline, Win/loss and Pricing are not shown to a customer.",
+     "fin_l3": [
+      "$9.1M",
+      "162 bookings",
+      "$24.9M the 12 months before (+122%)"
+     ],
+     "cust_flags": [
+      "ltv:false",
+      "pipe:false",
+      "pr:false",
+      "wl:false"
+     ]
+    },
+    "sales.dm/ledger": {
+     "leads": [
+      {
+       "k": "fin",
+       "st": "fig",
+       "src": "bk",
+       "fig": "$55.2M"
+      },
+      {
+       "k": "deals",
+       "st": "hidden",
+       "src": null,
+       "fig": "Customer room"
+      },
+      {
+       "k": "ib",
+       "st": "fig",
+       "src": "fleet",
+       "fig": "1,780"
+      },
+      {
+       "k": "svc",
+       "st": "fig",
+       "src": "svc",
+       "fig": "14"
+      }
+     ],
+     "deals_l3": "Internal only: Pipeline, Win/loss and Pricing are not shown to a customer.",
+     "fin_l3": [
+      "$9.1M",
+      "162 bookings",
+      "$24.9M the 12 months before (+122%)"
+     ],
+     "cust_flags": [
+      "ltv:false",
+      "pipe:false",
+      "pr:false",
+      "wl:false"
+     ]
+    },
+    "sales.dm/focus": {
+     "leads": [
+      {
+       "k": "fin",
+       "st": "fig",
+       "src": "bk",
+       "fig": "$55.2M"
+      },
+      {
+       "k": "deals",
+       "st": "hidden",
+       "src": null,
+       "fig": "Customer room"
+      },
+      {
+       "k": "ib",
+       "st": "fig",
+       "src": "fleet",
+       "fig": "1,780"
+      },
+      {
+       "k": "svc",
+       "st": "fig",
+       "src": "svc",
+       "fig": "14"
+      }
+     ],
+     "deals_l3": "Internal only: Pipeline, Win/loss and Pricing are not shown to a customer.",
+     "fin_l3": [
+      "$9.1M",
+      "162 bookings",
+      "$24.9M the 12 months before (+122%)"
+     ],
+     "cust_flags": [
+      "ltv:false",
+      "pipe:false",
+      "pr:false",
+      "wl:false"
+     ]
+    },
+    "fin.ld/dossier": {
+     "leads": [
+      {
+       "k": "fin",
+       "st": "fig",
+       "src": "bk",
+       "fig": "$55.2M"
+      },
+      {
+       "k": "deals",
+       "st": "hidden",
+       "src": null,
+       "fig": "Customer room"
+      },
+      {
+       "k": "ib",
+       "st": "fig",
+       "src": "fleet",
+       "fig": "1,780"
+      },
+      {
+       "k": "svc",
+       "st": "fig",
+       "src": "svc",
+       "fig": "14"
+      }
+     ],
+     "deals_l3": "Internal only: Pipeline, Win/loss and Pricing are not shown to a customer.",
+     "fin_l3": [
+      "$9.1M",
+      "162 bookings",
+      "$24.9M the 12 months before (+122%)"
+     ],
+     "cust_flags": [
+      "ltv:false",
+      "pipe:false",
+      "pr:false",
+      "wl:false"
+     ]
+    }
+   },
+   "flow": {
+    "start": 19,
+    "back": "welcome",
+    "snaps": 1,
+    "pick_kept": true
+   }
+  },
+  "prod": "351eb5abaaa218d867ed8de6a7561f1b",
+  "note": "The earlier full focused run (keyboard, reduced motion, roles DM/TM/FA/SE, palette, geometry, thin P-010) targeted DEV 2adf48ffade5e52ac3449b1ba56b1fe6; only the Level 2 lead read changed (customer-room exclusion in read()); internal leads/leaves are re-verified identical here, CSS unchanged."
+ },
+ "dev_prior_full_run": "2adf48ffade5e52ac3449b1ba56b1fe6",
+ "hero": {
+  "dev": "794cd592af6ad935f90e8744dd7c735b",
+  "findings": [],
+  "errors": [],
+  "checks": {
+   "hero_1440": {
+    "name": "Kentworth Biosciences",
+    "native_name": "Kentworth Biosciences",
+    "mono": "KB",
+    "firm": [
+     [
+      "Segment",
+      "Strategic \u00b7 Tier 1"
+     ],
+     [
+      "Industry",
+      "Healthcare"
+     ],
+     [
+      "Sub-accounts",
+      "4"
+     ],
+     [
+      "Customer since",
+      "Jul 2018"
+     ]
+    ],
+    "native_firm": [
+     [
+      "Segment",
+      "Strategic \u00b7 Tier 1"
+     ],
+     [
+      "Industry",
+      "Healthcare"
+     ],
+     [
+      "Sub-accounts",
+      "4"
+     ],
+     [
+      "Customer since",
+      "Jul 2018"
+     ]
+    ],
+    "since_raw": [
+     "2018-07-23",
+     "2018-07-23"
+    ],
+    "score": "55",
+    "badge": "55",
+    "native": 55,
+    "caps": [
+     "Ahead of 21% of 48 accounts",
+     "22 checks \u00b7 10 not passing"
+    ],
+    "native_caps": [
+     "Ahead of 21% of 48 accounts",
+     "22 checks \u00b7 10 not passing"
+    ],
+    "scorePx": 120,
+    "capPx": [
+     15,
+     15
+    ],
+    "labelPx": 14,
+    "firmPx": [
+     13.5,
+     16,
+     13.5,
+     16,
+     13.5,
+     16,
+     13.5,
+     16
+    ],
+    "scoreIn": true,
+    "capsIn": true,
+    "nameIn": true,
+    "mesh": 6,
+    "meshD": true,
+    "review": 0,
+    "layout": "dossier",
+    "intro": true,
+    "first_frame_score": "55"
+   },
+   "path": [
+    "2",
+    "3",
+    "2",
+    "1",
+    true
+   ],
+   "keyboard": [
+    "2",
+    "dom-fin",
+    "3",
+    [
+     "2",
+     "dom-fin"
+    ],
+    [
+     "1",
+     "explore",
+     "welcome"
+    ],
+    0
+   ],
+   "geometry": {
+    "1440": [
+     false,
+     0,
+     0,
+     120,
+     [
+      15,
+      15
+     ]
+    ],
+    "1280": [
+     false,
+     0,
+     0,
+     120,
+     [
+      15,
+      15
+     ]
+    ],
+    "390": [
+     false,
+     0,
+     0,
+     96,
+     [
+      15,
+      15
+     ]
+    ]
+   },
+   "health_states": {
+    "missing": [
+     false,
+     "No score on record for this account."
+    ],
+    "zero": "0",
+    "customer": [
+     false,
+     "Internal only: not shown to a customer.",
+     false
+    ]
+   },
+   "customer": [
+    [],
+    false,
+    false,
+    "hidden",
+    [],
+    [],
+    [],
+    []
+   ],
+   "scan": [],
+   "flow": [
+    19,
+    "content",
+    "welcome",
+    1,
+    true,
+    false
+   ],
+   "reduced": [
+    0,
+    false
+   ]
+  },
+  "prod": "351eb5abaaa218d867ed8de6a7561f1b",
+  "contrast": {
+   "caption copy on pane": 9.45,
+   "caption copy on Whisper channel": 6.56,
+   "score ink on pane": 16.66,
+   "firmographic label muted on white": 5.9
+  },
+  "note": "Hero round: only Level 1 changed (and the review selector removed). Wider earlier checks (roles DM/TM/FA/SE, palette, P-010, Ledger/Focus) remain prior evidence for DEV 2adf48ffade5e52ac3449b1ba56b1fe6 / 27f8b8866296611d24c56ccfbe6f9cee."
+ }
+}

@@ -1,0 +1,124 @@
+/* ══ Round 5 (R5-91, R5-92, draft) · Present: a portfolio's own slides (r5_pm_pt.js) ═════════════════════════════════════════════
+   The slides' own vocabulary: a claim at the top left, hairlines, figures set heavier than words, the verdict colours only for facts
+   (red for what is broken or slipping, mustard for what is coming due, teal for good health). An account wears one colour from
+   George's palette on every slide. R5-92: line icons that draw themselves, strips that grow, tiles that open from their corner, dots
+   that settle on their scale; a still slide (a thumbnail, the PDF) shows every one of them at rest. ══ */
+.prs-pt { position: absolute; inset: 0; }
+.prs-pt .prs-claim { top: 126px; width: 1640px; }
+.prs-pt .prs-claim h1 { font-size: 52px; }
+.prs-pt .prs-claim p { max-width: 1320px; font-size: 22px; }
+.prs-pt-lg { position: absolute; left: 112px; right: 112px; bottom: 112px; display: flex; flex-wrap: wrap; gap: 10px 30px; padding-top: 18px; border-top: 1px solid var(--prs-line); font: 400 16px var(--prs-sans); color: var(--prs-ink2); }
+.prs-pt-lg i { display: inline-block; width: 13px; height: 13px; margin-right: 9px; border-radius: 3px; vertical-align: -1px; }
+@keyframes prs-pt-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes prs-pt-drop { from { opacity: 0; transform: translateY(-22px); } to { opacity: 1; transform: none; } }
+@keyframes prs-pt-tile { from { clip-path: inset(0 100% 100% 0 round var(--rad, 10px)); } to { clip-path: inset(0 0 0 0 round var(--rad, 10px)); } }
+@keyframes prs-pt-grow { from { transform: scaleX(0); } to { transform: none; } }
+
+/* ── The cover: the portfolio's estate, a mark an array, each account its colour, and its key ─────────────────────────────────── */
+.prs-pt-cv { position: absolute; right: 112px; top: 150px; bottom: 76px; width: 760px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+.prs-pt-cvf svg { display: block; max-width: 100%; height: auto; }
+.prs-pt-cvc { font: 400 14px var(--prs-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-pt-cvk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; padding-top: 16px; border-top: 1px solid var(--prs-line); }
+.prs-pt-cvk li { display: grid; grid-template-columns: 14px minmax(0, 1fr); align-items: start; gap: 12px; min-width: 0; }
+.prs-pt-cvk li > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.prs-pt-cvk i { width: 14px; height: 14px; margin-top: 5px; border-radius: 4px; }
+.prs-pt-cvk b { font: 500 19px var(--prs-sans); color: var(--prs-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-cvk em { font: 400 15px var(--prs-mono); font-style: normal; color: var(--prs-ink3); white-space: nowrap; }
+
+/* ── The portfolio: six figures, each with its icon and the strip of who holds it; health on its scale ──────────────────────────── */
+.prs-pt-kg { position: absolute; left: 112px; right: 112px; top: 326px; display: grid; grid-template-columns: repeat(var(--c, 3), minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); column-gap: 56px; }
+.prs-pt-kp { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 24px; align-items: start; min-width: 0; padding-top: 26px; border-top: 1px solid var(--prs-line); }
+.prs-pt-ki { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: var(--prs-raise); box-shadow: inset 0 0 0 1px var(--prs-line); }
+.prs-pt-icn { width: 32px; height: 32px; fill: none; stroke: var(--prs-ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.prs-pt-icn path { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.prs-enter .prs-pt-ki { animation: prs-pop .6s var(--prs-ease) both; animation-delay: calc(var(--k, 0) * 110ms + 260ms); }
+.prs-enter .prs-pt-icn path { animation: prs-pt-draw 1.2s var(--prs-ease) both; animation-delay: calc(var(--k, 0) * 110ms + var(--p, 0) * 150ms + 420ms); }
+.prs-pt-kt { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.prs-pt-kl { font: 400 14px var(--prs-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--prs-ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-kt > b { margin-top: 4px; font: 500 60px/1 var(--prs-sans); letter-spacing: -.035em; font-variant-numeric: tabular-nums; color: var(--prs-ink); white-space: nowrap; }
+.prs-pt-kt > small { font: 400 18px/1.35 var(--prs-sans); color: var(--prs-ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-ms { display: flex; gap: 3px; height: 10px; max-width: 440px; margin-top: 14px; }
+.prs-pt-ms i { min-width: 3px; border-radius: 5px; transform-origin: 0 50%; }
+.prs-enter .prs-pt-ms i { animation: prs-pt-grow .9s var(--prs-ease) both; animation-delay: calc(var(--k, 0) * 110ms + var(--s, 0) * 90ms + 760ms); }
+.prs-pt-hz { position: absolute; left: 112px; right: 112px; bottom: 92px; }
+.prs-pt-hzh { display: flex; align-items: center; gap: 12px; font: 400 14px var(--prs-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-pt-hzi { display: grid; place-items: center; }
+.prs-pt-hzi .prs-pt-icn { width: 22px; height: 22px; stroke-width: 1.7; }
+.prs-pt-hzs { display: block; overflow: visible; }
+.prs-pt-hzt { font: 400 14px var(--prs-mono); letter-spacing: .06em; fill: var(--prs-ink3); }
+.prs-pt-hzmt { fill: var(--prs-ink2); }
+.prs-pt-hzn { font: 500 17px var(--prs-sans); fill: var(--prs-ink); }
+.prs-pt-hzm { fill: var(--prs-ink); }
+.prs-pt-hzd circle { stroke: #FFFFFF; stroke-width: 3; }
+.prs-enter .prs-pt-hzb { transform-box: fill-box; transform-origin: 0 50%; animation: prs-pt-grow .9s var(--prs-ease) both; animation-delay: calc(var(--b, 0) * 140ms + 700ms); }
+.prs-enter .prs-pt-hzd { animation: prs-pt-drop .7s var(--prs-ease) both; animation-delay: calc(var(--d, 0ms) + 1000ms); }
+
+/* ── Where the book sits: a treemap of bookings, two smaller ones beside it ──────────────────────────────────────────────────── */
+.prs-pt-bm { position: absolute; left: 112px; top: 326px; }
+.prs-pt-bsd { position: absolute; left: 1204px; right: 112px; top: 326px; display: flex; flex-direction: column; gap: 30px; }
+.prs-pt-bh { display: flex; flex-direction: column; gap: 4px; margin-bottom: 16px; min-width: 0; }
+.prs-pt-bh span { font: 400 14px var(--prs-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-pt-bh b { font: 500 40px/1 var(--prs-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--prs-ink); }
+.prs-pt-bh-l b { font-size: 56px; }
+.prs-pt-bh small { font: 400 16px var(--prs-sans); color: var(--prs-ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-tm { position: relative; }
+.prs-pt-tl { position: absolute; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; gap: calc(5px * var(--fs, 1)); min-width: 0; padding: calc(14px * var(--fs, 1)) calc(16px * var(--fs, 1)); border-radius: var(--rad, 10px); overflow: hidden; }
+.prs-pt-t0 { padding: 0; }
+.prs-pt-tl > span { font: 500 calc(20px * var(--fs, 1))/1.15 var(--prs-sans); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .94; }
+.prs-pt-tl > b { font: 500 calc(40px * var(--fs, 1))/1 var(--prs-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.prs-pt-tl > em { position: absolute; top: calc(14px * var(--fs, 1)); right: calc(16px * var(--fs, 1)); font: 400 calc(15px * var(--fs, 1)) var(--prs-mono); font-style: normal; letter-spacing: .06em; opacity: .86; }
+.prs-pt-t1 { padding: 8px 10px; }
+.prs-pt-t1 > b { font-size: 16px; letter-spacing: -.01em; }
+.prs-enter .prs-pt-tl { animation: prs-pt-tile .9s var(--prs-ease) both; animation-delay: calc(var(--k, 0) * 70ms + 420ms); }
+
+/* ── What needs a look: an account a row, a fact a column ─────────────────────────────────────────────────────────────────────── */
+.prs-pt-t { position: absolute; left: 112px; right: 112px; top: 300px; bottom: 112px; display: flex; flex-direction: column; }
+.prs-pt-tr { display: grid; grid-template-columns: minmax(0, 2.3fr) 96px repeat(6, minmax(0, 1fr)); align-items: center; gap: 20px; min-height: 50px; padding: 0 4px; border-bottom: 1px solid var(--prs-line); }
+.prs-pt-th { min-height: 58px; align-items: end; padding-bottom: 10px; font: 400 12.5px/1.35 var(--prs-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--prs-ink3); border-bottom: 1.5px solid var(--prs-ink); }
+.prs-pt-lk { color: var(--prs-ink4); }
+.prs-pt-tn { display: flex; align-items: baseline; gap: 14px; min-width: 0; }
+.prs-pt-tn b { font: 500 19px var(--prs-sans); color: var(--prs-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-th2 { display: inline-flex; align-items: center; gap: 9px; font: 400 17px var(--prs-sans); font-variant-numeric: tabular-nums; }
+.prs-pt-th2 i, .prs-pt-c i { flex: none; width: 9px; height: 9px; border-radius: 50%; }
+.prs-pt-c { display: inline-flex; align-items: center; gap: 9px; min-width: 0; white-space: nowrap; }
+.prs-pt-c b { font: 500 17px var(--prs-sans); font-variant-numeric: tabular-nums; color: var(--prs-ink); overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-c0 { color: var(--prs-ink4); font-size: 18px; }
+.prs-pt-more { margin-top: 12px !important; font: 400 15px var(--prs-mono); letter-spacing: .06em; color: var(--prs-ink3); }
+.prs-pt-none { margin-top: auto !important; padding-top: 16px; font: 400 18px/1.45 var(--prs-sans); color: var(--prs-ink3); }
+.prs-pt-none b { font-weight: 500; color: var(--prs-ink2); }
+
+/* ── One slide per metric: the metric account by account, its total, its parts and its spread beside it ─────────────────────── */
+.prs-pt-mc { position: absolute; left: 112px; top: 336px; width: 1150px; display: flex; flex-direction: column; }
+.prs-pt-mr { display: grid; grid-template-columns: 380px minmax(0, 1fr); align-items: center; gap: 30px; border-bottom: 1px solid var(--prs-line); }
+.prs-pt-mn { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.prs-pt-mn > i { flex: none; width: 14px; height: 14px; border-radius: 4px; }
+.prs-pt-mn > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.prs-pt-mn b { font: 500 21px/1.15 var(--prs-sans); color: var(--prs-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-mn small { font: 400 15px var(--prs-sans); color: var(--prs-ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-pt-mb { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.prs-pt-mb > i { flex: none; height: 26px; border-radius: 6px; transform-origin: 0 50%; }
+.prs-pt-mb > b { font: 500 22px var(--prs-sans); font-variant-numeric: tabular-nums; color: var(--prs-ink); white-space: nowrap; }
+.prs-pt-mb > em { font: 400 15px var(--prs-mono); font-style: normal; color: var(--prs-ink3); }
+.prs-enter .prs-pt-mb > i { animation: prs-pt-grow .9s var(--prs-ease) both; animation-delay: calc(var(--s, 0) * 90ms + 480ms); }
+/* two accounts (or one): a row is a picture: the name, a thick bar, then what the figure is made of */
+.prs-pt-mcr { gap: 0; }
+.prs-pt-mrr { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 22px 0 24px; }
+.prs-pt-mrr:first-child { padding-top: 4px; }
+.prs-pt-mrr .prs-pt-mn b { font-size: 26px; letter-spacing: -.012em; }
+.prs-pt-mrr .prs-pt-mn small { font-size: 16px; }
+.prs-pt-mrr .prs-pt-mn > i { width: 16px; height: 16px; }
+.prs-pt-mrr .prs-pt-mb > i { height: 44px; border-radius: 9px; }
+.prs-pt-mrr .prs-pt-mb > b { font-size: 34px; letter-spacing: -.025em; }
+.prs-pt-mrr .prs-pt-mb > em { font-size: 17px; }
+.prs-pt-mx { max-width: 760px; }
+.prs-pt-mx .prs-sp-b { height: 18px; }
+.prs-pt-mx svg.prs-field, .prs-pt-mz svg.prs-field { width: auto !important; max-width: 100%; height: auto; max-height: 60px; }
+.prs-pt-mref { position: absolute; top: 0; bottom: 0; left: calc(410px + var(--ref, 0px)); width: 0; border-left: 1.5px dashed var(--prs-ink3); pointer-events: none; }
+.prs-pt-mcr .prs-pt-mref { left: var(--ref, 0px); }
+.prs-pt-mref em { position: absolute; top: -28px; left: 0; transform: translateX(-50%); font: 400 13px var(--prs-mono); font-style: normal; letter-spacing: .06em; color: var(--prs-ink2); white-space: nowrap; }
+.prs-pt-mside { position: absolute; left: 1330px; right: 112px; top: 336px; display: flex; flex-direction: column; gap: 30px; }
+.prs-pt-mf { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding-top: 18px; border-top: 1px solid var(--prs-line); }
+.prs-pt-mf > span { font: 400 14px var(--prs-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-pt-mf > b { font: 500 52px/1 var(--prs-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--prs-ink); }
+.prs-pt-mf > small { font: 400 17px/1.4 var(--prs-sans); color: var(--prs-ink3); }
+.prs-pt-mz { width: 620px; margin-top: 6px; zoom: .76; }

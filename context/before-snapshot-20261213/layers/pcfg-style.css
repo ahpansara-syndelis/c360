@@ -1,0 +1,111 @@
+/* Present · one setup window (pcfg-). Scope, Depth and Metrics share one persistent window: a Whisper sky header with the
+   top step rail and the step's own question, a white body where only the step changes, and the native footer pinned inside.
+   Native step builders, cards (Focus lens, Focus depth, Chapter folios), handlers and validation are untouched; this layer
+   only places the native nodes. Welcome and the stage are not styled here. */
+.prs.pcfg { --pcfg-ink:#121317; --pcfg-copy:#3C3F47; --pcfg-muted:#596670; --pcfg-petrol:#005A6C; --pcfg-sky:124,216,252;
+  --pcfg-hair:rgba(0,90,108,.16); --pcfg-line:#E7E2D9; --pcfg-ease:cubic-bezier(.22,1,.36,1); }
+.prs.pcfg .prs-wz { grid-template-rows:auto minmax(0,1fr); }
+.pcfg-stage { min-height:0; display:grid; justify-items:center; padding:18px 32px 22px; }
+.pcfg-win { position:relative; box-sizing:border-box; width:min(1320px,100%); height:100%; min-height:0; display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto; border-radius:20px; overflow:hidden; background:#FFFFFF;
+  border:1px solid #E2DDD4; border-bottom-color:#D6D0C5;
+  box-shadow:0 1px 0 #E3DED5, 0 2px 4px rgba(60,63,71,.05), 0 14px 26px -18px rgba(60,63,71,.16), 0 30px 50px -34px rgba(0,82,125,.18); }
+.pcfg-win::after { content:""; position:absolute; inset:0; z-index:6; pointer-events:none; border-radius:19px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95), inset 0 0 0 1px rgba(255,255,255,.5); }
+
+/* ── the shared header: rail, then the step's question ── */
+.pcfg-head { position:relative; z-index:2; padding:16px 36px 20px;
+  background:linear-gradient(135deg, rgba(var(--pcfg-sky),.36) 0%, rgba(var(--pcfg-sky),.26) 100%), #FFFFFF;
+  box-shadow:inset 0 -1px 0 var(--pcfg-hair); }
+.pcfg-rail ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.pcfg-st { position:relative; box-sizing:border-box; width:100%; display:grid; grid-template-columns:26px minmax(0,1fr); align-items:center;
+  column-gap:11px; padding:13px 10px 4px 0; border:0; border-radius:10px; background:none; text-align:left; cursor:pointer;
+  font:inherit; color:var(--pcfg-muted); }
+.pcfg-st::before { content:""; position:absolute; left:0; right:0; top:0; height:3px; border-radius:3px; background:rgba(0,90,108,.14);
+  transition:background 200ms ease; }
+.pcfg-st > i { grid-row:1 / 3; display:grid; place-items:center; width:26px; height:26px; border-radius:50%; box-sizing:border-box;
+  border:1px solid rgba(0,90,108,.30); background:rgba(255,255,255,.55); font:500 11px var(--prs-sans); font-style:normal;
+  font-variant-numeric:tabular-nums; color:var(--pcfg-muted); transition:background 200ms ease, border-color 200ms ease, color 200ms ease; }
+.pcfg-st > i svg { width:12px; height:12px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+.pcfg-st > b { font:500 14px/1.2 var(--prs-sans); letter-spacing:-.005em; color:inherit; }
+.pcfg-st > span { min-width:0; font:400 12.5px/1.3 var(--prs-sans); color:var(--pcfg-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.pcfg-st > span:empty::before { content:"\00a0"; }
+.pcfg-st.is-done::before { background:rgba(0,90,108,.55); }
+.pcfg-st.is-done > i { border-color:rgba(0,90,108,.55); background:#FFFFFF; color:var(--pcfg-petrol); }
+.pcfg-st.is-done { color:var(--pcfg-copy); }
+.pcfg-st.is-now::before { background:var(--pcfg-petrol); }
+.pcfg-st.is-now > i { border-color:var(--pcfg-petrol); background:var(--pcfg-petrol); color:#FFFFFF; }
+.pcfg-st.is-now { color:var(--pcfg-ink); cursor:default; }
+.pcfg-st.is-now > b { font-weight:600; }
+.pcfg-st.is-now > span { color:var(--pcfg-copy); }
+.pcfg-st:disabled { cursor:default; opacity:.55; }
+@media (hover:hover) {
+  .pcfg-st:not(.is-now):not(:disabled):hover > b { text-decoration:underline; text-decoration-color:rgba(0,90,108,.45); text-underline-offset:3px; }
+  .pcfg-st:not(.is-now):not(:disabled):hover > i { border-color:var(--pcfg-petrol); }
+}
+.pcfg-st:focus-visible { outline:2px solid var(--pcfg-petrol); outline-offset:3px; }
+
+.pcfg-q { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 48px; align-items:center; height:66px; margin-top:14px; }
+.pcfg-q:focus { outline:none; }
+.pcfg-q .prs-wz-sh { display:contents; }
+.pcfg-q .prs-wz-sh > .prs-eb { display:none; }
+.pcfg-q .prs-wz-sh h2 { grid-column:1; margin:0; font:500 34px/1.08 var(--prs-sans); letter-spacing:-.03em; color:var(--pcfg-ink); text-wrap:balance; }
+.pcfg-q .prs-wz-sh > p:last-child:not(.prs-eb) { grid-column:2; margin:0; max-width:620px; font:400 15px/1.45 var(--prs-sans); color:var(--pcfg-copy);
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; text-wrap:pretty; }
+.pcfg-q .prs-wq { opacity:1 !important; animation:none !important; transform:none !important; }
+
+/* ── the body: the native step page; only it moves between steps ── */
+.prs.pcfg .pcfg-win #prs-wz-main { position:relative; min-height:0; overflow:auto; padding:26px 36px 34px; scroll-padding:26px; }
+.prs.pcfg .pcfg-win .prs-wz-pg { max-width:none; }
+.prs.pcfg .pcfg-win .prs-wz-step > :first-child { margin-top:0; }
+.prs.pcfg .pcfg-win .prs-wz-pg .prs-wq { animation:none !important; opacity:1; }
+.prs.pcfg .pcfg-win .prs-wz-pg * { animation:none !important; }
+.prs.pcfg .pcfg-win .prs-wz-pg:not(.prs-wz-on):not(.prs-wz-still) { opacity:0; }
+.prs.pcfg .pcfg-win .prs-wz-pg.prs-wz-on:not(.prs-wz-still):not(.prs-wz-out) { animation:pcfg-in 200ms var(--pcfg-ease) both; }
+.prs.pcfg .pcfg-win .prs-wz-pg.prs-wz-out { left:36px; right:36px; top:26px; animation:pcfg-out 160ms ease-out both; }
+@keyframes pcfg-in { from { opacity:0; transform:translate3d(calc(var(--dir,1) * 10px),0,0); } }
+@keyframes pcfg-out { to { opacity:0; transform:translate3d(calc(var(--dir,1) * -8px),0,0); } }
+
+/* ── the footer: the native bar, pinned inside the window; the rail above replaces its step dots ── */
+.prs.pcfg .pcfg-win .prs-wz-dock.prs-bb { position:relative; z-index:2; grid-template-columns:auto minmax(0,1fr); height:72px; padding:0 24px;
+  border-top:1px solid var(--pcfg-line); background:#FFFFFF; -webkit-backdrop-filter:none; backdrop-filter:none; box-shadow:none; }
+.prs.pcfg .pcfg-win .prs-bb-st { display:none; }
+
+.pcfg-sr { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+
+/* ── the outside review controls: centred in the empty middle of the product bar while the setup is open ── */
+html:has(.prs[data-mode="flow"]) #dk2a-op { top:19px; left:50%; transform:translateX(-50%); }
+html:has(.prs[data-mode="flow"]) #dk2a-op .pcfg-stage-only { display:none; }
+#dk2a-op button[aria-pressed="true"] { background:#EEF5F9; color:#121317; }
+#dk2a-op button:disabled { opacity:.45; cursor:default; }
+
+@media (max-width:1000px) {
+  .pcfg-stage { padding:12px 16px 16px; }
+  .pcfg-head { padding:14px 22px 18px; }
+  .prs.pcfg .pcfg-win #prs-wz-main { padding:22px 22px 28px; }
+  .prs.pcfg .pcfg-win .prs-wz-out { left:22px; right:22px; top:22px; }
+}
+@media (max-width:760px) {
+  .pcfg-q { display:block; height:auto; margin-top:12px; }
+  .pcfg-q .prs-wz-sh h2 { font-size:28px; }
+  .pcfg-q .prs-wz-sh > p:last-child:not(.prs-eb) { margin-top:8px; font-size:14px; -webkit-line-clamp:4; }
+}
+@media (max-width:640px) {
+  .pcfg-stage { padding:8px; }
+  .pcfg-win { border-radius:16px; }
+  .pcfg-head { padding:12px 16px 16px; }
+  .pcfg-rail ol { gap:8px; }
+  .pcfg-st { grid-template-columns:22px minmax(0,1fr); column-gap:8px; padding-top:11px; }
+  .pcfg-st > i { width:22px; height:22px; grid-row:1; }
+  .pcfg-st > b { font-size:13px; }
+  .pcfg-st > span { display:none; }
+  .prs.pcfg .pcfg-win #prs-wz-main { padding:18px 16px 24px; }
+  .prs.pcfg .pcfg-win .prs-wz-out { left:16px; right:16px; top:18px; }
+  .prs.pcfg .pcfg-win .prs-wz-dock.prs-bb { height:64px; padding:0 12px; gap:10px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .prs.pcfg .pcfg-win *, .prs.pcfg .pcfg-win *::before { animation:none !important; transition:none !important; }
+  .prs.pcfg .pcfg-win .prs-wz-out { display:none; }
+}
+.prs.pcfg.prs-quiet .pcfg-win *, .prs.pcfg.pcfg-instant .pcfg-win * { animation:none !important; }
+.prs.pcfg.pcfg-instant .pcfg-win .prs-wz-out { display:none; }

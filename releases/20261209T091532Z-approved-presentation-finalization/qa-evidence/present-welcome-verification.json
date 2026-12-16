@@ -1,0 +1,1679 @@
+{
+ "url": "http://127.0.0.1:8772/present-welcome.html?quick#a/P-002",
+ "findings": [],
+ "errors": [],
+ "trace": {
+  "sales.dm": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 2,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "bk",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rn",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "bk",
+      "t": "$55.2M",
+      "u": "",
+      "cap": "net bookings, last 12 months",
+      "form": "full",
+      "lines": [
+       "162 bookings",
+       "$24.9M the 12 months before (+122%)"
+      ]
+     },
+     "locked": [
+      {
+       "id": "ltv",
+       "t": "$550.5M"
+      }
+     ]
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 3,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "pr",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "wl",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "pipe",
+      "t": "$16.6M",
+      "u": "",
+      "cap": "open pipeline",
+      "form": "full",
+      "lines": [
+       "9 open deals",
+       "Next renewal closes 11 Nov"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 4,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "lc",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "cp",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rel",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "fleet",
+      "t": "1,780",
+      "u": "",
+      "cap": "arrays installed",
+      "form": "full",
+      "lines": [
+       "122 with support lapsed",
+       "444 reach end of life by FY28"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 1,
+     "all": [
+      {
+       "id": "svc",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "svc",
+      "t": "14",
+      "u": "",
+      "cap": "open escalations",
+      "form": "full",
+      "lines": [
+       "The oldest open 491 days",
+       "5 Sev 1 cases open"
+      ]
+     },
+     "locked": []
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "fig",
+     "src": "bk",
+     "area": "Finance",
+     "label": "Net bookings",
+     "fig": "$55.2M",
+     "basis": "Last 12 months",
+     "note": "162 bookings",
+     "aria": "Finance: Net bookings, $55.2M, last 12 months. 162 bookings. From the Bookings tab. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceBookings tabNet bookings$55.2MLast 12 months162 bookings",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "fig",
+     "src": "pipe",
+     "area": "Deals",
+     "label": "Open pipeline",
+     "fig": "$16.6M",
+     "basis": "As of 18 Aug 2026",
+     "note": "9 open deals",
+     "aria": "Deals: Open pipeline, $16.6M, as of 18 Aug 2026. 9 open deals. From the Pipeline tab. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsPipeline tabOpen pipeline$16.6MAs of 18 Aug 20269 open deals",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "fig",
+     "src": "fleet",
+     "area": "Install base",
+     "label": "Arrays installed",
+     "fig": "1,780",
+     "basis": "As of 18 Aug 2026",
+     "note": "122 with support lapsed",
+     "aria": "Install base: Arrays installed, 1,780, as of 18 Aug 2026. 122 with support lapsed. From the Fleet tab. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "fig",
+     "src": "svc",
+     "area": "Service",
+     "label": "Open escalations",
+     "fig": "14",
+     "basis": "As of 18 Aug 2026",
+     "note": "The oldest open 491 days",
+     "aria": "Service: Open escalations, 14, as of 18 Aug 2026. The oldest open 491 days. From the Service tab. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asSalesDistrict manager10 of 11 metrics open",
+   "chips": [
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Pricing",
+    "Win/loss",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Reliability",
+    "Service"
+   ],
+   "req": {
+    "t": "Request CLV",
+    "dis": false,
+    "aria": "Request access to CLV"
+   },
+   "rq": [
+    "Request access"
+   ]
+  },
+  "sales.ae": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 2,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "bk",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rn",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "bk",
+      "t": "$55.2M",
+      "u": "",
+      "cap": "net bookings, last 12 months",
+      "form": "full",
+      "lines": [
+       "162 bookings",
+       "$24.9M the 12 months before (+122%)"
+      ]
+     },
+     "locked": [
+      {
+       "id": "ltv",
+       "t": "$550.5M"
+      }
+     ]
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 3,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "pr",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "wl",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "pipe",
+      "t": "$16.6M",
+      "u": "",
+      "cap": "open pipeline",
+      "form": "full",
+      "lines": [
+       "9 open deals",
+       "Next renewal closes 11 Nov"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 4,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "lc",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "cp",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rel",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "fleet",
+      "t": "1,780",
+      "u": "",
+      "cap": "arrays installed",
+      "form": "full",
+      "lines": [
+       "122 with support lapsed",
+       "444 reach end of life by FY28"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 1,
+     "all": [
+      {
+       "id": "svc",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "svc",
+      "t": "14",
+      "u": "",
+      "cap": "open escalations",
+      "form": "full",
+      "lines": [
+       "The oldest open 491 days",
+       "5 Sev 1 cases open"
+      ]
+     },
+     "locked": []
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "fig",
+     "src": "bk",
+     "area": "Finance",
+     "label": "Net bookings",
+     "fig": "$55.2M",
+     "basis": "Last 12 months",
+     "note": "162 bookings",
+     "aria": "Finance: Net bookings, $55.2M, last 12 months. 162 bookings. From the Bookings tab. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceBookings tabNet bookings$55.2MLast 12 months162 bookings",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "fig",
+     "src": "pipe",
+     "area": "Deals",
+     "label": "Open pipeline",
+     "fig": "$16.6M",
+     "basis": "As of 18 Aug 2026",
+     "note": "9 open deals",
+     "aria": "Deals: Open pipeline, $16.6M, as of 18 Aug 2026. 9 open deals. From the Pipeline tab. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsPipeline tabOpen pipeline$16.6MAs of 18 Aug 20269 open deals",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "fig",
+     "src": "fleet",
+     "area": "Install base",
+     "label": "Arrays installed",
+     "fig": "1,780",
+     "basis": "As of 18 Aug 2026",
+     "note": "122 with support lapsed",
+     "aria": "Install base: Arrays installed, 1,780, as of 18 Aug 2026. 122 with support lapsed. From the Fleet tab. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "fig",
+     "src": "svc",
+     "area": "Service",
+     "label": "Open escalations",
+     "fig": "14",
+     "basis": "As of 18 Aug 2026",
+     "note": "The oldest open 491 days",
+     "aria": "Service: Open escalations, 14, as of 18 Aug 2026. The oldest open 491 days. From the Service tab. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asSalesAccount executive10 of 11 metrics open",
+   "chips": [
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Pricing",
+    "Win/loss",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Reliability",
+    "Service"
+   ],
+   "req": {
+    "t": "Request CLV",
+    "dis": false,
+    "aria": "Request access to CLV"
+   },
+   "rq": [
+    "Request access"
+   ]
+  },
+  "tech.mgr": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 1,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "bk",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "rn",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "rn",
+      "t": "$9.1M",
+      "u": "",
+      "cap": "of renewals due in the next 12 months",
+      "form": "full",
+      "lines": [
+       "92 renewals \u00b7 40 within 90 days",
+       "Last 12 months: 70 of 82 renewed, 11 overdue"
+      ]
+     },
+     "locked": [
+      {
+       "id": "ltv",
+       "t": "$550.5M"
+      },
+      {
+       "id": "bk",
+       "t": "$55.2M"
+      }
+     ]
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 1,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "pr",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "wl",
+       "ok": false,
+       "st": "locked"
+      }
+     ],
+     "pick": {
+      "id": "pipe",
+      "t": "$4.6M",
+      "u": "",
+      "cap": "open renewals",
+      "form": "part",
+      "lines": [
+       "9 open deals",
+       "Next renewal closes 11 Nov"
+      ]
+     },
+     "locked": [
+      {
+       "id": "pr",
+       "t": "42%"
+      },
+      {
+       "id": "wl",
+       "t": "56%"
+      }
+     ]
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 4,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "lc",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "cp",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rel",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "fleet",
+      "t": "1,780",
+      "u": "",
+      "cap": "arrays installed",
+      "form": "full",
+      "lines": [
+       "122 with support lapsed",
+       "444 reach end of life by FY28"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 1,
+     "all": [
+      {
+       "id": "svc",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "svc",
+      "t": "14",
+      "u": "",
+      "cap": "open escalations",
+      "form": "full",
+      "lines": [
+       "The oldest open 491 days",
+       "5 Sev 1 cases open"
+      ]
+     },
+     "locked": []
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "fig",
+     "src": "rn",
+     "area": "Finance",
+     "label": "Renewals due",
+     "fig": "$9.1M",
+     "basis": "Next 12 months",
+     "note": "92 renewals \u00b7 40 within 90 days",
+     "aria": "Finance: Renewals due, $9.1M, next 12 months. 92 renewals \u00b7 40 within 90 days. From the Renewals tab. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceRenewals tabRenewals due$9.1MNext 12 months92 renewals \u00b7 40 within 90 days",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "fig",
+     "src": "pipe",
+     "area": "Deals",
+     "label": "Open renewals",
+     "fig": "$4.6M",
+     "basis": "As of 18 Aug 2026",
+     "note": null,
+     "aria": "Deals: Open renewals, $4.6M, as of 18 Aug 2026. From the Pipeline tab. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsPipeline tabOpen renewals$4.6MAs of 18 Aug 2026",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "fig",
+     "src": "fleet",
+     "area": "Install base",
+     "label": "Arrays installed",
+     "fig": "1,780",
+     "basis": "As of 18 Aug 2026",
+     "note": "122 with support lapsed",
+     "aria": "Install base: Arrays installed, 1,780, as of 18 Aug 2026. 122 with support lapsed. From the Fleet tab. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "fig",
+     "src": "svc",
+     "area": "Service",
+     "label": "Open escalations",
+     "fig": "14",
+     "basis": "As of 18 Aug 2026",
+     "note": "The oldest open 491 days",
+     "aria": "Service: Open escalations, 14, as of 18 Aug 2026. The oldest open 491 days. From the Service tab. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asTechTechnical manager7 of 11 metrics open",
+   "chips": [
+    "Renewals",
+    "Pipeline",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Reliability",
+    "Service"
+   ],
+   "req": {
+    "t": "Request CLV",
+    "dis": false,
+    "aria": "Request access to CLV"
+   },
+   "rq": [
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access"
+   ]
+  },
+  "fin.an": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 2,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "bk",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rn",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "bk",
+      "t": "$55.2M",
+      "u": "",
+      "cap": "net bookings, last 12 months",
+      "form": "full",
+      "lines": [
+       "162 bookings",
+       "$24.9M the 12 months before (+122%)"
+      ]
+     },
+     "locked": [
+      {
+       "id": "ltv",
+       "t": "$550.5M"
+      }
+     ]
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 3,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "pr",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "wl",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "pipe",
+      "t": "$16.6M",
+      "u": "",
+      "cap": "open pipeline",
+      "form": "full",
+      "lines": [
+       "9 open deals",
+       "Next renewal closes 11 Nov"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 0,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "lc",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "cp",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "rel",
+       "ok": false,
+       "st": "locked"
+      }
+     ],
+     "pick": null,
+     "locked": [
+      {
+       "id": "fleet",
+       "t": "1,780"
+      },
+      {
+       "id": "lc",
+       "t": "399"
+      },
+      {
+       "id": "cp",
+       "t": "43%"
+      },
+      {
+       "id": "rel",
+       "t": "76%"
+      }
+     ]
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 0,
+     "all": [
+      {
+       "id": "svc",
+       "ok": false,
+       "st": "locked"
+      }
+     ],
+     "pick": null,
+     "locked": [
+      {
+       "id": "svc",
+       "t": "14"
+      }
+     ]
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "fig",
+     "src": "bk",
+     "area": "Finance",
+     "label": "Net bookings",
+     "fig": "$55.2M",
+     "basis": "Last 12 months",
+     "note": "162 bookings",
+     "aria": "Finance: Net bookings, $55.2M, last 12 months. 162 bookings. From the Bookings tab. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceBookings tabNet bookings$55.2MLast 12 months162 bookings",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "fig",
+     "src": "pipe",
+     "area": "Deals",
+     "label": "Open pipeline",
+     "fig": "$16.6M",
+     "basis": "As of 18 Aug 2026",
+     "note": "9 open deals",
+     "aria": "Deals: Open pipeline, $16.6M, as of 18 Aug 2026. 9 open deals. From the Pipeline tab. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsPipeline tabOpen pipeline$16.6MAs of 18 Aug 20269 open deals",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "locked",
+     "src": null,
+     "area": "Install base",
+     "label": "Outside your access",
+     "fig": "",
+     "basis": "Fleet, Lifecycle, Capacity and Reliability are on request",
+     "note": "Request in Your access",
+     "aria": "Install base: outside your access. Fleet, Lifecycle, Capacity and Reliability are on request. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseOutside your accessFleet, Lifecycle, Capacity and Reliability are on requestRequest in Your access",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "locked",
+     "src": null,
+     "area": "Service",
+     "label": "Outside your access",
+     "fig": "",
+     "basis": "Service is on request",
+     "note": "Request in Your access",
+     "aria": "Service: outside your access. Service is on request. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceOutside your accessService is on requestRequest in Your access",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asFinanceFinance analyst5 of 11 metrics open",
+   "chips": [
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Pricing",
+    "Win/loss"
+   ],
+   "req": {
+    "t": "Request CLV",
+    "dis": false,
+    "aria": "Request access to CLV"
+   },
+   "rq": [
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access"
+   ]
+  },
+  "tech.se": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 0,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "bk",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "rn",
+       "ok": false,
+       "st": "locked"
+      }
+     ],
+     "pick": null,
+     "locked": [
+      {
+       "id": "ltv",
+       "t": "$550.5M"
+      },
+      {
+       "id": "bk",
+       "t": "$55.2M"
+      },
+      {
+       "id": "rn",
+       "t": "$9.1M"
+      }
+     ]
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 0,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "pr",
+       "ok": false,
+       "st": "locked"
+      },
+      {
+       "id": "wl",
+       "ok": false,
+       "st": "locked"
+      }
+     ],
+     "pick": null,
+     "locked": [
+      {
+       "id": "pipe",
+       "t": "$16.6M"
+      },
+      {
+       "id": "pr",
+       "t": "42%"
+      },
+      {
+       "id": "wl",
+       "t": "56%"
+      }
+     ]
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 4,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "lc",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "cp",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rel",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "fleet",
+      "t": "1,780",
+      "u": "",
+      "cap": "arrays installed",
+      "form": "full",
+      "lines": [
+       "122 with support lapsed",
+       "444 reach end of life by FY28"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 1,
+     "all": [
+      {
+       "id": "svc",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "svc",
+      "t": "14",
+      "u": "",
+      "cap": "open escalations",
+      "form": "full",
+      "lines": [
+       "The oldest open 491 days",
+       "5 Sev 1 cases open"
+      ]
+     },
+     "locked": []
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "locked",
+     "src": null,
+     "area": "Finance",
+     "label": "Outside your access",
+     "fig": "",
+     "basis": "CLV, Bookings and Renewals are on request",
+     "note": "Request in Your access",
+     "aria": "Finance: outside your access. CLV, Bookings and Renewals are on request. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceOutside your accessCLV, Bookings and Renewals are on requestRequest in Your access",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "locked",
+     "src": null,
+     "area": "Deals",
+     "label": "Outside your access",
+     "fig": "",
+     "basis": "Pipeline, Pricing and Win/loss are on request",
+     "note": "Request in Your access",
+     "aria": "Deals: outside your access. Pipeline, Pricing and Win/loss are on request. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsOutside your accessPipeline, Pricing and Win/loss are on requestRequest in Your access",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "fig",
+     "src": "fleet",
+     "area": "Install base",
+     "label": "Arrays installed",
+     "fig": "1,780",
+     "basis": "As of 18 Aug 2026",
+     "note": "122 with support lapsed",
+     "aria": "Install base: Arrays installed, 1,780, as of 18 Aug 2026. 122 with support lapsed. From the Fleet tab. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "fig",
+     "src": "svc",
+     "area": "Service",
+     "label": "Open escalations",
+     "fig": "14",
+     "basis": "As of 18 Aug 2026",
+     "note": "The oldest open 491 days",
+     "aria": "Service: Open escalations, 14, as of 18 Aug 2026. The oldest open 491 days. From the Service tab. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asTechSystems engineer5 of 11 metrics open",
+   "chips": [
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Reliability",
+    "Service"
+   ],
+   "req": {
+    "t": "Request CLV",
+    "dis": false,
+    "aria": "Request access to CLV"
+   },
+   "rq": [
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access",
+    "Request access"
+   ]
+  },
+  "fin.ld": {
+   "expect": [
+    {
+     "k": "fin",
+     "n": "Finance",
+     "open": 3,
+     "all": [
+      {
+       "id": "ltv",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "bk",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rn",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "bk",
+      "t": "$55.2M",
+      "u": "",
+      "cap": "net bookings, last 12 months",
+      "form": "full",
+      "lines": [
+       "162 bookings",
+       "$24.9M the 12 months before (+122%)"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "deals",
+     "n": "Deals",
+     "open": 3,
+     "all": [
+      {
+       "id": "pipe",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "pr",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "wl",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "pipe",
+      "t": "$16.6M",
+      "u": "",
+      "cap": "open pipeline",
+      "form": "full",
+      "lines": [
+       "9 open deals",
+       "Next renewal closes 11 Nov"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "ib",
+     "n": "Install base",
+     "open": 4,
+     "all": [
+      {
+       "id": "fleet",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "lc",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "cp",
+       "ok": true,
+       "st": "open"
+      },
+      {
+       "id": "rel",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "fleet",
+      "t": "1,780",
+      "u": "",
+      "cap": "arrays installed",
+      "form": "full",
+      "lines": [
+       "122 with support lapsed",
+       "444 reach end of life by FY28"
+      ]
+     },
+     "locked": []
+    },
+    {
+     "k": "svc",
+     "n": "Service",
+     "open": 1,
+     "all": [
+      {
+       "id": "svc",
+       "ok": true,
+       "st": "open"
+      }
+     ],
+     "pick": {
+      "id": "svc",
+      "t": "14",
+      "u": "",
+      "cap": "open escalations",
+      "form": "full",
+      "lines": [
+       "The oldest open 491 days",
+       "5 Sev 1 cases open"
+      ]
+     },
+     "locked": []
+    }
+   ],
+   "drawn": [
+    {
+     "k": "fin",
+     "state": "fig",
+     "src": "bk",
+     "area": "Finance",
+     "label": "Net bookings",
+     "fig": "$55.2M",
+     "basis": "Last 12 months",
+     "note": "162 bookings",
+     "aria": "Finance: Net bookings, $55.2M, last 12 months. 162 bookings. From the Bookings tab. Show Finance in Your access",
+     "title": "Show Finance in Your access",
+     "text": "FinanceBookings tabNet bookings$55.2MLast 12 months162 bookings",
+     "dataTo": 0
+    },
+    {
+     "k": "deals",
+     "state": "fig",
+     "src": "pipe",
+     "area": "Deals",
+     "label": "Open pipeline",
+     "fig": "$16.6M",
+     "basis": "As of 18 Aug 2026",
+     "note": "9 open deals",
+     "aria": "Deals: Open pipeline, $16.6M, as of 18 Aug 2026. 9 open deals. From the Pipeline tab. Show Deals in Your access",
+     "title": "Show Deals in Your access",
+     "text": "DealsPipeline tabOpen pipeline$16.6MAs of 18 Aug 20269 open deals",
+     "dataTo": 0
+    },
+    {
+     "k": "ib",
+     "state": "fig",
+     "src": "fleet",
+     "area": "Install base",
+     "label": "Arrays installed",
+     "fig": "1,780",
+     "basis": "As of 18 Aug 2026",
+     "note": "122 with support lapsed",
+     "aria": "Install base: Arrays installed, 1,780, as of 18 Aug 2026. 122 with support lapsed. From the Fleet tab. Show Install base in Your access",
+     "title": "Show Install base in Your access",
+     "text": "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+     "dataTo": 0
+    },
+    {
+     "k": "svc",
+     "state": "fig",
+     "src": "svc",
+     "area": "Service",
+     "label": "Open escalations",
+     "fig": "14",
+     "basis": "As of 18 Aug 2026",
+     "note": "The oldest open 491 days",
+     "aria": "Service: Open escalations, 14, as of 18 Aug 2026. The oldest open 491 days. From the Service tab. Show Service in Your access",
+     "title": "Show Service in Your access",
+     "text": "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days",
+     "dataTo": 0
+    }
+   ],
+   "acp_lead": "Presenting asFinanceFinance leadership11 of 11 metrics open",
+   "chips": [
+    "CLV",
+    "Bookings",
+    "Renewals",
+    "Pipeline",
+    "Pricing",
+    "Win/loss",
+    "Fleet",
+    "Lifecycle",
+    "Capacity",
+    "Reliability",
+    "Service"
+   ],
+   "req": {
+    "t": "All metrics open",
+    "dis": true,
+    "aria": null
+   },
+   "rq": []
+  }
+ },
+ "open": {
+  "step": "welcome",
+  "mode": "flow",
+  "role": "sales.dm",
+  "depth": "full",
+  "scope": "acct",
+  "pick": [
+   "bk",
+   "cp",
+   "fleet",
+   "lc",
+   "pipe",
+   "pr",
+   "rel",
+   "rn",
+   "svc",
+   "wl"
+  ],
+  "wel": 1,
+  "acs": 1,
+  "snaps": 1,
+  "mains": 1,
+  "docks": 1,
+  "wins": 0,
+  "pages": 1,
+  "acp": 1,
+  "acpHead": "Your access",
+  "acpH2": "10 of 11 metrics are open to you.",
+  "lead": "Presenting asSalesDistrict manager10 of 11 metrics open",
+  "chips": [
+   "Bookings",
+   "Renewals",
+   "Pipeline",
+   "Pricing",
+   "Win/loss",
+   "Fleet",
+   "Lifecycle",
+   "Capacity",
+   "Reliability",
+   "Service"
+  ],
+  "req": {
+   "t": "Request CLV",
+   "dis": false,
+   "aria": "Request access to CLV"
+  },
+  "cards": 4,
+  "rows": 11,
+  "rq": [
+   "Request access"
+  ],
+  "seq": 19,
+  "idx": 0,
+  "stage": false,
+  "slides": 0
+ },
+ "open_seen_steps": [
+  "welcome"
+ ],
+ "first_frame": {
+  "t": 1940.8999999761581,
+  "f": [
+   "$55.2M",
+   "$16.6M",
+   "1,780",
+   "14"
+  ]
+ },
+ "operator": {
+  "inert": false,
+  "palette": true,
+  "live": []
+ },
+ "plate_vs_native_row": [
+  {
+   "k": "fin",
+   "src": "bk",
+   "plate": "$55.2M",
+   "row": "$55.2M"
+  },
+  {
+   "k": "deals",
+   "src": "pipe",
+   "plate": "$16.6M",
+   "row": "$16.6M"
+  },
+  {
+   "k": "ib",
+   "src": "fleet",
+   "plate": "1,780",
+   "row": "1,780"
+  },
+  {
+   "k": "svc",
+   "src": "svc",
+   "plate": "14",
+   "row": "14"
+  }
+ ],
+ "request": {
+  "before": {
+   "t": "Request CLV",
+   "dis": false,
+   "aria": "Request access to CLV"
+  },
+  "after": {
+   "t": "CLV: requested",
+   "dis": true,
+   "aria": "CLV access requested"
+  },
+  "rq_after": [
+   "Simulate approval",
+   "Request access",
+   "Request access",
+   "Request access"
+  ]
+ },
+ "pending_plates": [],
+ "plate_press": {
+  "pick_before": [
+   "bk",
+   "cp",
+   "fleet",
+   "lc",
+   "pipe",
+   "pr",
+   "rel",
+   "rn",
+   "svc",
+   "wl"
+  ],
+  "after": {
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "pr",
+    "rel",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "focus": "deals",
+   "step": "welcome"
+  }
+ },
+ "tab_path": [
+  "BUTTON",
+  "BUTTON",
+  "BUTTON",
+  "plate:fin"
+ ],
+ "keyboard": {
+  "focus": "fin",
+  "tab_ring": {
+   "on": "fin",
+   "ring": "solid rgb(0, 107, 162)",
+   "hops": 4
+  }
+ },
+ "palette": {
+  "B": {
+   "drawn": [
+    "#C5E4CC",
+    "#DEA193",
+    "#8FA596",
+    "#F2CDC4"
+   ],
+   "want": [
+    "#C5E4CC",
+    "#DEA193",
+    "#8FA596",
+    "#F2CDC4"
+   ],
+   "attr": "B"
+  },
+  "C": {
+   "drawn": [
+    "#A0DBD8",
+    "#B4C7F3",
+    "#C1DCC0",
+    "#E8BEDE"
+   ],
+   "want": [
+    "#A0DBD8",
+    "#B4C7F3",
+    "#C1DCC0",
+    "#E8BEDE"
+   ],
+   "attr": "C"
+  },
+  "A": {
+   "drawn": [
+    "#99DCC4",
+    "#F5C289",
+    "#BFB5EF",
+    "#ECB1C7"
+   ],
+   "want": [
+    "#99DCC4",
+    "#F5C289",
+    "#BFB5EF",
+    "#ECB1C7"
+   ],
+   "attr": "A"
+  }
+ },
+ "start": {
+  "seq": 19,
+  "slides": 1,
+  "mesh": true,
+  "next_idx": 1
+ },
+ "flow": {
+  "scope": "scope",
+  "depth": "depth",
+  "metrics": "content",
+  "back": "welcome",
+  "pick_kept": true,
+  "depth_kept": "full"
+ },
+ "quick_full": 19,
+ "footer_deck_map": {
+  "n": 19,
+  "seq": 19
+ },
+ "geometry": {
+  "1440": {
+   "cols": 4,
+   "w": 1328,
+   "plateW": [
+    320,
+    320,
+    320,
+    320
+   ],
+   "plateH": [
+    275,
+    275,
+    275,
+    275
+   ],
+   "fig": [
+    "54px",
+    "54px",
+    "54px",
+    "54px"
+   ],
+   "bad": []
+  },
+  "1280": {
+   "cols": 4,
+   "w": 1184,
+   "plateW": [
+    284,
+    284,
+    284,
+    284
+   ],
+   "plateH": [
+    275,
+    275,
+    275,
+    275
+   ],
+   "fig": [
+    "54px",
+    "54px",
+    "54px",
+    "54px"
+   ],
+   "bad": []
+  },
+  "390": {
+   "cols": 1,
+   "w": 358,
+   "plateW": [
+    358,
+    358,
+    358,
+    358
+   ],
+   "plateH": [
+    259,
+    259,
+    259,
+    259
+   ],
+   "fig": [
+    "46px",
+    "46px",
+    "46px",
+    "46px"
+   ],
+   "bad": [],
+   "identity": {
+    "stacked": true,
+    "sep": "none"
+   }
+  },
+  "1100": {
+   "cols": 2,
+   "w": 1004,
+   "plateW": [
+    494,
+    494,
+    494,
+    494
+   ],
+   "plateH": [
+    275,
+    275,
+    275,
+    275
+   ],
+   "fig": [
+    "54px",
+    "54px",
+    "54px",
+    "54px"
+   ],
+   "bad": []
+  }
+ },
+ "scan": [],
+ "reduced": {
+  "first_frame_opacity": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "full_after_ms": 26.8,
+  "figures_same": true,
+  "step": "welcome",
+  "transition": "0s",
+  "note": "the native welcome holds every .prs-wq at opacity 0 until its page gets .prs-wz-on (one frame); reduced motion has no animation after that"
+ },
+ "inputs": {
+  "present-config-refined.html": "b502f139bfc712dd9ff59c3a311af0ea",
+  "present-config.html": "54e98edf60943530675f76a0c3aae7a4",
+  "present-brand-motion.html": "d5cee4463cb6b914a7afd08f2bef7aae",
+  "present-all.html": "504eed863d2e9c863be2fe44e20f6cfb",
+  "present-gpt.html": "eea35ed8aa4fcbc3655b7097324b7b28"
+ },
+ "page_md5": "e6e692e9c9d0b6af3be11743f503a870"
+}

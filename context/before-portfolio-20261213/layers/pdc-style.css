@@ -1,0 +1,6 @@
+/* Header surfaces only: set A · Balanced, final (2026-12-09, DEV pending promotion). Chart/status colours, icons and content are deliberately unchanged. */
+html[data-pdc-palette="A"] .dk2-slide[data-pdc-domain="ov"] .dk2-band { --dk2-sky:124,216,252; }
+html[data-pdc-palette="A"] .dk2-slide[data-pdc-domain="fin"] .dk2-band { --dk2-sky:153,220,196; }
+html[data-pdc-palette="A"] .dk2-slide[data-pdc-domain="deals"] .dk2-band { --dk2-sky:245,194,137; }
+html[data-pdc-palette="A"] .dk2-slide[data-pdc-domain="ib"] .dk2-band { --dk2-sky:191,181,239; }
+html[data-pdc-palette="A"] .dk2-slide[data-pdc-domain="svc"] .dk2-band { --dk2-sky:236,177,199; }

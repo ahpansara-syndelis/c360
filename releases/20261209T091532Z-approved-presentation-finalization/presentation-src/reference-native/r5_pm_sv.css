@@ -1,0 +1,33 @@
+/* ══ Round 5 (R5-89, draft) · Present: saved presentations, alerts, threads, the bell and the corner ═══════════════════════════
+   The same ground as the flow: white sheets on the warm desk, hairlines, no shadow. Red and mustard are the alerts' own (the
+   palette's bad and caution); brand orange stays for a choice (a switch that is on). The corner rises in from the right, staggered,
+   and folds into the bell; it pauses under the pointer; all of it still for reduced motion and ?still.
+   R5-92: the bell holds threads only; the corner, the alert badges and Ready's panel are gone with their rules.
+   R5-93: the bell is parked with the tags and threads (redesign-real-data/parked/tag-and-threads/). ══ */
+
+/* ── Saved presentations: a card each (the Saved screen, r5_pm_wc.js) ───────────────────────────────────────────────────────────────────────────────────── */
+.prs-sv-cs { display: grid; grid-template-columns: repeat(auto-fill, minmax(292px, 1fr)); gap: 12px; }
+.prs-sv-c { position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 16px 16px 14px 18px; border-radius: 20px; border: 1px solid var(--prs-line); background: #FFFFFF; transition: border-color .25s, transform .3s var(--prs-ease); }
+.prs-sv-c:hover { border-color: var(--prs-line2); transform: translateY(-2px); }
+.prs-sv-c > header { display: flex; align-items: center; gap: 10px; }
+.prs-sv-sc { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 10.5px var(--prs-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-sv-ago { flex: none; margin-left: auto; font: 400 10.5px var(--prs-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--prs-ink4); white-space: nowrap; }
+.prs-sv-del { flex: none; padding: 0 6px; border-radius: 6px; font: 400 17px/1.2 var(--prs-sans); color: var(--prs-ink4); transition: color .2s; }
+.prs-sv-del:hover { color: var(--prs-ink); }
+.prs-sv-del.arm { font: 500 12px/1.6 var(--prs-sans); color: var(--prs-bad); }
+.prs-sv-c h3 { font: 500 20px/1.2 var(--prs-sans); letter-spacing: -.014em; color: var(--prs-ink); }
+.prs-sv-m { font: 400 13px/1.4 var(--prs-sans); color: var(--prs-ink3); }
+.prs-sv-c > footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--prs-line); }
+.prs-sv-pp { display: flex; align-items: center; gap: 8px; min-width: 0; font: 400 12px var(--prs-sans); color: var(--prs-ink4); }
+.prs-sv-pp i { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-style: normal; }
+.prs-sv-ca { display: flex; flex: none; gap: 6px; }
+.prs-sv-pl { gap: 7px; padding: 8px 14px; font-size: 13.5px; }
+.prs-sv-pl .prs-play { width: 12px; height: 12px; }
+.prs-sv-op { padding: 7px 14px; font-size: 13.5px; }
+.prs-sv-new { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 6px; min-height: 160px; padding: 18px; border-radius: 20px; border: 1.5px dashed var(--prs-line2); background: transparent; text-align: left; transition: border-color .2s, background .2s; }
+.prs-sv-new i { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--prs-ink); color: #FFFFFF; font: 400 20px/1 var(--prs-sans); font-style: normal; transition: transform .3s var(--prs-ease); }
+.prs-sv-new b { margin-top: 6px; font: 500 17px var(--prs-sans); color: var(--prs-ink); }
+.prs-sv-new span { font: 400 13px var(--prs-sans); color: var(--prs-ink3); }
+.prs-sv-new:hover { border-color: var(--prs-ink3); background: rgba(255,255,255,.6); }
+.prs-sv-new:hover i { transform: rotate(90deg); }
+

@@ -1,0 +1,169 @@
+{
+  "dev": {
+    "md5": "14ecd8bd51689fa8454e0be4b8c7ac61",
+    "sha256": "0ad37bab6d1eac2285b3ae217a10bcef1e46f8d68ef55d2b84156ccfa3f95ab8",
+    "bytes": 15482698
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "checks": {
+    "pointerWithFocus": {
+      "open": true,
+      "state": {
+        "enabled": true,
+        "open": true,
+        "trigger": "pointer",
+        "pending": false,
+        "slide": "cp",
+        "name": "Install base health"
+      },
+      "text": "Install base health\n70 of 100\n\nRecorded scale\n\n0\n100\nStatus\nWatch\nmeasures on track\n3 / 5\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+      "x": 41,
+      "y": 186,
+      "w": 336,
+      "h": 243,
+      "within": true
+    },
+    "mouseAwayFocused": {
+      "open": false
+    },
+    "adjacent": {
+      "open": true,
+      "state": {
+        "enabled": true,
+        "open": true,
+        "trigger": "pointer",
+        "pending": false,
+        "slide": "cp",
+        "name": "Usable capacity free"
+      },
+      "text": "Usable capacity free\n515 PB\n\nOn reporting arrays\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+      "x": 633,
+      "y": 295,
+      "w": 336,
+      "h": 134,
+      "within": true
+    },
+    "eolPoint": {
+      "open": true,
+      "state": {
+        "enabled": true,
+        "open": true,
+        "trigger": "pointer",
+        "pending": false,
+        "slide": "lc",
+        "name": "By the end of FY32"
+      },
+      "text": "By the end of FY32\nEnd of life\n1,658 arrays\n\nModel end of life on record \u00b7 arrays under support\n\nShare of 1,658\n\n0\n100%\nReach end of life in FY32\n+219\nShare of 1,658\n100%\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+      "x": 856,
+      "y": 308,
+      "w": 336,
+      "h": 262,
+      "within": true
+    },
+    "eolPanelData": {
+      "eol": [
+        "By the end of FY26",
+        "By the end of FY27",
+        "By the end of FY28",
+        "By the end of FY29",
+        "By the end of FY30",
+        "By the end of FY31",
+        "By the end of FY32"
+      ],
+      "age": [
+        "Installed 2018",
+        "Installed 2019",
+        "Installed 2020",
+        "Installed 2021",
+        "Installed 2022",
+        "Installed 2023",
+        "Installed 2024",
+        "Installed 2025",
+        "Installed 2026"
+      ]
+    },
+    "positions": [
+      {
+        "id": "lc",
+        "cursor": [
+          712.9824523925781,
+          697.2691650390625
+        ],
+        "distance": 22.2691650390625,
+        "open": true,
+        "state": {
+          "enabled": true,
+          "open": true,
+          "trigger": "pointer",
+          "pending": false,
+          "slide": "lc",
+          "name": "By the end of FY26"
+        },
+        "text": "By the end of FY26\nEnd of life\n119 arrays\n\nModel end of life on record \u00b7 arrays under support\n\nShare of 1,658\n\n0\n100%\nReach end of life in FY26\n+119\nShare of 1,658\n7%\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+        "x": 550,
+        "y": 413,
+        "w": 336,
+        "h": 262,
+        "within": true
+      },
+      {
+        "id": "pr",
+        "cursor": [
+          405.0260467529297,
+          364.69166564941406
+        ],
+        "distance": 44.97395324707031,
+        "open": true,
+        "state": {
+          "enabled": true,
+          "open": true,
+          "trigger": "pointer",
+          "pending": false,
+          "slide": "pr",
+          "name": "FY25 Q4"
+        },
+        "text": "FY25 Q4\nQuarter\n44.6%\n\nValue-weighted: 1 \u2212 net \u00f7 list\n\nNet against list\n\n$20.4M net\n$36.7M at list\nBookings\n63\n\nAs of 18 Aug 2026 \u00b7 Deals \u203a Pricing",
+        "x": 450,
+        "y": 248,
+        "w": 336,
+        "h": 234,
+        "within": true
+      }
+    ],
+    "netDrivers": {
+      "open": true,
+      "state": {
+        "enabled": true,
+        "open": true,
+        "trigger": "pointer",
+        "pending": false,
+        "slide": "ltv",
+        "name": "Modelled lifetime value"
+      },
+      "text": "Modelled lifetime value\n$550.5M\n\nCosts are modelled, not booked\n\nModelled cost drivers\n\nCost to deliver\n$391.5M\nCost to win\n$9.1M\nCost to keep\n$174.3M\nOverhead\n$97.9M\nModel revenue\n$1.22B\nAccount rank\n1 of 49\n\nAs of 18 Aug 2026 \u00b7 Overview lifetime value",
+      "x": 53,
+      "y": 437,
+      "w": 336,
+      "h": 321,
+      "within": true
+    },
+    "synthetic": {
+      "type": "synthetic unit fixture",
+      "values": [
+        1200,
+        120
+      ]
+    }
+  },
+  "findings": [],
+  "errors": [],
+  "skipped": [
+    "70-account/role matrix",
+    "real devices/FPS",
+    "new motion kernel traversal"
+  ]
+}

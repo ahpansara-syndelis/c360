@@ -1,0 +1,867 @@
+{
+  "kind": "six-mode integration",
+  "findings": [],
+  "errors": [],
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "full",
+      "count": 19,
+      "reference": "present-full.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "Tier 1 \u00b7 G2000",
+            "EMEA, APJ, Public Sector",
+            "Yuki Novak",
+            "55 / 100"
+          ],
+          "parts": 24,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "since",
+          "tiles": [
+            "14",
+            "9",
+            "176",
+            "3",
+            "5"
+          ],
+          "parts": 21,
+          "numbers": 29,
+          "drill": true
+        },
+        {
+          "id": "health",
+          "tiles": [
+            "100",
+            "75",
+            "25",
+            "25",
+            "33",
+            "75"
+          ],
+          "parts": 16,
+          "numbers": 38,
+          "drill": true
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 5,
+          "drill": false
+        },
+        {
+          "id": "bk",
+          "tiles": [
+            "334",
+            "$339K",
+            "20%",
+            "135 days"
+          ],
+          "parts": 31,
+          "numbers": 39,
+          "drill": true
+        },
+        {
+          "id": "rn",
+          "tiles": [
+            "92%",
+            "83%",
+            "86%",
+            "$2.3M"
+          ],
+          "parts": 25,
+          "numbers": 30,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 6,
+          "drill": false
+        },
+        {
+          "id": "pipe",
+          "tiles": [
+            "48%",
+            "45%",
+            "26%",
+            "28%"
+          ],
+          "parts": 19,
+          "numbers": 32,
+          "drill": true
+        },
+        {
+          "id": "pr",
+          "tiles": [
+            "47.0%",
+            "31.5%",
+            "$342K"
+          ],
+          "parts": 15,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "wl",
+          "tiles": [
+            "50%",
+            "145 won \u00b7 days242 lost \u00b7 days",
+            "100%"
+          ],
+          "parts": 21,
+          "numbers": 28,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [],
+          "parts": 6,
+          "numbers": 8,
+          "drill": false
+        },
+        {
+          "id": "fleet",
+          "tiles": [
+            "70 of 100",
+            "1190 PB",
+            "3.8 yrs",
+            "28"
+          ],
+          "parts": 20,
+          "numbers": 23,
+          "drill": true
+        },
+        {
+          "id": "lc",
+          "tiles": [
+            "70 of 100",
+            "1,259 of 1,780",
+            "122",
+            "100%"
+          ],
+          "parts": 21,
+          "numbers": 22,
+          "drill": true
+        },
+        {
+          "id": "cp",
+          "tiles": [
+            "70 of 100",
+            "70 arrays",
+            "9%",
+            "515 PB"
+          ],
+          "parts": 18,
+          "numbers": 36,
+          "drill": true
+        },
+        {
+          "id": "rel",
+          "tiles": [],
+          "parts": 19,
+          "numbers": 17,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [],
+          "parts": 3,
+          "numbers": 5,
+          "drill": false
+        },
+        {
+          "id": "svc",
+          "tiles": [
+            "530",
+            "236",
+            "14%",
+            "14.7 days"
+          ],
+          "parts": 23,
+          "numbers": 28,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 8,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    },
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "count": 9,
+      "reference": "present-brief.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "Tier 1 \u00b7 G2000",
+            "EMEA, APJ, Public Sector",
+            "Yuki Novak",
+            "55 / 100"
+          ],
+          "parts": 24,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "since",
+          "tiles": [
+            "14",
+            "9",
+            "176",
+            "3",
+            "5"
+          ],
+          "parts": 21,
+          "numbers": 29,
+          "drill": true
+        },
+        {
+          "id": "health",
+          "tiles": [
+            "100",
+            "75",
+            "25",
+            "25",
+            "33",
+            "75"
+          ],
+          "parts": 16,
+          "numbers": 38,
+          "drill": true
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [
+            "$339K",
+            "83%",
+            "20%",
+            "86%"
+          ],
+          "parts": 16,
+          "numbers": 22,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [
+            "48%",
+            "$564",
+            "50%",
+            "45%"
+          ],
+          "parts": 14,
+          "numbers": 22,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [
+            "70 of 100",
+            "1,259 of 1,780",
+            "70 arrays",
+            "3.8 yrs"
+          ],
+          "parts": 20,
+          "numbers": 22,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [
+            "236",
+            "14%",
+            "14.7 days",
+            "530"
+          ],
+          "parts": 11,
+          "numbers": 17,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 8,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "count": 19,
+      "reference": "present-agg.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "$20.7M",
+            "$10.1M",
+            "1,845",
+            "14"
+          ],
+          "parts": 13,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "p-book",
+          "tiles": [],
+          "parts": 13,
+          "numbers": 25,
+          "drill": false
+        },
+        {
+          "id": "p-look",
+          "tiles": [],
+          "parts": 4,
+          "numbers": 15,
+          "drill": false
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 6,
+          "drill": false
+        },
+        {
+          "id": "bk",
+          "tiles": [
+            "$55.2M",
+            "$2.5M"
+          ],
+          "parts": 21,
+          "numbers": 24,
+          "drill": true
+        },
+        {
+          "id": "rn",
+          "tiles": [
+            "$9.1M",
+            "$962K"
+          ],
+          "parts": 20,
+          "numbers": 36,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 7,
+          "drill": false
+        },
+        {
+          "id": "pipe",
+          "tiles": [
+            "$16.6M",
+            "$4.1M"
+          ],
+          "parts": 15,
+          "numbers": 18,
+          "drill": true
+        },
+        {
+          "id": "pr",
+          "tiles": [
+            "42%",
+            "40%"
+          ],
+          "parts": 12,
+          "numbers": 19,
+          "drill": true
+        },
+        {
+          "id": "wl",
+          "tiles": [
+            "67%",
+            "56%"
+          ],
+          "parts": 12,
+          "numbers": 19,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [],
+          "parts": 6,
+          "numbers": 9,
+          "drill": false
+        },
+        {
+          "id": "fleet",
+          "tiles": [
+            "1,780",
+            "65"
+          ],
+          "parts": 18,
+          "numbers": 23,
+          "drill": true
+        },
+        {
+          "id": "lc",
+          "tiles": [
+            "399",
+            "8"
+          ],
+          "parts": 21,
+          "numbers": 32,
+          "drill": true
+        },
+        {
+          "id": "cp",
+          "tiles": [
+            "49%",
+            "43%"
+          ],
+          "parts": 21,
+          "numbers": 46,
+          "drill": true
+        },
+        {
+          "id": "rel",
+          "tiles": [],
+          "parts": 7,
+          "numbers": 26,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [],
+          "parts": 3,
+          "numbers": 6,
+          "drill": false
+        },
+        {
+          "id": "svc",
+          "tiles": [
+            "14",
+            "None on file"
+          ],
+          "parts": 10,
+          "numbers": 12,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 8,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "count": 9,
+      "reference": "present-agg.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "$20.7M",
+            "$10.1M",
+            "1,845",
+            "14"
+          ],
+          "parts": 13,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "p-book",
+          "tiles": [],
+          "parts": 13,
+          "numbers": 25,
+          "drill": false
+        },
+        {
+          "id": "p-look",
+          "tiles": [],
+          "parts": 4,
+          "numbers": 15,
+          "drill": false
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [
+            "169",
+            "77 of 89",
+            "101"
+          ],
+          "parts": 11,
+          "numbers": 17,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [
+            "$459.2M",
+            "7",
+            "$6.9M"
+          ],
+          "parts": 10,
+          "numbers": 16,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [
+            "76%",
+            "$30.2M",
+            "63",
+            "76"
+          ],
+          "parts": 13,
+          "numbers": 18,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [
+            "552",
+            "38",
+            "665",
+            "68%"
+          ],
+          "parts": 12,
+          "numbers": 23,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 8,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "count": 18,
+      "reference": "present-agg.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "$4.4M",
+            "$2.4M",
+            "113",
+            "0"
+          ],
+          "parts": 13,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "p-book",
+          "tiles": [],
+          "parts": 13,
+          "numbers": 23,
+          "drill": false
+        },
+        {
+          "id": "p-look",
+          "tiles": [],
+          "parts": 3,
+          "numbers": 10,
+          "drill": false
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 6,
+          "drill": false
+        },
+        {
+          "id": "bk",
+          "tiles": [
+            "$770K",
+            "$409K"
+          ],
+          "parts": 15,
+          "numbers": 18,
+          "drill": true
+        },
+        {
+          "id": "rn",
+          "tiles": [
+            "$2.4M",
+            "$50K"
+          ],
+          "parts": 14,
+          "numbers": 26,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [],
+          "parts": 5,
+          "numbers": 5,
+          "drill": false
+        },
+        {
+          "id": "pipe",
+          "tiles": [
+            "$4.2M",
+            "$217K"
+          ],
+          "parts": 12,
+          "numbers": 15,
+          "drill": true
+        },
+        {
+          "id": "pr",
+          "tiles": [
+            "47%",
+            "42%"
+          ],
+          "parts": 12,
+          "numbers": 19,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [],
+          "parts": 6,
+          "numbers": 9,
+          "drill": false
+        },
+        {
+          "id": "fleet",
+          "tiles": [
+            "100",
+            "13"
+          ],
+          "parts": 17,
+          "numbers": 22,
+          "drill": true
+        },
+        {
+          "id": "lc",
+          "tiles": [
+            "25",
+            "1"
+          ],
+          "parts": 19,
+          "numbers": 28,
+          "drill": true
+        },
+        {
+          "id": "cp",
+          "tiles": [
+            "51%",
+            "37%"
+          ],
+          "parts": 19,
+          "numbers": 40,
+          "drill": true
+        },
+        {
+          "id": "rel",
+          "tiles": [],
+          "parts": 7,
+          "numbers": 24,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [],
+          "parts": 3,
+          "numbers": 6,
+          "drill": false
+        },
+        {
+          "id": "svc",
+          "tiles": [],
+          "parts": 4,
+          "numbers": 0,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 7,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "count": 9,
+      "reference": "present-agg.html",
+      "slides": [
+        {
+          "id": "cover",
+          "tiles": [],
+          "parts": 2,
+          "numbers": 0,
+          "drill": false
+        },
+        {
+          "id": "ov",
+          "tiles": [
+            "$4.4M",
+            "$2.4M",
+            "113",
+            "0"
+          ],
+          "parts": 13,
+          "numbers": 20,
+          "drill": true
+        },
+        {
+          "id": "p-book",
+          "tiles": [],
+          "parts": 13,
+          "numbers": 23,
+          "drill": false
+        },
+        {
+          "id": "p-look",
+          "tiles": [],
+          "parts": 3,
+          "numbers": 10,
+          "drill": false
+        },
+        {
+          "id": "ch-fin",
+          "tiles": [
+            "4",
+            "2 of 3",
+            "32"
+          ],
+          "parts": 11,
+          "numbers": 17,
+          "drill": true
+        },
+        {
+          "id": "ch-deals",
+          "tiles": [
+            "$27.6M"
+          ],
+          "parts": 7,
+          "numbers": 10,
+          "drill": true
+        },
+        {
+          "id": "ch-ib",
+          "tiles": [
+            "87%",
+            "$1.5M",
+            "8",
+            "5"
+          ],
+          "parts": 13,
+          "numbers": 18,
+          "drill": true
+        },
+        {
+          "id": "ch-svc",
+          "tiles": [
+            "39",
+            "8",
+            "37",
+            "75%"
+          ],
+          "parts": 11,
+          "numbers": 23,
+          "drill": true
+        },
+        {
+          "id": "close",
+          "tiles": [],
+          "parts": 7,
+          "numbers": 0,
+          "drill": false
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No new screenshots or visual review in the parent context.",
+    "No full role/account suite or new performance measurement; phase reports remain the source for those checks.",
+    "KPI caches prewarmed before parity checks; reduced-motion checks run separately."
+  ],
+  "normal": {
+    "rapid_navigation": {
+      "n": 0,
+      "longest": 0,
+      "infinite": 0,
+      "props": [],
+      "frame": 0,
+      "band": 0,
+      "mesh": 0,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [],
+      "outs": 0,
+      "slides": 1
+    },
+    "single_drill": true,
+    "aggregate_drill": true
+  },
+  "reduced": {
+    "six_modes": true,
+    "animations": 0,
+    "narrow": true
+  },
+  "guarded_files": 80,
+  "page_md5": "504eed863d2e9c863be2fe44e20f6cfb"
+}

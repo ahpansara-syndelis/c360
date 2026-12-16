@@ -1,0 +1,298 @@
+/* Sentinel · Present · deck master v2, BRIEF depth (dk2b): the single-account brief (one slide per area) on the master.
+   Phase 2 of 3. A layer over present-full: it loads after out/deck2-story.js and out/deck2-master.js and changes neither.
+   It replaces only the four chapter adapters (ch-fin ch-deals ch-ib ch-svc) with one that, at PRS.depth 'brief', composes
+   the native area slide (prsChapterSlide's ledger) into the master's zones; at full depth it hands the slide to Phase 1's
+   divider unchanged, and an area with nothing open to the profile is drawn as that divider (its folios show the locks).
+     title     the area's native name (h1)                 sub      the area's native claim
+     exhibit   the native area rows moved, not redrawn: the lead metric (the first row the profile holds) as the big figure,
+               its chip as the line under it; every other row as a supporting figure (name, figure, caption). The rows keep
+               .prs-ar-row/.prs-ar-fig, so the native alert presets ('row:<metric>') and the saved alerts keep resolving.
+     period    the area's native index: each tab and its state (a lock and "Outside this profile" where the role is gated)
+     tiles     from the KPI strips of the area's tabs the profile holds in full (the master's off-screen tab render),
+               round-robin from the lead, never a header figure, never the same KPI twice; CLV (a mock strip) and
+               Reliability (another stream's) give none; none in a customer room
+     chart     one chart: the first row (lead first) whose native evidence reads, redrawn in bk's chart language: product
+               lines as bars on one $ scale (Bookings), a band on its one $ base (CLV, Renewals, Pipeline), a field of
+               marks for counts (Fleet, Lifecycle, Capacity, Reliability), the escalations by days open, a track (Pricing,
+               Experience), the decided bids (Win/loss)
+     drill     View drill-down opens the lead metric's own tab through its native ex.drill (the area slide has none)
+   Native facts only (ADR 0013): every figure is a native node moved or a native string; widths come from native values.
+   Idle work computes the area tabs' strips ahead (nearest area first). To move into source-round5 as r5_pm_d2b.js. */
+(() => {
+  'use strict';
+  const A = window.__dk2Adapters = window.__dk2Adapters || {};
+  const clean = t => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
+  const txt = n => clean(n && n.textContent);
+  const own = n => clean([...(n ? n.childNodes : [])].filter(c => c.nodeType === 3).map(c => c.textContent).join(''));
+  const cap1 = t => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
+  const as = (n, cls, drop) => { if (!n) return n; (drop || ['prs-r', 'unfx-zone']).forEach(c => n.classList.remove(c)); cls.split(' ').forEach(c => n.classList.add(c)); return n; };
+  const ROW = { Escalations: 'esc', Cases: 'cases', Experience: 'cx' };          /* the Service rows (PRS_PNN), all the Service tab's */
+  const AREA_OF = { 'ch-fin': 'fin', 'ch-deals': 'deals', 'ch-ib': 'ib', 'ch-svc': 'svc' };
+
+  /* the tab strip behind each tab's tiles: the master's own (the full tab's KPI row rendered off-screen, cached per model).
+     bk is adopted whole in the full deck, so its strip is named here; no slide has this id */
+  A['dk2b:bk'] = { tab: ['revenue', 'Bookings'] };
+  const STRIP = { bk: 'dk2b:bk', rn: 'rn', pipe: 'pipe', pr: 'pr', wl: 'wl', fleet: 'fleet', lc: 'lc', cp: 'cp', svc: 'svc' };
+  /* each tab's KPIs, in the order an area slide takes them; left out: a KPI that is the row's own figure on another basis
+     (booked 36 months, up for renewal 12 mo, total open pipeline, discount off list, systems in service, systems ending
+     support, capacity in use), a figure pair that needs its own layout (median days to close), and Service's Where */
+  const PICK = {
+    bk: ['average booking', 'partner sourced bookings %', 'to close a booking', 'won deals, last 36 months'],
+    rn: ['renewal rate', 'on-time renewal rate', 'install base under support', 'already lapsed'],
+    pipe: ['in advanced stages', 'quality pipeline', 'pipeline to booking conversion', 'renewal share'],
+    pr: ['net $ per tib', 'on large deals', 'on small deals', 'average deal size'],
+    wl: ['win rate, growth bids', 'won value', 'renewal win rate', 'lost value'],
+    fleet: ['install base health', 'median age', 'raw capacity', 'not reporting'],
+    lc: ['support coverage', 'systems already lapsed', 'on evergreen', 'install base health'],
+    cp: ['run-out, 12 months', 'array load', 'usable capacity free', 'install base health'],
+    svc: ['open now', 'who raises them', 'how fast', 'open today'] };
+  const TICON = { 'average booking': 'avg', 'partner sourced bookings %': 'people', 'to close a booking': 'clock', 'won deals, last 36 months': 'won',
+    'renewal rate': 'cycle', 'on-time renewal rate': 'clock', 'install base under support': 'shield', 'already lapsed': 'lapse',
+    'in advanced stages': 'steps', 'quality pipeline': 'shieldok', 'pipeline to booking conversion': 'funnel', 'renewal share': 'cycle',
+    'net $ per tib': 'tag', 'on large deals': 'tag', 'on small deals': 'tag', 'average deal size': 'avg',
+    'win rate, growth bids': 'won', 'won value': 'coin', 'renewal win rate': 'cycle', 'lost value': 'coin',
+    'install base health': 'pulse', 'median age': 'hourglass', 'raw capacity': 'stack', 'not reporting': 'signal',
+    'support coverage': 'shield', 'systems already lapsed': 'lapse', 'on evergreen': 'leaf',
+    'run-out, 12 months': 'hourglass', 'array load': 'gauge', 'usable capacity free': 'box',
+    'open now': 'hourglass', 'who raises them': 'person', 'how fast': 'clock', 'open today': 'inbox' };
+  const FO_ICON = { CLV: 'star', Bookings: 'coin', Renewals: 'cycle', Pipeline: 'funnel', Pricing: 'tag', 'Win/loss': 'won', Fleet: 'server', Lifecycle: 'hourglass', Capacity: 'gauge', Reliability: 'shieldok', Service: 'inbox' };
+  const TABN = id => (typeof PRS_TABN !== 'undefined' && PRS_TABN[id]) || id;
+
+  /* ── reading the native area slide (everything is read before anything moves) ── */
+  function readRow(r) {
+    const k = r.querySelector('.prs-ar-a .prs-ar-k span'), fig = r.querySelector('.prs-ar-a .prs-ar-fig'), cap = r.querySelector('.prs-ar-a .prs-ar-cap');
+    if (!k || !fig || !cap || !r.dataset.tab) return null;
+    const name = own(k) || txt(k), chip = r.querySelector('.prs-ar-ch'), unit = r.querySelector('.prs-ar-v > i');
+    return { el: r, tab: r.dataset.tab, id: ROW[name] || r.dataset.tab, k: name, fig: txt(fig), unit: unit ? txt(unit) : '', cap: txt(cap),
+      chip: chip ? txt(chip) : '', facts: [...r.querySelectorAll('.prs-ar-f > span')].map(txt).filter(Boolean), viz: r.querySelector('.prs-ar-viz'), figEl: fig, kEl: k, capEl: cap };
+  }
+  /* the native strip (.prs-sp): each part's value (flex), colour, name, figure and line, from its own title "name: figure · line" */
+  function spParts(viz) {
+    const bar = viz && viz.querySelector('.prs-sp > .prs-sp-b'); if (!bar) return null;
+    const ps = [...bar.children].map(i => {
+      const t = i.getAttribute('title') || '', j = t.indexOf(': '); if (j < 0) return null;
+      const rest = t.slice(j + 2), m = rest.indexOf(' · ');
+      return { v: parseFloat(i.style.flexGrow) || 0, c: i.style.backgroundColor, l: t.slice(0, j), t: m < 0 ? rest : rest.slice(0, m), s: m < 0 ? '' : rest.slice(m + 3), dash: i.classList.contains('d'), k: i.dataset.k || null };
+    });
+    return ps.length && ps.every(p => p && p.v > 0 && p.t) ? ps : null;
+  }
+  /* text on a part: ink where it reads at AA, else white */
+  const lum = c => { const m = /rgba?\(([^)]+)\)/.exec(c || ''); if (!m) return 1; const v = m[1].split(',').map(x => parseFloat(x) / 255).slice(0, 3).map(x => (x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4))); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+  const inkOn = c => { const L = lum(c); return (L + .05) / (0.0065 + .05) >= 4.5 ? '#121317' : '#FFFFFF'; };
+
+  /* ── the chart: the first row (lead first) whose native evidence reads; one chart, one base ── */
+  const SUB = { ltv: 'by stage, one $ base', rn: 'by status, one $ base', pipe: 'by kind, one $ base', fleet: 'by support status, one mark an array', lc: 'by when support ends, one mark an array',
+    cp: 'by how full, one mark a reporting array', rel: 'by outcome, one mark each', esc: 'one mark an escalation, by days open', pr: 'on the native scale', cx: 'on the survey scale' };
+  function chartBars(R, parts, ui) {
+    const n = parts.length, max = Math.max(...parts.map(p => p.v)); if (n < 2 || n > 6 || !(max > 0)) return null;
+    const LW = 300, x0 = LW + 24, VW = 132, W = 1568 - x0 - VW, pitch = Math.min(52, Math.floor(260 / n)), top = 44;
+    const nodes = [ui.at(ui.cap(R.k + ' · ' + R.cap, 'by product line, one $ scale'), 0, 0)];
+    parts.forEach((p, i) => {
+      const w = Math.max(3, W * p.v / max);
+      nodes.push(ui.at(ui.el('div', 'dk2b-br', [ui.el('span', 'dk2b-bl', [ui.el('i', null, null, { style: 'background:' + p.c }), p.l]),
+        ui.el('span', 'dk2b-bt', ui.el('i', null, null, { style: `width:${w.toFixed(2)}px;background:${p.c}` }), { style: `left:${x0}px;width:${W}px` }),
+        ui.el('b', 'dk2b-bv', p.t, { style: `left:${(x0 + w + 14).toFixed(1)}px`, 'data-dk2-num': p.l, 'data-dk2-ctx': R.k + ' · ' + R.cap })],
+        { tabindex: '0', role: 'group', 'aria-label': p.l + ': ' + p.t, title: p.l + ': ' + p.t, 'data-dk2-part': 'Bar', 'data-dk2-name': p.l, 'data-dk2-value': p.t }), 0, top + i * pitch, 1568, pitch - 8));
+    });
+    return { nodes, kind: 'product-bars', aria: R.k + ' by product line, one $ scale', trace: parts.map(p => ({ shown: p.t, label: p.l, src: 'native area strip part (title)' })) };
+  }
+  function chartBand(R, parts, ui) {
+    const P = parts.map(p => Object.assign({}, p, { ink: inkOn(p.c) }));
+    const nodes = [ui.at(ui.cap(R.k + ' · ' + R.cap, SUB[R.id] || 'one $ base'), 0, 0)].concat(ui.band(P, { w: 1568, h: 120, top: 84, thinTop: 44, line: p => p.l + (p.s ? ' · ' + p.s : ''), aria: R.k + ' · ' + R.cap, part: 'Part' }));
+    return { nodes, kind: 'band', aria: R.k + ' · ' + R.cap + ', one whole on its own base', trace: parts.map(p => ({ shown: p.t, label: p.l, line: p.s, src: 'native area strip part (title)' })) };
+  }
+  function chartField(R, parts, ui) {
+    const G = parts.map(p => ({ k: p.k || p.l, n: parseInt(p.t.replace(/,/g, ''), 10), c: p.c, l: p.l, t: p.t, s: p.s || '' }));
+    if (G.some(g => !/^\d[\d,]*$/.test(g.t) || !(g.n > 0)) || G.reduce((t, g) => t + g.n, 0) > 6000) return null;
+    const f = ui.field(G, { w: 1568, h: 222, top: 76, labTop: 36, gap: 80, pmax: 18, swatch: true, aria: R.k + ', one mark each: ' + G.map(g => g.l + ' ' + g.t).join(', ') });
+    if (!f) return null;
+    return { nodes: [ui.at(ui.cap(R.k + ' · ' + R.cap, SUB[R.id] || 'one mark each'), 0, 0)].concat(f.nodes), kind: 'field', aria: R.k + ', one mark each',
+      trace: G.map(g => ({ shown: g.t, label: g.l, marks: g.n, src: 'native area strip part (title)' })) };
+  }
+  /* the open escalations on the native days axis (the row's own track: its marks, colours and end labels) */
+  function chartPlot(R, svg, ui) {
+    const vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number), W0 = vb[2], H0 = vb[3] - 14;
+    const cs = [...svg.querySelectorAll('circle')].map(c => ({ x: +c.getAttribute('cx'), y: +c.getAttribute('cy'), f: c.getAttribute('fill') })), tx = [...svg.querySelectorAll('text')].map(txt);
+    if (!cs.length || tx.length < 2 || !(W0 > 16) || cs.some(c => !isFinite(c.x) || !isFinite(c.y))) return null;
+    const PW = 1528, X0 = 20, fx = x => X0 + Math.max(0, Math.min(1, (x - 8) / (W0 - 16))) * PW, mid = H0 / 2, base = 124, lane = 34, r = 13, AX = 192;
+    const g = ui.sv('svg', { class: 'dk2b-esc', viewBox: '0 0 1568 210', width: 1568, height: 210, role: 'img', 'aria-label': R.k + ': ' + R.fig + ' ' + R.cap + ', each at its days open, from ' + tx[0] + ' to ' + tx[tx.length - 1] });
+    cs.forEach(c => g.append(ui.sv('circle', { cx: fx(c.x).toFixed(1), cy: base + Math.max(-1, Math.min(1, Math.round((c.y - mid) / 9))) * lane, r, fill: c.f, 'fill-opacity': .92, class: 'dk2b-esc-d' })));
+    const old = R.facts.find(f => /oldest/i.test(f)), xr = fx(Math.max(...cs.map(c => c.x)));
+    const nodes = [ui.at(ui.cap(R.k + ' · ' + R.cap, SUB.esc), 0, 0), ui.at(ui.el('div', 'dk2b-escw', g, { tabindex: '0', 'data-dk2-part': 'Chart', 'data-dk2-name': R.k + ' by days open' }), 0, 0, 1568, 210),
+      ui.axis([{ t: tx[0], x: X0 }, { t: tx[tx.length - 1], x: X0 + PW }], { x: 0, top: AX + 6, w: 1568 })];
+    if (old) { const n = ui.at(ui.el('p', 'dk2b-esc-o', old, { 'data-dk2-num': R.k + ', the oldest', 'data-dk2-ctx': old }), 0, 44); n.style.left = 'auto'; n.style.right = Math.max(0, 1568 - xr - r).toFixed(1) + 'px'; nodes.push(n); }
+    return { nodes, kind: 'escalation-days', aria: R.k + ' by days open', trace: [{ shown: tx[0] + ' … ' + tx[tx.length - 1], label: 'axis', src: 'native track labels' }, { shown: cs.length + ' marks', label: R.k, src: 'native track marks (count = ' + R.fig + ')' }].concat(old ? [{ shown: old, label: 'oldest', src: 'native row fact' }] : []) };
+  }
+  /* a figure on its native track (Pricing 0-70%, Experience 1-5): the native marks and labels, the dot at its native place */
+  function chartTrack(R, svg, ui) {
+    const vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number), W0 = vb[2], dot = svg.querySelector('circle');
+    const marks = [...svg.querySelectorAll('line.prs-trk-m')].map(l => +l.getAttribute('x1')), labs = [...svg.querySelectorAll('text.prs-trk-t')].map(t => ({ x: +t.getAttribute('x'), t: txt(t) }));
+    if (!dot || !(W0 > 0) || !labs.length) return null;
+    const fx = x => 12 + Math.max(0, Math.min(1, x / W0)) * 1544, y = 150;
+    const g = ui.sv('svg', { class: 'dk2b-trk', viewBox: '0 0 1568 200', width: 1568, height: 200, role: 'img', 'aria-label': R.k + ': ' + R.fig + (R.unit ? ' ' + R.unit : '') + ' ' + R.cap + ' · ' + labs.map(l => l.t).join(', ') });
+    g.append(ui.sv('line', { class: 'dk2b-trk-l', x1: 12, x2: 1556, y1: y, y2: y }));
+    marks.forEach(x => g.append(ui.sv('line', { class: 'dk2b-trk-m', x1: fx(x), x2: fx(x), y1: y - 16, y2: y + 16 })));
+    labs.forEach(l => g.append(ui.sv('text', { class: 'dk2b-trk-t', x: fx(l.x), y: y + 42, 'text-anchor': fx(l.x) < 60 ? 'start' : fx(l.x) > 1508 ? 'end' : 'middle' }, [l.t])));
+    g.append(ui.sv('circle', { cx: fx(+dot.getAttribute('cx')), cy: y, r: 18, fill: dot.getAttribute('fill') || '#121317', class: 'dk2b-trk-d' }));
+    return { nodes: [ui.at(ui.cap(R.k + ' · ' + R.cap, SUB[R.id] || 'on its scale'), 0, 0), ui.at(ui.el('div', 'dk2b-trkw', g, { tabindex: '0', 'data-dk2-part': 'Chart', 'data-dk2-name': R.k + ' on its scale' }), 0, 44, 1568, 200)],
+      kind: 'track', aria: R.k + ' on its native scale', trace: labs.map(l => ({ shown: l.t, label: 'track label', src: 'native track' })) };
+  }
+  /* every decided bid as a mark, won and lost (the row's own field; its counts named by the row's chip) */
+  function chartBids(R, svg, ui) {
+    const gs = [...svg.querySelectorAll(':scope > g[data-g]')].map(g => ({ k: g.dataset.g, n: g.querySelectorAll('rect').length, c: (g.querySelector('rect') || { getAttribute: () => '' }).getAttribute('fill') }));
+    const parts = R.chip.split(' · ');
+    const G = gs.map(g => { const p = parts.find(x => new RegExp('^\\d[\\d,]*\\s' + g.k + '$').test(x)); return p ? { k: g.k, n: g.n, c: g.c, t: p.split(' ')[0], l: g.k } : null; });
+    if (!G.length || G.some(g => !g || +g.t.replace(/,/g, '') !== g.n)) return null;
+    const f = ui.field(G, { w: 1568, h: 150, top: 76, labTop: 36, gap: 80, pmax: 40, swatch: true, aria: (svg.getAttribute('aria-label') || R.k) + ': ' + G.map(g => g.t + ' ' + g.l).join(', ') });
+    if (!f) return null;
+    return { nodes: [ui.at(ui.cap(R.k + ' · ' + R.cap, clean(svg.getAttribute('aria-label') || '').toLowerCase() || 'every decided bid'), 0, 0)].concat(f.nodes), kind: 'bids', aria: svg.getAttribute('aria-label') || R.k,
+      trace: G.map(g => ({ shown: g.t, label: g.l, marks: g.n, src: 'native field + row chip' })) };
+  }
+  function chartOf(R, ui) {
+    const v = R.viz; if (!v) return null;
+    const ps = spParts(v);
+    if (ps) return R.id === 'bk' ? chartBars(R, ps, ui) : (chartField(R, ps, ui) || chartBand(R, ps, ui));
+    const svg = v.querySelector(':scope > svg'); if (!svg) return null;
+    if (svg.classList.contains('prs-dtk')) return chartPlot(R, svg, ui);
+    if (svg.classList.contains('prs-trk')) return chartTrack(R, svg, ui);
+    if (svg.classList.contains('prs-field')) return chartBids(R, svg, ui);
+    return null;
+  }
+
+  /* ── tiles: the area tabs' own KPI strips, round-robin from the lead, never a header figure, never one KPI twice ── */
+  function tileItems(rows, X, heads) {
+    if (X.aud === 'customer' || !window.__dk2 || !__dk2.strip) return { items: [], from: [], errs: [] };
+    const tabs = []; rows.forEach(r => { if (STRIP[r.tab] && !tabs.includes(r.tab) && (prsTabAccess(X, r.tab) || {}).form === 'full') tabs.push(r.tab); });
+    const S = {}, errs = []; tabs.forEach(t => { const s = __dk2.strip(STRIP[t]); if (!s || s.err || !s.cells.length) errs.push(t + ': ' + (s ? s.err || 'no cells' : 'none')); else S[t] = s.cells; });
+    const queues = tabs.filter(t => S[t]).map(t => ({ t, q: (PICK[t] || []).map(k => S[t].find(c => c.k.toLowerCase() === k)).filter(c => c && c.v && c.v !== '—' && !c.pairs) }));
+    const out = [], seen = new Set();
+    for (let round = 0; out.length < 4 && queues.some(q => q.q.length); round++) {
+      for (const Q of queues) {
+        while (Q.q.length) { const c = Q.q.shift(), key = c.k.toLowerCase(); if (seen.has(key) || heads.includes(clean(c.v))) continue; seen.add(key); out.push({ c, tab: Q.t }); break; }
+        if (out.length >= 4) break;
+      }
+    }
+    return { items: out, from: tabs, errs };
+  }
+
+  /* ── the area slide ── */
+  function area(ctx) {
+    const { s, d, X, ui, tilesFrom, figInto } = ctx;
+    const ar = s.querySelector(':scope > .prs-ar'), l = ar && ar.querySelector(':scope > .prs-ar-l'), r = ar && ar.querySelector(':scope > .prs-ar-r');
+    const h = l && l.querySelector('.prs-ar-t'), c = l && l.querySelector('.prs-ar-c'), ix = l && l.querySelector('.prs-ar-ix');
+    const C = (typeof PRS_CH !== 'undefined' ? PRS_CH : []).find(x => x.open === d.ex.id);
+    if (!h || !c || !ix || !C || !r) return null;
+    const els = [...r.querySelectorAll(':scope > .prs-ar-row')], rows = els.map(readRow);
+    if (!rows.length || rows.some(x => !x)) return null;                       /* nothing open here: the divider draws it */
+    const index = [...ix.children].map(li => { const sp = li.querySelector('span'), em = li.querySelector('em'); return { name: own(sp) || txt(sp), st: (/prs-ar-ix-(\w+)/.exec(li.className) || [])[1] || 'on', em: txt(em) }; });
+    const lead = rows[0], sups = rows.slice(1);
+    const heads = rows.map(x => x.fig).concat(rows.map(x => clean(x.fig + (x.unit ? ' ' + x.unit : ''))));
+    /* the chart and the tiles are worked out before anything moves */
+    let CH = null, chartRow = null, cErr = null;
+    for (const R of rows) { try { CH = chartOf(R, ui); } catch (e) { cErr = String(e && e.message || e).slice(0, 160); CH = null; } if (CH) { chartRow = R; break; } }
+    const TI = tileItems(rows, X, heads);
+    const drill = (typeof prsExOf === 'function' && prsExOf(lead.tab) || {}).drill || null;
+
+    /* title and claim (native nodes, the master's classes) */
+    as(h, 'dk2-title', ['prs-r', 'prs-ar-t']); h.setAttribute('role', 'heading'); h.setAttribute('aria-level', '1');
+    as(c, 'dk2-subt', ['prs-r', 'prs-ar-c']);
+    const room = 1568, w0 = ui.fw(clean(c.textContent), 26, 400);
+    if (w0 > room) c.style.setProperty('font-size', Math.max(19, Math.floor(26 * room / w0 * 10) / 10) + 'px', 'important');
+    const sub = ui.el('div', 'dk2-sub', [c]);
+
+    /* the exhibit: the native rows themselves */
+    const fwv = (t, px) => ui.fw(t, px, 500) * .97;
+    const bigW = Math.round(Math.max(380, Math.min(560, Math.max(fwv(lead.fig, 136) + (lead.unit ? ui.fw(lead.unit, 57) : 0), ui.fw(lead.k, 18, 500) + 18 + ui.fw(lead.cap, 18, 400), lead.chip ? ui.fw(lead.chip, 16, 400) : 0) + 28)));
+    const supW = sups.map(x => Math.ceil(Math.max(ui.fw(x.k, 18, 500), fwv(x.fig, 56) + (x.unit ? 8 + ui.fw(x.unit, 24) : 0), ui.fw(x.cap, 16, 400))) + 2);
+    let gap = 64, tight = false; const total = g => bigW + 16 + supW.reduce((t, w) => t + w, 0) + g * sups.length;
+    if (total(gap) > room) gap = Math.max(36, Math.floor((room - bigW - 16 - supW.reduce((t, w) => t + w, 0)) / Math.max(1, sups.length)));
+    if (total(gap) > room) { tight = true; gap = 36; }
+    rows.forEach((R, i) => {
+      const lead0 = i === 0;
+      as(R.el, 'dk2b-row ' + (lead0 ? 'dk2-big dk2b-lead' : 'dk2-sup'), ['prs-r']);
+      R.el.dataset.dk2Part = 'Figure'; R.el.dataset.dk2Name = R.k; R.el.dataset.dk2Value = clean(R.fig + (R.unit ? ' ' + R.unit : ''));
+      R.figEl.dataset.dk2Num = R.k; R.figEl.dataset.dk2Ctx = R.cap; figInto(R.figEl);
+      if (lead0) { R.el.style.setProperty('--dk2b-kw', Math.ceil(ui.fw(R.k, 18, 500)) + 'px'); R.el.style.flex = `0 0 ${bigW}px`; R.el.style.width = bigW + 'px'; }
+      R.el.setAttribute('aria-label', [R.k, R.fig + (R.unit ? ' ' + R.unit : ''), R.cap, lead0 ? R.chip : ''].filter(Boolean).join(' · '));
+    });
+    const ex = ui.el('section', 'dk2-ex dk2b-ex' + (tight ? ' dk2b-tight' : ''), rows.map(x => x.el), { 'aria-label': C.n + ': the figure each tab leads with', style: `gap:${gap}px` });
+
+    /* the index: every tab of the area and where it is (native strings) */
+    const ixN = ui.el('ul', 'dk2-period dk2b-ix', index.map(it => ui.el('li', 'dk2b-ixi' + (it.st === 'on' ? '' : ' dk2b-ixi-off'),
+      [ui.el('span', 'dk2b-ixic', ui.icon(it.st === 'lk' ? 'lock' : (FO_ICON[it.name] || 'avg'), 'dk2b-ixi-svg'), { 'aria-hidden': 'true' }), ui.el('b', null, it.name), it.st === 'on' ? null : ui.el('em', null, it.em)],
+      { tabindex: '0', 'data-dk2-part': 'Tab', 'data-dk2-name': it.name, 'aria-label': it.name + ' · ' + it.em })), { 'aria-label': C.n + ': its tabs in this presentation' });
+
+    /* the tiles */
+    const n = TI.items.length, tileW = n ? (1568 - 24 * (n - 1)) / n : 0;
+    const tiles = n ? tilesFrom(TI.items.map(({ c: cl, tab }) => ({ k: cap1(cl.k), v: cl.v, s: __dk2.fitLine(cl.s, tileW - 36), icon: TICON[cl.k.toLowerCase()] || 'avg', tab })), C.n + ': figures from its tabs') : null;
+    if (tiles) [...tiles.children].forEach((tl, i) => { const it = TI.items[i]; tl.dataset.dk2bTab = it.tab; tl.setAttribute('aria-label', TABN(it.tab) + ' · ' + tl.getAttribute('aria-label')); tl.title = TABN(it.tab) + ' · ' + tl.title; });
+
+    const chart = CH ? ui.el('div', 'dk2-chart dk2b-chart dk2b-ch-' + CH.kind, CH.nodes, { role: 'group', 'aria-label': CH.aria }) : null;
+    const record = { area: AREA_OF[d.ex.id], lead: lead.tab, leadRow: lead.id, drill,
+      rows: rows.map((x, i) => ({ id: x.id, tab: x.tab, k: x.k, fig: x.fig, unit: x.unit, cap: x.cap, chip: i === 0 ? x.chip : '', role: i === 0 ? 'big' : 'sup' })),
+      index: index.map(it => ({ name: it.name, st: it.st, em: it.em })),
+      tiles: TI.items.map(({ c: cl, tab }) => ({ tab, k: cl.k, v: cl.v, line: cl.s, shown: __dk2.fitLine(cl.s, tileW - 36) })), tile_tabs: TI.from, strip_errors: TI.errs,
+      chart: CH ? { native: true, kind: CH.kind, metric: chartRow.id, trace: CH.trace } : { native: false, err: cErr || 'no row with readable native evidence' },
+      exhibit: { bigW, gap, tight } };
+    return { title: h, sub, ex, period: ixN, tiles, chart, band: 520, mesh: 'std', family: 'area', record };
+  }
+
+  /* the chapter adapters: brief = the area slide; full (or nothing open) = Phase 1's divider, unchanged */
+  const divider = A['ch-fin'];
+  const brief = { family: 'story', forms: ['full'], brief: true, compose: ctx => {
+    if (PRS.depth === 'brief') { const P = area(ctx); if (P) return P; }
+    return divider && divider.compose ? divider.compose(ctx) : null;
+  } };
+  if (divider && divider.family === 'divider') ['ch-fin', 'ch-deals', 'ch-ib', 'ch-svc'].forEach(id => { A[id] = brief; });
+
+  /* ── View drill-down on an area slide: the lead tab's native ex.drill (never on an aggregate) ── */
+  function addDrill(s, X) {
+    const R = s.__dk2, ft = s.querySelector('.dk2-ft'), slot = ft && ft.querySelector(':scope > .dk2-noact');
+    if (!slot || !R || !R.drill || X.print || X.thumb || !PRS.M || PRS.M.port || !PRS.scope || PRS.scope.kind !== 'acct') return;
+    const ex = prsExOf(R.lead); if (!ex || !ex.drill) return;
+    const ui = __dk2.ui, name = TABN(R.lead), tip = 'dk2-tip-' + R.id;
+    const btn = ui.el('button', 'dk2-drill', [ui.el('span', null, 'View drill-down'), ui.el('i', 'dk2-drill-ar', ui.icon('arrow', 'dk2-icn'), { 'aria-hidden': 'true' })],
+      { type: 'button', 'aria-label': `View drill-down: open ${name} for ${PRS.M.name}`, 'aria-describedby': tip, 'data-dk2b-drill': R.lead });
+    btn.addEventListener('pointerdown', e => e.stopPropagation());
+    btn.addEventListener('click', e => { e.stopPropagation(); if (!PRS.M || PRS.M.port || !PRS.scope || PRS.scope.kind !== 'acct') return; __dk2.finish(); prsDrill({ ex }); });
+    slot.replaceWith(ui.el('div', 'dk2-act', [btn, ui.el('span', 'dk2-tip', ['Opens ', ui.el('b', null, name), ' for ' + PRS.M.name], { id: tip, role: 'tooltip' })]));
+  }
+
+  /* ── idle: the area tabs' strips, nearest area first (each is one off-screen tab render) ── */
+  const asked = new WeakMap(); let queued = false;
+  const ric = window.requestIdleCallback ? f => window.requestIdleCallback(f, { timeout: 900 }) : f => setTimeout(f, 60);
+  function needed() {
+    if (!PRS.M || PRS.M.port || PRS.depth !== 'brief' || !PRS.seq || !PRS.seq.length) return [];
+    const sq = PRS.seq, i0 = Math.max(0, PRS.idx), order = sq.map((x, i) => i).sort((a, b) => Math.abs(a - i0) - Math.abs(b - i0) || a - b), out = [];
+    order.forEach(i => { const C = PRS_CH.find(c => c.open === sq[i].ex.id); if (!C) return;
+      C.ids.forEach(tab => { const sid = STRIP[tab]; if (sid && !out.includes(sid) && (prsTabAccess({ role: PRS.role }, tab) || {}).form === 'full') out.push(sid); }); });
+    return out;
+  }
+  function schedule() {
+    if (queued) return; queued = true;
+    ric(() => {
+      queued = false; if (!PRS.open || !PRS.M) return;
+      if (__dk2.moving()) { setTimeout(schedule, 200); return; }
+      let per = asked.get(PRS.M); if (!per) asked.set(PRS.M, per = new Set());
+      const todo = needed().filter(id => !per.has(id)); if (!todo.length) return;
+      per.add(todo[0]); try { __dk2.strip(todo[0]); } catch (e) { /* the slide reads it when built */ }
+      if (todo.length > 1) schedule();
+    });
+  }
+
+  function install() {
+    if (window.__dk2bInstalled) return; window.__dk2bInstalled = true;
+    const prevNode = prsSlideNode, prevStart = prsStart, prevShow = prsShow;
+    prsSlideNode = function (d, X) {
+      const s = prevNode.apply(this, arguments);
+      try { if (s && s.__dk2 && s.__dk2.kind === 'area' && X) addDrill(s, X); } catch (e) { try { c360Err(e, 'present:dk2b'); } catch (e2) { /* none */ } }
+      return s;
+    };
+    prsStart = function () { const r = prevStart.apply(this, arguments); setTimeout(schedule, 120); return r; };
+    prsShow = function () { const r = prevShow.apply(this, arguments); schedule(); return r; };
+    window.__dk2b = { version: 1, needed, schedule, area: id => AREA_OF[id] || null, picks: PICK };
+    schedule();
+  }
+  const until = Date.now() + 120000;
+  (function boot() { if (window.__dk2Installed && window.__dk2 && window.__dk2.strip) install(); else if (Date.now() < until) setTimeout(boot, 100); })();
+})();

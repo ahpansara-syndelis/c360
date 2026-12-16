@@ -1,0 +1,79 @@
+{
+  "prepared_at": "2026-12-11",
+  "kind": "fresh-directory-portability-check-not-new-device-certification",
+  "relocated_build_byte_identical": true,
+  "prod_unchanged": true,
+  "offline_runtime_checked": true,
+  "result": "{\n  \"kind\": \"portable-handoff-verification\",\n  \"root\": \"self-contained\",\n  \"manifest_skipped\": true,\n  \"errors\": [],\n  \"inline_scripts\": 33,\n  \"fixture\": {\n    \"accounts\": 70,\n    \"real_account_markers\": 0,\n    \"fixture\": \"fictional customer-360 register\"\n  },\n  \"dev\": {\n    \"md5\": \"70c2ac6f88746c30b32dc897b08dd156\",\n    \"sha256\": \"7efe7d60262b8bf2b3fc00fdb72a83f4d94e6a7112d3ffe673c13a30eccbb8c0\",\n    \"bytes\": 15213416\n  },\n  \"prod\": {\n    \"md5\": \"e86c76dbd18626dc997df6c3f347838e\",\n    \"sha256\": \"0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f\",\n    \"bytes\": 15008827\n  },\n  \"release_files\": 120,\n  \"reference_round5\": \"fb927a494154ddeac1b7f1a982b0b1c1\",\n  \"offline\": {\n    \"account\": \"P-002\",\n    \"health\": 55,\n    \"role\": \"sales.ld\",\n    \"embedded\": true,\n    \"tooltips\": false\n  },\n  \"runtime\": {\n    \"offline_file\": true,\n    \"full_account_slides\": 19,\n    \"tooltips_default_off\": true,\n    \"enabled_native_breakdown\": true,\n    \"mouse_exit\": true,\n    \"page_errors\": []\n  }\n}\nPASS portable source/build/PROD/reference and offline runtime\n",
+  "original_workspace_not_needed": true,
+  "manifest_finalized_after_check": true,
+  "relocated_canonical_smoke": "PASS out/present-dev.html offline file://, workbook parity, six modes, mesh/targets, narrow welcome, reduced motion; 70c2ac6f88746c30b32dc897b08dd156\n",
+  "private_runtime_asset_scan": "PASS: no forbidden assets/symlinks",
+  "portable_root_python_absolute_path_scan": "PASS: no old-computer/bin paths",
+  "clean_folder_files": 316,
+  "background_context_added": true,
+  "background_entry": "PROJECT_BACKGROUND.md",
+  "background_covers": [
+    "What Sentinel is",
+    "Intended internal users and restricted customer audience",
+    "What Present does",
+    "Wider project and parallel-work boundary",
+    "Current task and next-thread instructions"
+  ],
+  "updated_zip": "present-personal-handoff-20261211-updated.zip",
+  "update_uniform_2026_12_11": {
+    "dev_md5": "dbfa64d887939290de7c66617564d5d6",
+    "mode": "mockup",
+    "checks": "verify_present_workflow.py PASS; uniform-rule checks on nine accounts; no page errors",
+    "not_rerun": "full QA suite and relocated runtime check (the pilot-era result above is for DEV 5deaf73b)",
+    "zip": "present-personal-handoff-20261211-uniform.zip"
+  },
+  "update_8_quarters_2026_12_11": {
+    "dev_md5": "a1b91b68f7a23b53a3b150357d0da81b",
+    "mode": "mockup",
+    "checks": "verify_present_workflow.py PASS; 8-quarter rule on account decks; no page errors",
+    "zip": "present-personal-handoff-20261211-8q.zip"
+  },
+  "update_daylight_2026_12_13": {
+    "dev_md5": "c24953c67b1e6b047ffe090d6d8b54ad",
+    "mode": "mockup",
+    "checks": "verify_present_workflow.py PASS; verify_tooltip_toggle.py and verify_ex3_save.py findings []; preview_daylight.py 0 flags on nine accounts and on the several-accounts and territory decks; motion sampled on six slides; no page errors",
+    "not_rerun": "full QA suite; verify_ex3_pilots.py needs updating; contrast, print, forced-colours and narrow-width passes",
+    "zip": "present-personal-handoff-20261213-daylight.zip"
+  },
+  "update_portfolio_studio_2026_12_13": {
+    "dev_md5": "580c2029186572d5ca19505d05917f0f",
+    "mode": "mockup",
+    "checks": "verify_present_workflow.py PASS; verify_tooltip_toggle.py and verify_ex3_save.py findings []; preview_daylight.py 0 flags on ten several-accounts and territory selections and on four single accounts; motion sampled on a three-account deck and on APJ; home actions, saved state and four widths driven live; no page errors",
+    "not_rerun": "full QA suite; verify_ex3_pilots.py needs updating; verify_motion_tooltips.py; contrast, print and forced-colours passes",
+    "zip": "present-personal-handoff-20261213-portfolio.zip"
+  },
+  "update_tooltip_cards_2026_12_13": {
+    "dev_md5": "14ecd8bd51689fa8454e0be4b8c7ac61",
+    "mode": "mockup",
+    "checks": "preview_tooltip_cards.py 1,934 marks hovered on six decks, 0 problems; verify_present_workflow.py PASS; verify_tooltip_toggle.py, verify_tooltip_pointer_paths.py, verify_breakdown_tooltips.py, verify_ex3_save.py findings []; preview_daylight.py 0 flags on P-002, three accounts and APJ; keyboard, full screen, 390 and 820 wide checked; no page errors",
+    "not_rerun": "full QA suite; preview_compact_tooltips.py and verify_motion_tooltips.py are superseded by the new card and need rewriting; contrast, print and forced-colours passes",
+    "zip": "present-personal-handoff-20261213-tooltips.zip"
+  },
+  "update_account_snapshot_2026_12_13": {
+    "dev_md5": "c1c106813b683fe72e4ffa6a95fc3e31",
+    "mode": "mockup",
+    "checks": "four accounts and four widths shot with no overflow; live drive with motion on; verify_present_workflow.py PASS; verify_tooltip_toggle.py and verify_ex3_save.py findings []; no page errors",
+    "not_rerun": "full QA suite; the welcome's older focused checks",
+    "zip": "present-personal-handoff-20261213-snapshot.zip"
+  },
+  "update_area_slides_2026_12_13": {
+    "dev_md5": "a590983da0b0c1a0835bdfb44afdddeb",
+    "mode": "mockup",
+    "checks": "verify_present_workflow.py PASS; verify_ex3_save.py and verify_tooltip_toggle.py findings []; preview_tooltip_cards.py 669 marks on three brief decks, 0 problems; preview_daylight.py --depth=brief 0 flags on five decks; live drive with motion on; full deck unchanged afterwards; no page errors",
+    "not_rerun": "full QA suite; the brief layer's older focused checks; print",
+    "zip": "present-personal-handoff-20261213-area-slides.zip"
+  },
+  "update_business_snapshot_2026_12_13": {
+    "dev_md5": "422a1124ca00412cbb55d5c8d14be95e",
+    "mode": "mockup",
+    "checks": "live drive with motion on; three accounts and four widths without overflow; verify_present_workflow.py PASS; verify_ex3_save.py and verify_tooltip_toggle.py findings []; no page errors",
+    "not_rerun": "full QA suite; the welcome's older focused checks",
+    "zip": "present-personal-handoff-20261213-business-snapshot.zip"
+  }
+}

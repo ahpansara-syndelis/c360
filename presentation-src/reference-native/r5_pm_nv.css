@@ -1,0 +1,104 @@
+/* ══ Round 5 (R5-90, draft) · Present: the way in, through and out, in the colours of Sentinel's own pages ═══════════════════════
+   Ankur, 30 Nov: "no no reverse and let's use for now color theme our sentinel pages we developed so far, only keep features,
+   functionalities ... colors of pages we already developed ... good combinations, bright". So Present keeps the redesigned pages'
+   colours: white sheets on the warm desk; the setup's top bar in the product's light stone with its moss hairline and outlined
+   pills; George's palette for the data; orange in its one job (the current step, a selection, Today, the focus ring), a selection
+   being Pure Orange 000 inside an orange edge as on the Deals pages. The main action of a screen is George's blue with white type
+   (5.8:1), its hover his deep blue: bright, and never black. The way itself is r5_pm_nv.js. ══ */
+.prs { --prs-act: #006BA2; --prs-act2: #05557F; --prs-brand-soft: #FFE2D3; --prs-hover: #EFEDE8; --prs-chrome: #E0DAD1; --prs-chrome-rule: #8FA596; --prs-chrome-line: #ADA79B; --prs-chrome-hover: #D8D1C5; }
+
+/* ── The main action: George's blue ─────────────────────────────────────────────────────────────────────────────────────── */
+.prs .prs-pb, .prs .prs-wz-go { background: var(--prs-act); color: #FFFFFF; transition: transform .25s var(--prs-ease), background .2s, color .2s, box-shadow .2s; }
+.prs .prs-pb:hover:not(:disabled), .prs .prs-wz-go:hover:not(:disabled) { background: var(--prs-act2); }
+.prs .prs-pb:active:not(:disabled), .prs .prs-wz-go:active:not(:disabled) { transform: translateY(0) scale(.985); }
+.prs .prs-pb:disabled, .prs .prs-wz-go:disabled { opacity: 1; background: var(--prs-hover); color: var(--prs-ink4); }
+.prs .prs-pb kbd, .prs .prs-wz-go kbd { color: #FFFFFF; border-color: rgba(255,255,255,.55); }
+/* one main action a screen: a saved card's Present is quiet until it is the one under the pointer; Save is second on Ready */
+.prs .prs-pb.prs-sv-pl { background: #FFFFFF; color: var(--prs-ink); box-shadow: inset 0 0 0 1px var(--prs-line2); }
+.prs .prs-pb.prs-sv-pl .prs-play { fill: var(--prs-act); transition: fill .2s; }
+.prs .prs-pb.prs-sv-pl:hover { background: var(--prs-act); color: #FFFFFF; box-shadow: none; }
+.prs .prs-pb.prs-sv-pl:hover .prs-play { fill: #FFFFFF; }
+.prs .prs-sv-new i { background: #FFFFFF; color: var(--prs-act); box-shadow: inset 0 0 0 1px var(--prs-line2); }
+.prs .prs-sv-new:hover i { background: var(--prs-act); color: #FFFFFF; box-shadow: none; }
+.prs .prs-wz-dl i, .prs .prs-pips i.on { background: var(--prs-act); }
+
+/* ── A selection, as on the Deals pages: Pure Orange 000 inside an orange edge ──────────────────────────────────────────── */
+.prs .prs-wz-opt.on, .prs .prs-wz-tt.on { border-color: var(--prs-brand); }
+.prs .prs-wz-tt.on { background: var(--prs-brand-soft); }
+.prs .prs-wz-rgc.on, .prs .prs-wz-drr.on, .prs .prs-ch[aria-pressed=true] { background: var(--prs-brand-soft); border-color: var(--prs-brand); color: var(--prs-ink); }
+.prs .prs-wz-rgc.on em { color: var(--prs-ink3); }
+.prs .prs-wz-drr.on b, .prs .prs-wz-drr.on em { color: var(--prs-ink); }
+.prs .prs-hb[aria-pressed=true], .prs .prs-seg-c button[aria-pressed=true] { background: var(--prs-brand-soft); color: var(--prs-ink); box-shadow: inset 0 0 0 1px var(--prs-brand); }
+.prs .prs-hb[aria-pressed=true] kbd { color: var(--prs-ink3); border-color: var(--prs-line2); }
+.prs .on > .prs-wz-cb .prs-ck, .prs [aria-pressed=true] > .prs-wz-cb .prs-ck, .prs [aria-checked=true] > .prs-wz-cb .prs-ck, .prs .prs-wz-ok .prs-ck { stroke: var(--prs-ink); }
+
+/* ═══ THE WAY: the setup's top bar, as the product's own (light stone, a moss hairline, outlined pills) ═══════════════════════ */
+.prs .prs-wz-top { background: var(--prs-chrome); border-bottom-color: var(--prs-chrome-rule); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.prs .prs-wz-top .prs-st-sep { background: var(--prs-chrome-line); }
+.prs .prs-wz-app { padding: 8px 10px; border-radius: 999px; color: var(--prs-ink2); transition: background .2s, color .2s; }
+.prs .prs-wz-app:hover { background: var(--prs-chrome-hover); color: var(--prs-ink); }
+.prs .prs-wz-me i { color: var(--prs-ink2); }
+.prs .prs-wz-sp { color: var(--prs-ink2); }
+.prs .prs-wz-sp i { border-color: var(--prs-chrome-line); }
+.prs .prs-wz-sp + .prs-wz-sp::before { background: var(--prs-chrome-line); }
+.prs .prs-wz-sp.on { color: var(--prs-ink); }
+.prs .prs-wz-sp.on i { background: var(--prs-brand); border-color: var(--prs-brand); color: var(--prs-ink); font-weight: 700; }
+.prs .prs-wz-sp.done i { background: #FFFFFF; border-color: var(--prs-chrome-line); }
+.prs .prs-wz-sp:not(:disabled):not(.on):hover { background: var(--prs-chrome-hover); }
+@media (min-width: 901px) { .prs .prs-wz-top { grid-template-columns: auto minmax(0, 1fr) auto; } .prs .prs-wz-steps { justify-self: center; } }
+.prs .prs-nv-x kbd { border-color: var(--prs-chrome-line); color: var(--prs-ink2); }
+.prs-nv-x { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none; width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--prs-chrome-line); background: transparent; color: var(--prs-ink); transition: background .2s, border-color .2s; }
+.prs-nv-x svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.prs-nv-x > span, .prs-nv-x > kbd { display: none; }
+.prs-nv-x:hover { background: var(--prs-chrome-hover); border-color: var(--prs-ink4); }
+.prs-nv-x.prs-nv-x-esc { width: auto; padding: 0 6px 0 13px; font: 500 14px var(--prs-sans); }
+.prs-nv-x.prs-nv-x-esc > span, .prs-nv-x.prs-nv-x-esc > kbd { display: inline; }
+.prs-nv-keys .prs-nv-x:hover { background: var(--prs-hover); }
+.prs .prs-wz-dock { padding-left: 26px; }
+
+/* ═══ THE WAY IN: the welcome (R5-92: r5_pm_wc.js and .css) ═════════════════════════════════════════════════════════════════════════════════════════════════ */
+.prs-nv-v { display: flex; align-items: baseline; gap: 4px; }
+.prs-nv-v b { font: 500 32px/1 var(--prs-sans); letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--prs-ink); }
+.prs-nv-v i { font: 400 15px var(--prs-sans); font-style: normal; color: var(--prs-ink3); }
+.prs-nv-cont { display: flex; align-items: center; gap: 14px; width: min(660px, 100%); margin-top: 16px; padding: 12px 16px 12px 14px; border-radius: 18px; border: 1px solid var(--prs-line); background: #FFFFFF; text-align: left; transition: border-color .2s, transform .3s var(--prs-ease); }
+.prs-nv-cont:hover { border-color: var(--prs-line2); transform: translateY(-2px); }
+.prs-nv-cont > i { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--prs-brand-soft); color: var(--prs-ink); }
+.prs-nv-cont > i svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.prs-nv-cont > span { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.prs-nv-cont b { font: 500 15px var(--prs-sans); color: var(--prs-ink); }
+.prs-nv-cont em { font: 400 13px var(--prs-sans); font-style: normal; color: var(--prs-ink3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.prs-nv-cont .prs-arw { flex: none; width: 16px; height: 16px; stroke: var(--prs-act); transition: transform .3s var(--prs-ease); }
+.prs-nv-cont:hover .prs-arw { transform: translateX(3px); }
+
+
+/* ═══ THE STAGE: Back and the cross in the bar; the notes as the presenter's console ═══════════════════════════════════════════ */
+.prs #prs-hback > i { font-style: normal; font-size: 18px; line-height: 1; margin-top: -2px; }
+.prs #prs-hx svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.prs #prs-hx, .prs #prs-hkeys { padding: 9px 12px; }
+.prs #prs-hkeys { font: 500 14px var(--prs-mono); }
+.prs .prs-hud { max-width: calc(100% - 24px); }
+@media (max-width: 1360px) { .prs .prs-hud kbd { display: none; } }
+.prs .prs-notes { padding-top: 0; }
+.prs .prs-notes > .prs-hud { position: sticky; top: 0; left: auto; bottom: auto; z-index: 3; flex-wrap: wrap; gap: 2px; width: auto; max-width: none; margin: 0 -38px 30px; padding: 10px 12px; border-width: 0 0 1px; border-radius: 0; background: #FFFFFF; opacity: 1; transform: none; pointer-events: auto; transition: none; }
+.prs .prs-notes > .prs-hud .prs-hp-chip, .prs .prs-notes > .prs-hud .prs-hs, .prs .prs-notes > .prs-hud kbd { display: none; }
+.prs-blank > span kbd { margin: 0 2px; }
+
+/* ═══ ? · every key, in one place ═════════════════════════════════════════════════════════════════════════════════════════════ */
+.prs-nv-keys.prs-lyr { position: fixed; z-index: 41; left: 50%; top: 50%; width: min(760px, calc(100vw - 32px)); max-height: calc(100vh - 48px); overflow: auto; padding: 26px 28px 22px; border-radius: 24px; border: 1px solid var(--prs-line2); background: #FFFFFF; transform: translate(-50%, -48%); opacity: 0; transition: opacity .25s, transform .35s var(--prs-ease); }
+.prs-nv-keys.prs-lyr.on { opacity: 1; transform: translate(-50%, -50%); }
+.prs-nv-keys.prs-lyr.off { opacity: 0; transform: translate(-50%, -48%); }
+.prs-nv-keys header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.prs-nv-keys h3 { margin-top: 6px !important; font: 500 24px/1.15 var(--prs-sans); letter-spacing: -.02em; }
+.prs-nv-kg { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 36px; }
+.prs-nv-kg > div > section + section { margin-top: 22px; }
+.prs-nv-kg section > p { margin-bottom: 8px !important; font: 400 11px var(--prs-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--prs-ink3); }
+.prs-nv-kg dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 7px 14px; align-items: baseline; }
+.prs-nv-kg dt { white-space: nowrap; }
+.prs-nv-kg dt kbd { margin-right: 4px; padding: 1px 7px; font-size: 11.5px; color: var(--prs-ink2); background: var(--prs-bg); }
+.prs-nv-kg dd { font: 400 14px/1.45 var(--prs-sans); color: var(--prs-ink2); }
+
+@media (max-width: 900px) {
+  .prs-nv-v b { font-size: 24px; }
+  .prs-nv-kg { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) { .prs .prs-notes { width: 100%; } }

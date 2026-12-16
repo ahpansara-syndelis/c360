@@ -1,0 +1,5564 @@
+{
+  "dev": {
+    "md5": "393f770cd3baf27e032deecfaeb448f8",
+    "sha256": "3956f3c4a1eca47fa82d44e9a6ae5a6e8397af530dba101146b1e4c33d06205d",
+    "bytes": 15116778
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "slides": [
+    {
+      "id": "bk",
+      "record": {
+        "id": "bk",
+        "kind": "adopt",
+        "bandH": 432,
+        "crumb": "Finance",
+        "asof": "As of 18 Aug 2026",
+        "page": "06 / 19",
+        "lead": {
+          "kind": "quarters",
+          "trace": [
+            {
+              "shown": "No bookings",
+              "label": "FY25 Q3",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "No bookings",
+              "label": "FY25 Q4",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "No bookings",
+              "label": "FY26 Q1",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "$21.3M",
+              "label": "FY26 Q2",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "$19.6M",
+              "label": "FY26 Q3",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "No bookings",
+              "label": "FY26 Q4",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "$17.5M",
+              "label": "FY27 Q1",
+              "src": "Bookings tab quarters (crown model)"
+            },
+            {
+              "shown": "$21.6M",
+              "label": "FY27 Q2",
+              "src": "Bookings tab quarters (crown model)"
+            }
+          ],
+          "foot": "Customer since Jul 2018"
+        },
+        "dch": 1
+      },
+      "claim": "Bookings on record, with fiscal-quarter and product-line detail.",
+      "header": "Bookings on record \u00b7 since May 2023\n\n$138.1M\n\nCustomer since Jul 2018\n\nBy fiscal quarter\n\nQ3\nFY25\nQ4\nQ1\nFY26\nQ2\nQ3\nQ4\nQ1\nFY27\n$21.6M\nQ2\n\nLast 8 quarters \u00b7 FY25 Q3 to FY27 Q2\n\n$80.1M",
+      "tiles": "Won deals\n\n334\n\nabout 111 a year\n\nAverage booking\n\n$339K\n\nfrom $49K to $1.2M\n\nPartner sourced bookings %\n\n20%\n\n68 of 334 bookings\n\nTo close a booking\n\n135 days\n\nthe median of 14 bookings",
+      "bottom": "Product lines\n\nLast 12 months\n$24.1M\n44%\n$18.3M\n33%\n$7.5M\n14%\nFlashBlade//E\n$4.3M \u00b7 8%\nCloud Block Store\n$973K \u00b7 2%\nThe 12 before\n$11.9M\n48%\n$11.5M\n46%\nFlashBlade//S\n$969K \u00b7 4%\nFlashBlade//E\n$518K \u00b7 2%\n$0\n$50M\n\nLast 12 months \u00b7 change against the 12 before\n\nFlashArray//X\n\u00b7\n+$12.6M\nFlashBlade//S\n\u00b7\n+$17.3M\nFlashArray//XL\n\u00b7\n\u2212$4.4M\nFlashBlade//E\n\u00b7\n+$3.8M\nCloud Block Store\n\u00b7\n+$973K",
+      "visibleLead": true,
+      "headerFacts": [],
+      "bottomFacts": [],
+      "tileTitles": [
+        "Won deals",
+        "Average booking",
+        "Partner sourced bookings %",
+        "To close a booking"
+      ],
+      "nativeFacts": [],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": "Bookings",
+        "header": "Bookings on record \u00b7 since May 2023\n\n$138.1M\n\nCustomer since Jul 2018\n\nBy fiscal quarter\n\nQ3\nFY25\nQ4\nQ1\nFY26\nQ2\nQ3\nQ4\nQ1\nFY27\n$21.6M\nQ2\n\nLast 8 quarters \u00b7 FY25 Q3 to FY27 Q2\n\n$80.1M",
+        "tiles": "Won deals\n\n334\n\nabout 111 a year\n\nAverage booking\n\n$339K\n\nfrom $49K to $1.2M\n\nPartner sourced bookings %\n\n20%\n\n68 of 334 bookings\n\nTo close a booking\n\n135 days\n\nthe median of 14 bookings",
+        "bottom": "Product lines\n\nLast 12 months\n$24.1M\n44%\n$18.3M\n33%\n$7.5M\n14%\nFlashBlade//E\n$4.3M \u00b7 8%\nCloud Block Store\n$973K \u00b7 2%\nThe 12 before\n$11.9M\n48%\n$11.5M\n46%\nFlashBlade//S\n$969K \u00b7 4%\nFlashBlade//E\n$518K \u00b7 2%\n$0\n$50M\n\nLast 12 months \u00b7 change against the 12 before\n\nFlashArray//X\n\u00b7\n+$12.6M\nFlashBlade//S\n\u00b7\n+$17.3M\nFlashArray//XL\n\u00b7\n\u2212$4.4M\nFlashBlade//E\n\u00b7\n+$3.8M\nCloud Block Store\n\u00b7\n+$973K"
+      }
+    },
+    {
+      "id": "rn",
+      "record": {
+        "id": "rn",
+        "kind": "metric",
+        "big": {
+          "label": "Renewals \u00b7 due in the next 12 months",
+          "value": "$9.1M",
+          "foot": null,
+          "basis": "Renewals ($) \u00b7 due in the next 12 months"
+        },
+        "sup": [
+          {
+            "k": "Largest coming up",
+            "v": "$389K",
+            "d": "FlashArray FA-XL170 \u00b7 21 Oct \u00b7 quote in progress"
+          }
+        ],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": false,
+          "claim": "Renewals due ahead, with their status and recent outcomes."
+        },
+        "ddl": null,
+        "series": {
+          "label": "Due by quarter \u00b7 Q3 FY27 to Q2 FY28",
+          "bars": [
+            {
+              "q": "Q3 FY27",
+              "v": 4501830,
+              "ro": "$4.5M"
+            },
+            {
+              "q": "Q4 FY27",
+              "v": 1145250,
+              "ro": "$1.1M"
+            },
+            {
+              "q": "Q1 FY28",
+              "v": 3447402.3809523806,
+              "ro": "$3.4M"
+            },
+            {
+              "q": "Q2 FY28",
+              "v": 0,
+              "ro": "$0"
+            }
+          ]
+        },
+        "tab": [
+          "revenue",
+          "Renewals"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 48,
+          "span": "",
+          "cells": [
+            {
+              "k": "install base under support",
+              "v": "92%",
+              "s": "309 of 335 systems"
+            },
+            {
+              "k": "renewal rate",
+              "v": "83%",
+              "s": "126 of 152 kept"
+            },
+            {
+              "k": "on-time renewal rate",
+              "v": "86%",
+              "s": "204 of 238 renewed by the end of the quarter they were due"
+            },
+            {
+              "k": "up for renewal, 12 mo",
+              "v": "$8M",
+              "s": "84 systems \u00b7 43.8 PB \u00b7 next in 0 days"
+            },
+            {
+              "k": "already lapsed",
+              "v": "$2.3M",
+              "s": "26 systems \u00b7 $1.6M on kit still in life"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "install base under support",
+            "title": "Install base under support",
+            "v": "92%",
+            "line": "309 of 335 systems",
+            "shown": "309 of 335 systems"
+          },
+          {
+            "k": "renewal rate",
+            "title": "Renewal rate",
+            "v": "83%",
+            "line": "126 of 152 kept",
+            "shown": "126 of 152 kept"
+          },
+          {
+            "k": "on-time renewal rate",
+            "title": "On-time renewal rate",
+            "v": "86%",
+            "line": "204 of 238 renewed by the end of the quarter they were due",
+            "shown": "204 of 238"
+          },
+          {
+            "k": "already lapsed",
+            "title": "Already lapsed",
+            "v": "$2.3M",
+            "line": "26 systems \u00b7 $1.6M on kit still in life",
+            "shown": "26 systems \u00b7 $1.6M on kit still in life"
+          }
+        ],
+        "left": [
+          {
+            "k": "up for renewal, 12 mo",
+            "v": "$8M"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "status-bands",
+          "trace": [
+            {
+              "shown": "$3.8M",
+              "label": "Not started",
+              "line": "37 systems",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$2.9M",
+              "label": "Quote in progress",
+              "line": "27 systems",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$2.1M",
+              "label": "Quote delivered",
+              "line": "21 systems",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$327K",
+              "label": "Not available to renew",
+              "line": "7 systems",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "70",
+              "label": "Renewed",
+              "line": "",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "11",
+              "label": "Overdue",
+              "line": "",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "1",
+              "label": "Lost",
+              "line": "",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "1",
+              "label": "End of life",
+              "line": "",
+              "src": "native band part (title)"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": "series",
+          "trace": [
+            {
+              "shown": "$4.5M",
+              "label": "Q3 FY27",
+              "src": "native series"
+            },
+            {
+              "shown": "$1.1M",
+              "label": "Q4 FY27",
+              "src": "native series"
+            },
+            {
+              "shown": "$3.4M",
+              "label": "Q1 FY28",
+              "src": "native series"
+            },
+            {
+              "shown": "$0",
+              "label": "Q2 FY28",
+              "src": "native series"
+            }
+          ]
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Finance \u203a Renewals",
+        "asof": "As of 18 Aug 2026",
+        "page": "07 / 19"
+      },
+      "claim": "Renewals due ahead, with their status and recent outcomes.",
+      "header": "Renewals \u00b7 due in the next 12 months\n\n$9.1M\n\nDue by quarter \u00b7 Q3 FY27 to Q2 FY28\n\n$4.5M\nQ3\nFY27\nQ4\nQ1\nFY28\nQ2\nLargest coming up\n$389K\nFlashArray FA-XL170 \u00b7 21 Oct \u00b7 quote in progress",
+      "tiles": "Install base under support\n\n92%\n\n309 of 335 systems\n\nRenewal rate\n\n83%\n\n126 of 152 kept\n\nOn-time renewal rate\n\n86%\n\n204 of 238\n\nAlready lapsed\n\n$2.3M\n\n26 systems \u00b7 $1.6M on kit still in life",
+      "bottom": "Renewals by status\n\nNext 12 months \u00b7 by value\n\n$3.8M\nNot started \u00b7 37 systems\n$2.9M\nQuote in progress \u00b7 27 systems\n$2.1M\nQuote delivered \u00b7 21 systems\nNot available to renew\n$327K \u00b7 7 systems\n\nLast 12 months \u00b7 by count\n\n70\nRenewed\n11\nOverdue\nLost\n1\nEnd of life\n1",
+      "visibleLead": true,
+      "headerFacts": [
+        {
+          "label": "Renewals",
+          "value": "$9.1M"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "Not started",
+          "value": "$3.8M"
+        },
+        {
+          "label": "Quote in progress",
+          "value": "$2.9M"
+        },
+        {
+          "label": "Quote delivered",
+          "value": "$2.1M"
+        },
+        {
+          "label": "Not available to renew",
+          "value": "$327K"
+        },
+        {
+          "label": "Renewed",
+          "value": "70"
+        },
+        {
+          "label": "Overdue",
+          "value": "11"
+        },
+        {
+          "label": "Lost",
+          "value": "1"
+        },
+        {
+          "label": "End of life",
+          "value": "1"
+        }
+      ],
+      "tileTitles": [
+        "Install base under support",
+        "Renewal rate",
+        "On-time renewal rate",
+        "Already lapsed"
+      ],
+      "nativeFacts": [
+        "Due within 90 days$4.5M40 renewals",
+        "Overdue11$1.0M past its date, not renewed",
+        "Lost, last 12 months1$104K"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "ltv",
+      "record": {
+        "id": "ltv",
+        "kind": "metric",
+        "big": {
+          "label": "Modelled lifetime value \u00b7 net of cost",
+          "value": "$550.5M",
+          "foot": "Costs are modelled, not booked",
+          "basis": "Overview lifetime value, a model (native slide M.ltv = lifetimeValue): Revenue $1.22B = Realised $614.3M + Contracted $342.3M + Expected $266.7M; What is left of it = Net $550.5M + Cost to deliver $391.5M + Cost to win $9.1M + Cost to keep $174.3M + Overhead $97.9M on the same revenue; rates are model inputs"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": true,
+          "claim": "Realised, contracted and expected revenue, less modelled lifetime costs."
+        },
+        "ddl": {
+          "v": 1,
+          "claim": "Realised, contracted and expected revenue, less modelled lifetime costs.",
+          "nativeClaim": "Modelled lifetime value is $550.5M net of cost, the highest of 49 accounts.",
+          "basis": "Overview lifetime value, a model (native slide M.ltv = lifetimeValue): Revenue $1.22B = Realised $614.3M + Contracted $342.3M + Expected $266.7M; What is left of it = Net $550.5M + Cost to deliver $391.5M + Cost to win $9.1M + Cost to keep $174.3M + Overhead $97.9M on the same revenue; rates are model inputs",
+          "trace": [
+            {
+              "shown": "$1.22B",
+              "label": "Revenue",
+              "src": "native row key (em)"
+            },
+            {
+              "shown": "FY19",
+              "label": "Paid back",
+              "line": "the year cumulative net turned positive",
+              "src": "native fact"
+            },
+            {
+              "shown": "93%",
+              "label": "Renewal rate, modelled",
+              "line": "arrays still in support, held between 30% and 95%",
+              "src": "native fact"
+            },
+            {
+              "shown": "52%",
+              "label": "Win rate",
+              "line": "27 decided deals",
+              "src": "native fact"
+            }
+          ]
+        },
+        "series": null,
+        "tab": null,
+        "strip": null,
+        "tiles": [
+          {
+            "k": "Paid back",
+            "title": "Paid back",
+            "v": "FY19",
+            "line": "the year cumulative net turned positive",
+            "shown": "the year cumulative net turned positive"
+          },
+          {
+            "k": "Renewal rate, modelled",
+            "title": "Renewal rate, modelled",
+            "v": "93%",
+            "line": "arrays still in support, held between 30% and 95%",
+            "shown": "arrays still in support, held between 30% and 95%"
+          },
+          {
+            "k": "Win rate",
+            "title": "Win rate",
+            "v": "52%",
+            "line": "27 decided deals",
+            "shown": "27 decided deals"
+          }
+        ],
+        "left": [],
+        "chart": {
+          "native": true,
+          "kind": "clvx-bridge",
+          "trace": [
+            {
+              "shown": "$1.22B",
+              "label": "Revenue",
+              "src": "native row key (em)"
+            },
+            {
+              "shown": "$614.3M",
+              "label": "Realised",
+              "line": "50%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$342.3M",
+              "label": "Contracted",
+              "line": "28%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$266.7M",
+              "label": "Expected",
+              "line": "22%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$391.5M",
+              "label": "Cost to deliver",
+              "line": "32%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$9.1M",
+              "label": "Cost to win",
+              "line": "<1%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$174.3M",
+              "label": "Cost to keep",
+              "line": "14%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$97.9M",
+              "label": "Overhead",
+              "line": "8%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "$550.5M",
+              "label": "Net",
+              "line": "45%",
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "Model inputs \u00b7 gross margin 68% \u00b7 acquisition 30% \u00b7 retention 2.5%",
+              "raw": "Costs are modelled, not booked: gross margin 68% \u00b7 acquisition 30% \u00b7 retention 2.5% \u00b7 overhead 8%",
+              "label": "model inputs",
+              "src": "native caption (.prs-cap), qualification printed once beneath primary"
+            },
+            {
+              "shown": "Model periods \u00b7 contract terms and remaining useful life; retention cost through FY31",
+              "label": "model periods",
+              "src": "native lifetimeValue: contract terms; USEFUL_LIFE_YEARS - age; endFy = fiscalYearOf(TODAY) + 4"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": null,
+          "err": null
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Finance \u203a CLV",
+        "asof": "As of 18 Aug 2026",
+        "page": "05 / 19"
+      },
+      "claim": "Realised, contracted and expected revenue, less modelled lifetime costs.",
+      "header": "Modelled lifetime value \u00b7 net of cost\n\n$550.5M\n\nCosts are modelled, not booked",
+      "tiles": "Paid back\n\nFY19\n\nthe year cumulative net turned positive\n\nRenewal rate, modelled\n\n93%\n\narrays still in support, held between 30% and 95%\n\nWin rate\n\n52%\n\n27 decided deals",
+      "bottom": "Revenue less modelled costs \u00b7 one $ scale\n\n$266.7M\nExpected \u00b7 22%\n$342.3M\nContracted \u00b7 28%\n$614.3M\nRealised \u00b7 50%\n\n$1.22B\n\nRevenue\n\n$391.5M\n\nCost to deliver\n32%\n\n$9.1M\n\nCost to win\n<1%\n\n$174.3M\n\nCost to keep\n14%\n\n$97.9M\n\nOverhead\n8%\n\nNet\n45%\n\nModel inputs \u00b7 gross margin 68% \u00b7 acquisition 30% \u00b7 retention 2.5%\nModel periods \u00b7 contract terms and remaining useful life; retention cost through FY31",
+      "visibleLead": false,
+      "headerFacts": [
+        {
+          "label": "Modelled lifetime value",
+          "value": "$550.5M"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "Expected",
+          "value": "$266.7M"
+        },
+        {
+          "label": "Contracted",
+          "value": "$342.3M"
+        },
+        {
+          "label": "Realised",
+          "value": "$614.3M"
+        },
+        {
+          "label": "Cost to deliver",
+          "value": "$391.5M"
+        },
+        {
+          "label": "Cost to win",
+          "value": "$9.1M"
+        },
+        {
+          "label": "Cost to keep",
+          "value": "$174.3M"
+        },
+        {
+          "label": "Overhead",
+          "value": "$97.9M"
+        },
+        {
+          "label": "Net",
+          "value": "$550.5M"
+        }
+      ],
+      "tileTitles": [
+        "Paid back",
+        "Renewal rate, modelled",
+        "Win rate"
+      ],
+      "nativeFacts": [
+        "Paid backFY19the year cumulative net turned positive",
+        "Renewal rate, modelled93%arrays still in support, held between 30% and 95%",
+        "Win rate52%27 decided deals"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "pipe",
+      "record": {
+        "id": "pipe",
+        "kind": "metric",
+        "big": {
+          "label": "Open pipeline",
+          "value": "$16.6M",
+          "foot": null,
+          "basis": "Open pipeline ($) \u00b7 as of 18 Aug 2026"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": false,
+          "claim": "Open deals by close quarter, with slipping deals and recorded stage losses below."
+        },
+        "ddl": {
+          "v": 1,
+          "claim": "Open deals by close quarter, with slipping deals and recorded stage losses below.",
+          "nativeClaim": "Open pipeline is $16.6M across 9 deals, 5.3 times where FY27 started.",
+          "basis": "Opportunities register through pl4Model (the Pipeline tab\u2019s model), open deals as of 2026-08-18, grouped by the fiscal quarter of their close date (r3QKey)",
+          "trace": [
+            {
+              "shown": "$16.6M",
+              "label": "Open pipeline",
+              "n": 9,
+              "src": "pl4Model k1.v (= M.pipe.v)"
+            },
+            {
+              "shown": "$13.1M",
+              "label": "FY27 Q4",
+              "n": 7,
+              "adv": "$7.9M",
+              "src": "pl4Model open by r3QKey(close date); advanced = stage \u2265 4"
+            },
+            {
+              "shown": "$3.5M",
+              "label": "FY28 Q1",
+              "n": 2,
+              "adv": "$0",
+              "src": "pl4Model open by r3QKey(close date); advanced = stage \u2265 4"
+            },
+            {
+              "shown": "$9.2M",
+              "label": "Slipping",
+              "n": 5,
+              "src": "pl4Model watch"
+            },
+            {
+              "shown": "3",
+              "label": "Pushed twice or more",
+              "src": "pl4Model watch.counts"
+            },
+            {
+              "shown": "4",
+              "label": "Stalled in its stage",
+              "src": "pl4Model watch.counts"
+            }
+          ]
+        },
+        "series": null,
+        "tab": [
+          "deals",
+          "Pipeline"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 2,
+          "span": "",
+          "cells": [
+            {
+              "k": "Total open pipeline",
+              "v": "$16.6M",
+              "s": "9 deals \u00b7 \u25b2 5.3\u00d7 since 1 Feb"
+            },
+            {
+              "k": "In advanced stages",
+              "v": "48%",
+              "s": "$7.9M \u00b7 4 deals"
+            },
+            {
+              "k": "Quality pipeline",
+              "v": "45%",
+              "s": "$7.4M \u00b7 4 deals"
+            },
+            {
+              "k": "Pipeline to booking conversion",
+              "v": "26%",
+              "s": "5 of 19 deals won \u00b7 $5.9M"
+            },
+            {
+              "k": "Renewal share",
+              "v": "28%",
+              "s": "$4.6M \u00b7 next 11 Nov"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "Pipeline to booking conversion",
+            "title": "Pipeline to booking conversion",
+            "v": "26%",
+            "line": "5 of 19 deals won \u00b7 $5.9M",
+            "shown": "5 of 19 deals won \u00b7 $5.9M"
+          },
+          {
+            "k": "Renewal share",
+            "title": "Renewal share",
+            "v": "28%",
+            "line": "$4.6M \u00b7 next 11 Nov",
+            "shown": "$4.6M \u00b7 next 11 Nov"
+          }
+        ],
+        "left": [
+          {
+            "k": "Total open pipeline",
+            "v": "$16.6M"
+          },
+          {
+            "k": "In advanced stages",
+            "v": "48%"
+          },
+          {
+            "k": "Quality pipeline",
+            "v": "45%"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "ddl-pipe",
+          "trace": [
+            {
+              "shown": "$3.3M",
+              "label": "FA-XL170 refresh",
+              "id": "OPP-000050",
+              "line": "pushed \u00d73 \u00b7 56 days in Awaiting PO \u00b7 usually 24 \u00b7 rival named: HPE",
+              "days": 56,
+              "usual": 24,
+              "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+            },
+            {
+              "shown": "$3.3M",
+              "label": "FA-XL170 refresh",
+              "id": "OPP-000051",
+              "line": "104 days in Negotiating \u00b7 usually 35",
+              "days": 104,
+              "usual": 35,
+              "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+            },
+            {
+              "shown": "$1.3M",
+              "label": "FB-S500 expansion",
+              "id": "OPP-000082",
+              "line": "pushed \u00d72",
+              "days": 53,
+              "usual": 39,
+              "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+            },
+            {
+              "shown": "$2.2M",
+              "label": "Lost at Negotiating",
+              "src": "pl4Model lose.byStage"
+            },
+            {
+              "shown": "$4.1M",
+              "label": "Lost, 3 years",
+              "src": "pl4Model lose.lostV"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": "ddl-quarters",
+          "trace": [
+            {
+              "shown": "no deals",
+              "label": "FY27 Q3",
+              "src": "pl4Model open by r3QKey"
+            },
+            {
+              "shown": "$13.1M",
+              "label": "FY27 Q4",
+              "src": "pl4Model open by r3QKey"
+            },
+            {
+              "shown": "$3.5M",
+              "label": "FY28 Q1",
+              "src": "pl4Model open by r3QKey"
+            },
+            {
+              "shown": "no deals",
+              "label": "FY28 Q2",
+              "src": "pl4Model open by r3QKey"
+            }
+          ]
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Deals \u203a Pipeline",
+        "asof": "As of 18 Aug 2026",
+        "page": "09 / 19"
+      },
+      "claim": "Open deals by close quarter, with slipping deals and recorded stage losses below.",
+      "header": "Open pipeline\n\n$16.6M\n\nOpen pipeline by close quarter \u00b7 one $ scale\n\nno deals\nFY27 Q3 \u00b7 now\n$13.1M\nFY27 Q4\n$3.5M\nFY28 Q1\nno deals\nFY28 Q2\nAdvanced \u00b7 negotiating on\nEarlier stages",
+      "tiles": "Pipeline to booking conversion\n\n26%\n\n5 of 19 deals won \u00b7 $5.9M\n\nRenewal share\n\n28%\n\n$4.6M \u00b7 next 11 Nov",
+      "bottom": "Slipping deals \u00b7 the top 3 of 5, largest first\n\n$9.2M across 5 deals of 9 \u00b7 pushed twice or more: 3 \u00b7 stalled in stage: 4\n\nFA-XL170 refresh\nGroup \u00b7 Renewal \u00b7 Commit\nPushed \u00d73\nStalled\nRival \u00b7 HPE\nAwaiting PO\n56 days \u00b7 usually 24\n11 Nov 2026\nclose date, in 85 days\n$3.3M\nFA-XL170 refresh\nGroup \u00b7 New business \u00b7 Commit\nStalled\nNegotiating\n104 days \u00b7 usually 35\n30 Jan 2027\nclose date, in 165 days\n$3.3M\nFB-S500 expansion\nDigital \u00b7 Renewal \u00b7 Best case\nPushed \u00d72\nProposing\n53 days \u00b7 usually 39\n20 Mar 2027\nclose date, in 214 days\n$1.3M\n\nLost by stage \u00b7 the last 3 years\n\n$4.1M lost \u00b7 most at Negotiating\n\n$596K\n1 deal\n\nQualifying\n\nValidating\n\n$1.3M\n1 deal\n\nProposing\n\n$2.2M\n2 deals\n\nNegotiating\n\nFinalising\n\nAwaiting PO",
+      "visibleLead": true,
+      "headerFacts": [
+        {
+          "label": "Open pipeline",
+          "value": "$16.6M"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "FA-XL170 refresh, OPP-000050",
+          "value": "$3.3M"
+        },
+        {
+          "label": "FA-XL170 refresh, OPP-000051",
+          "value": "$3.3M"
+        },
+        {
+          "label": "FB-S500 expansion, OPP-000082",
+          "value": "$1.3M"
+        },
+        {
+          "label": "Qualifying",
+          "value": "$596K"
+        },
+        {
+          "label": "Proposing",
+          "value": "$1.3M"
+        },
+        {
+          "label": "Negotiating",
+          "value": "$2.2M"
+        }
+      ],
+      "tileTitles": [
+        "Pipeline to booking conversion",
+        "Renewal share"
+      ],
+      "nativeFacts": [
+        "Start of FY27$3.1Mopen pipeline when the year began",
+        "Conversion26%5 of 19 deals won \u00b7 $5.9M",
+        "Renewal share28%$4.6M across 2 deals",
+        "Next renewal to close$3.3MFA-XL170 refresh \u00b7 11 Nov 2026"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "pr",
+      "record": {
+        "id": "pr",
+        "kind": "metric",
+        "big": {
+          "label": "Discount off list \u00b7 last 4 quarters",
+          "value": "41.6%",
+          "foot": "234 bookings \u00b7 down 0.4 pts on the 4 quarters before",
+          "basis": "Bookings register through r3drRows (no page chips), last 4 quarters (234 bookings) against the 4 quarters before; bands r3bdOf; tiles: the tab's KPI strip, every booking"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": false,
+          "claim": "Discount off list, with the native deal-size comparisons below."
+        },
+        "ddl": {
+          "v": 1,
+          "claim": "Discount off list, with the native deal-size comparisons below.",
+          "nativeClaim": "Kentworth Biosciences pays $564 a TiB net, 21% under the book median ($714), at 41.9% off list.",
+          "basis": "Bookings register through r3drRows (no page chips), last 4 quarters (234 bookings) against the 4 quarters before; bands r3bdOf; tiles: the tab's KPI strip, every booking",
+          "trace": [
+            {
+              "shown": "41.6%",
+              "label": "Kentworth, all deals",
+              "n": 234,
+              "src": "r3drSt(*).now.d = 1 \u2212 net/list"
+            },
+            {
+              "shown": "3",
+              "label": "0\u201320% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "41",
+              "label": "20\u201330% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "64",
+              "label": "30\u201340% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "61",
+              "label": "40\u201350% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "43",
+              "label": "50\u201360% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "22",
+              "label": "60\u201370% off",
+              "src": "bookings in the window by r3bdOf(1 \u2212 net/list)"
+            },
+            {
+              "shown": "12.7 pts",
+              "label": "Deal size",
+              "src": "r3drCut d.gap"
+            },
+            {
+              "shown": "4.2 pts",
+              "label": "Business type",
+              "src": "r3drCut d.gap"
+            }
+          ]
+        },
+        "series": null,
+        "tab": [
+          "deals",
+          "Pricing"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 16,
+          "span": "every booking \u00b7 FY19\u2013FY27",
+          "cells": [
+            {
+              "k": "net $ per TiB",
+              "v": "$564",
+              "s": "21% under the book median ($714)"
+            },
+            {
+              "k": "discount off list",
+              "v": "41.9%",
+              "s": "$442.9M off $1.06B at list"
+            },
+            {
+              "k": "on large deals",
+              "v": "31.5%",
+              "s": "140 bookings, $750K and over"
+            },
+            {
+              "k": "on small deals",
+              "v": "47.0%",
+              "s": "833 bookings, under $250K"
+            },
+            {
+              "k": "average deal size",
+              "v": "$342K",
+              "s": "1,794 bookings \u00b7 $614.3M net"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "net $ per TiB",
+            "title": "Net $ per TiB",
+            "v": "$564",
+            "line": "21% under the book median ($714)",
+            "shown": "21% under the book median ($714)"
+          },
+          {
+            "k": "average deal size",
+            "title": "Average deal size",
+            "v": "$342K",
+            "line": "1,794 bookings \u00b7 $614.3M net",
+            "shown": "1,794 bookings \u00b7 $614.3M net"
+          }
+        ],
+        "left": [
+          {
+            "k": "discount off list",
+            "v": "41.9%"
+          },
+          {
+            "k": "on large deals",
+            "v": "31.5%"
+          },
+          {
+            "k": "on small deals",
+            "v": "47.0%"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "ddl-pr",
+          "trace": [
+            {
+              "shown": "47.5%",
+              "label": "Deal size: Small deals",
+              "line": "+5.9 pts \u00b7 $2.0M",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "40.9%",
+              "label": "Deal size: Mid-size deals",
+              "line": "\u22120.7 pts \u00b7 $499K",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "34.8%",
+              "label": "Deal size: Large deals",
+              "line": "\u22126.8 pts \u00b7 $1.5M",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "30%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "35%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "40%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "45%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "50%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "45.2%",
+              "label": "Business type: Renewal",
+              "line": "+3.6 pts \u00b7 $711K",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "41.1%",
+              "label": "Business type: Existing",
+              "line": "\u22120.5 pts \u00b7 $390K",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "41.0%",
+              "label": "Business type: New to product",
+              "line": "\u22120.6 pts \u00b7 $146K",
+              "src": "r3drCut + r3drBody usd formula"
+            },
+            {
+              "shown": "30%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "35%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "40%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "45%",
+              "label": "axis",
+              "src": "axis tick"
+            },
+            {
+              "shown": "50%",
+              "label": "axis",
+              "src": "axis tick"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": "ddl-bands",
+          "trace": [
+            {
+              "shown": "3",
+              "label": "0\u201320%",
+              "src": "r3bdOf band of each booking in the window"
+            },
+            {
+              "shown": "41",
+              "label": "20\u201330%",
+              "src": "r3bdOf band of each booking in the window"
+            },
+            {
+              "shown": "64",
+              "label": "30\u201340%",
+              "src": "r3bdOf band of each booking in the window"
+            },
+            {
+              "shown": "61",
+              "label": "40\u201350%",
+              "src": "r3bdOf band of each booking in the window"
+            },
+            {
+              "shown": "43",
+              "label": "50\u201360%",
+              "src": "r3bdOf band of each booking in the window"
+            },
+            {
+              "shown": "22",
+              "label": "60\u201370%",
+              "src": "r3bdOf band of each booking in the window"
+            }
+          ]
+        },
+        "dch": 1,
+        "period": "Every booking on record \u00b7 the Pricing tab\u2019s own KPI strip, a different window from the slide above and below",
+        "crumb": "Deals \u203a Pricing",
+        "asof": "As of 18 Aug 2026",
+        "page": "10 / 19"
+      },
+      "claim": "Discount off list, with the native deal-size comparisons below.",
+      "header": "Discount off list \u00b7 last 4 quarters\n\n41.6%\n\n234 bookings \u00b7 down 0.4 pts on the 4 quarters before\n\nBookings by discount off list \u00b7 last 4 quarters\n\n3\n0\u201320%\n41\n20\u201330%\n64\n30\u201340%\n61\n40\u201350%\n43\n50\u201360%\n22\n60\u201370%",
+      "tiles": "Net $ per TiB\n\n$564\n\n21% under the book median ($714)\n\nAverage deal size\n\n$342K\n\n1,794 bookings \u00b7 $614.3M net",
+      "bottom": "Deal size \u00b7 12.7 pts apart \u00b7 last 4 quarters\n\nSmall deals\nunder $250K \u00b7 117 bookings\n\n47.5%\n\u25b22.3\n\n$2.0M more\noff list \u00b7 +5.9 pts\n\nMid-size deals\n$250K\u2013750K \u00b7 101 bookings\n\n40.9%\n\u25bc4.3\n\n$499K less\noff list \u00b7 \u22120.7 pts\n\nLarge deals\n$750K and over \u00b7 16 bookings\n\n34.8%\n\u25b24.3\n\n$1.5M less\noff list \u00b7 \u22126.8 pts\n\n30%\n35%\n40%\n45%\n50%\nKentworth\n\nBusiness type \u00b7 4.2 pts apart \u00b7 last 4 quarters\n\nRenewal\n37 bookings\n\n45.2%\n\u25b25.4\n\n$711K more\noff list \u00b7 +3.6 pts\n\nExisting\n145 bookings\n\n41.1%\n\u25bc2.2\n\n$390K less\noff list \u00b7 \u22120.5 pts\n\nNew to product\n49 bookings\n\n41.0%\n\u25b22.2\n\n$146K less\noff list \u00b7 \u22120.6 pts\n\n30%\n35%\n40%\n45%\n50%\nKentworth",
+      "visibleLead": true,
+      "headerFacts": [
+        {
+          "label": "Discount off list",
+          "value": "41.6%"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "Deal size: Small deals",
+          "value": "47.5%"
+        },
+        {
+          "label": "Deal size: Mid-size deals",
+          "value": "40.9%"
+        },
+        {
+          "label": "Deal size: Large deals",
+          "value": "34.8%"
+        },
+        {
+          "label": "Business type: Renewal",
+          "value": "45.2%"
+        },
+        {
+          "label": "Business type: Existing",
+          "value": "41.1%"
+        },
+        {
+          "label": "Business type: New to product",
+          "value": "41.0%"
+        }
+      ],
+      "tileTitles": [
+        "Net $ per TiB",
+        "Average deal size"
+      ],
+      "nativeFacts": [
+        "Net $ per TiB$56421% under the book median ($714)",
+        "Average deal size$342K1,794 bookings \u00b7 $614.3M net"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "wl",
+      "record": {
+        "id": "wl",
+        "kind": "metric",
+        "big": {
+          "label": "Win rate \u00b7 all decided bids on record",
+          "value": "56%",
+          "foot": null,
+          "basis": "Win rate (%) \u00b7 all decided bids on record"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": false,
+          "claim": "Decided bids, with the recorded product and outcome context."
+        },
+        "ddl": {
+          "v": 1,
+          "claim": "Decided bids, with the recorded product and outcome context.",
+          "nativeClaim": "Kentworth has won 5 of its 9 decided bids since FY24 (56%) \u2014 $5.9M of the $10.1M bid.",
+          "basis": "Opportunities and win/loss registers through wl4Model(P-002, 'all'): 9 decided bids since FY24 by the fiscal quarter they closed (r3QKey); no-decision bids left out",
+          "trace": [
+            {
+              "shown": "$5.9M",
+              "label": "Won",
+              "n": 5,
+              "src": "wl4Model rate.wv"
+            },
+            {
+              "shown": "$4.3M",
+              "label": "Lost",
+              "n": 4,
+              "src": "wl4Model rate.lv"
+            },
+            {
+              "shown": "$1.1M",
+              "label": "FY24 Q2",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$2.1M",
+              "label": "FY24 Q3",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$926K",
+              "label": "FY24 Q4",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$2.5M",
+              "label": "FY26 Q2",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$1.3M",
+              "label": "FY26 Q3",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$284K / $596K",
+              "label": "FY27 Q1",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$1.2M",
+              "label": "FY27 Q2",
+              "src": "wl4Model dec by r3QKey(close date)"
+            },
+            {
+              "shown": "$3.2M / $284K",
+              "label": "FA-X70R3",
+              "n": "3 lost, 1 won",
+              "src": "wl4Model dec grouped by model"
+            },
+            {
+              "shown": "$1.1M / $2.1M",
+              "label": "FB-S200",
+              "n": "1 lost, 1 won",
+              "src": "wl4Model dec grouped by model"
+            },
+            {
+              "shown": "$0 / $2.5M",
+              "label": "FA-C70R4",
+              "n": "0 lost, 2 won",
+              "src": "wl4Model dec grouped by model"
+            },
+            {
+              "shown": "$0 / $926K",
+              "label": "CBS-V20",
+              "n": "0 lost, 1 won",
+              "src": "wl4Model dec grouped by model"
+            }
+          ]
+        },
+        "series": null,
+        "tab": [
+          "deals",
+          "Win/loss"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 5,
+          "span": "all history \u00b7 9 decided bids \u00b7 FY24\u2013FY27",
+          "cells": [
+            {
+              "k": "win rate, growth bids",
+              "v": "50%",
+              "s": "4 of 8 won \u00b7 new business 1 of 4"
+            },
+            {
+              "k": "won value",
+              "v": "$5.9M",
+              "s": "58% of the $10.1M decided"
+            },
+            {
+              "k": "lost value",
+              "v": "$4.3M",
+              "s": "4 bids \u00b7 no one reason leads"
+            },
+            {
+              "k": "median days to close",
+              "v": "145 won \u00b7 days 242 lost \u00b7 days",
+              "s": "similar 128 won \u00b7 171 lost"
+            },
+            {
+              "k": "renewal win rate",
+              "v": "100%",
+              "s": "1 of 1 renewal won"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "win rate, growth bids",
+            "title": "Win rate, growth bids",
+            "v": "50%",
+            "line": "4 of 8 won \u00b7 new business 1 of 4",
+            "shown": "4 of 8 won \u00b7 new business 1 of 4"
+          },
+          {
+            "k": "median days to close",
+            "title": "Median days to close",
+            "v": "145 won \u00b7 days 242 lost \u00b7 days",
+            "line": "similar 128 won \u00b7 171 lost",
+            "shown": "similar 128 won \u00b7 171 lost"
+          },
+          {
+            "k": "renewal win rate",
+            "title": "Renewal win rate",
+            "v": "100%",
+            "line": "1 of 1 renewal won",
+            "shown": "1 of 1 renewal won"
+          }
+        ],
+        "left": [
+          {
+            "k": "won value",
+            "v": "$5.9M"
+          },
+          {
+            "k": "lost value",
+            "v": "$4.3M"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "ddl-wl",
+          "trace": [
+            {
+              "shown": "$3.2M / $284K",
+              "label": "FA-X70R3",
+              "src": "wl4Model dec by model"
+            },
+            {
+              "shown": "$1.1M / $2.1M",
+              "label": "FB-S200",
+              "src": "wl4Model dec by model"
+            },
+            {
+              "shown": "$0 / $2.5M",
+              "label": "FA-C70R4",
+              "src": "wl4Model dec by model"
+            },
+            {
+              "shown": "$0 / $926K",
+              "label": "CBS-V20",
+              "src": "wl4Model dec by model"
+            },
+            {
+              "shown": "$1.2M",
+              "label": "FA-X70R3 expansion",
+              "id": "OPP-000064",
+              "line": "Pricing \u00b7 Cloud native",
+              "src": "wl4Model lost"
+            },
+            {
+              "shown": "$596K",
+              "label": "FA-X70R3 expansion",
+              "id": "OPP-000098",
+              "line": "Product / features \u00b7 Cloud native",
+              "src": "wl4Model lost"
+            },
+            {
+              "shown": "$1.3M",
+              "label": "FA-X70R3 refresh",
+              "id": "OPP-000056",
+              "line": "No immediate need \u00b7 Hitachi",
+              "src": "wl4Model lost"
+            },
+            {
+              "shown": "$1.1M",
+              "label": "FB-S200 new workload",
+              "id": "OPP-H0034",
+              "line": "Incumbent vendor \u00b7 HPE",
+              "src": "wl4Model lost"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": "ddl-wlq",
+          "trace": [
+            {
+              "shown": "$1.1M",
+              "label": "FY24 Q2",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$2.1M",
+              "label": "FY24 Q3",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$926K",
+              "label": "FY24 Q4",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$2.5M",
+              "label": "FY26 Q2",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$1.3M",
+              "label": "FY26 Q3",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$284K / $596K",
+              "label": "FY27 Q1",
+              "src": "wl4Model dec by r3QKey"
+            },
+            {
+              "shown": "$1.2M",
+              "label": "FY27 Q2",
+              "src": "wl4Model dec by r3QKey"
+            }
+          ]
+        },
+        "dch": 1,
+        "period": "All history \u00b7 9 decided bids \u00b7 FY24\u2013FY27",
+        "crumb": "Deals \u203a Win/loss",
+        "asof": "As of 18 Aug 2026",
+        "page": "11 / 19"
+      },
+      "claim": "Decided bids, with the recorded product and outcome context.",
+      "header": "Win rate \u00b7 all decided bids on record\n\n56%\n\nDecided bids by quarter closed \u00b7 $ won above, lost below\n\nFY24\n$1.1M\n$2.1M\n$926K\nFY25\nFY26\n$2.5M\n$1.3M\n$284K\n$596K\nFY27\n$1.2M\nWon\nLost",
+      "tiles": "Win rate, growth bids\n\n50%\n\n4 of 8 won \u00b7 new business 1 of 4\n\nMedian days to close\n\n145 won \u00b7 days242 lost \u00b7 days\n\nsimilar 128 won \u00b7 171 lost\n\nRenewal win rate\n\n100%\n\n1 of 1 renewal won",
+      "bottom": "By product model \u00b7 decided bids \u00b7 lost and won, $ and bids\n\nLost\nWon\n\nFA-X70R3\n$3.2M\n3 bids\n$284K\n1 bid\nFB-S200\n$1.1M\n1 bid\n$2.1M\n1 bid\nFA-C70R4\n$2.5M\n2 bids\nCBS-V20\n$926K\n1 bid\n\nThe 4 bids lost \u00b7 newest first \u00b7 the reason as recorded\n\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 May 2026\n\u201cpricing\u201d\n$1.2M\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 Feb 2026\n\u201cproduct / features\u201d\n$596K\nFA-X70R3 refresh\nFA-X70R3 \u00b7 vs Hitachi \u00b7 Oct 2025\n\u201cno immediate need\u201d\n$1.3M\nFB-S200 new workload\nFB-S200 \u00b7 vs HPE \u00b7 Jun 2023\n\u201cincumbent vendor\u201d\n$1.1M",
+      "visibleLead": true,
+      "headerFacts": [
+        {
+          "label": "Win rate",
+          "value": "56%"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "FA-X70R3",
+          "value": "$3.2M lost \u00b7 $284K won"
+        },
+        {
+          "label": "FB-S200",
+          "value": "$1.1M lost \u00b7 $2.1M won"
+        },
+        {
+          "label": "FA-C70R4",
+          "value": "$0 lost \u00b7 $2.5M won"
+        },
+        {
+          "label": "CBS-V20",
+          "value": "$0 lost \u00b7 $926K won"
+        },
+        {
+          "label": "FA-X70R3 expansion, May 2026",
+          "value": "$1.2M"
+        },
+        {
+          "label": "FA-X70R3 expansion, Feb 2026",
+          "value": "$596K"
+        },
+        {
+          "label": "FA-X70R3 refresh, Oct 2025",
+          "value": "$1.3M"
+        },
+        {
+          "label": "FB-S200 new workload, Jun 2023",
+          "value": "$1.1M"
+        }
+      ],
+      "tileTitles": [
+        "Win rate, growth bids",
+        "Median days to close",
+        "Renewal win rate"
+      ],
+      "nativeFacts": [
+        "Won$5.9M5 bids",
+        "Lost$4.3M4 bids",
+        "Lost most often onNo immediate need1 bid, level with another reason",
+        "Days to a win145the median, from open to close"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "fleet",
+      "record": {
+        "id": "fleet",
+        "kind": "metric",
+        "big": {
+          "label": "Installed arrays",
+          "value": "1,780",
+          "foot": null,
+          "basis": "Installed arrays \u00b7 as of 18 Aug 2026"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": true,
+          "claim": "The installed footprint, with age, capacity and reporting context."
+        },
+        "ddl": null,
+        "series": null,
+        "tab": [
+          "install-base",
+          "Fleet"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 57,
+          "span": "",
+          "cells": [
+            {
+              "k": "Install base health",
+              "v": "70 of 100",
+              "s": "Watch \u00b7 3 of 5 measures on track"
+            },
+            {
+              "k": "systems in service",
+              "v": "1,780",
+              "s": "5 families \u00b7 15 models"
+            },
+            {
+              "k": "raw capacity",
+              "v": "1190 PB",
+              "s": "899 PB usable on the reporting"
+            },
+            {
+              "k": "median age",
+              "v": "3.8 yrs",
+              "s": "634 past five years \u00b7 maturing"
+            },
+            {
+              "k": "not reporting",
+              "v": "28",
+              "s": "2% of the fleet \u00b7 out of sight"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "raw capacity",
+            "title": "Raw capacity",
+            "v": "1190 PB",
+            "line": "899 PB usable on the reporting",
+            "shown": "899 PB usable on the reporting"
+          },
+          {
+            "k": "median age",
+            "title": "Median age",
+            "v": "3.8 yrs",
+            "line": "634 past five years \u00b7 maturing",
+            "shown": "634 past five years \u00b7 maturing"
+          },
+          {
+            "k": "not reporting",
+            "title": "Not reporting",
+            "v": "28",
+            "line": "2% of the fleet \u00b7 out of sight",
+            "shown": "2% of the fleet \u00b7 out of sight"
+          }
+        ],
+        "left": [
+          {
+            "k": "Install base health",
+            "v": "70 of 100"
+          },
+          {
+            "k": "systems in service",
+            "v": "1,780"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "array-field",
+          "trace": [
+            {
+              "shown": "1,214",
+              "label": "In support",
+              "line": "68%",
+              "marks": 1214,
+              "src": "native key + native records"
+            },
+            {
+              "shown": "444",
+              "label": "End of life by FY28",
+              "line": "25%",
+              "marks": 444,
+              "src": "native key + native records"
+            },
+            {
+              "shown": "122",
+              "label": "Support lapsed",
+              "line": "7%",
+              "marks": 122,
+              "src": "native key + native records"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": null,
+          "err": null
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Install base \u203a Fleet",
+        "asof": "As of 18 Aug 2026",
+        "page": "13 / 19"
+      },
+      "claim": "The installed footprint, with age, capacity and reporting context.",
+      "header": "Installed arrays\n\n1,780",
+      "tiles": "Raw capacity\n\n1190 PB\n\n899 PB usable on the reporting\n\nMedian age\n\n3.8 yrs\n\n634 past five years \u00b7 maturing\n\nNot reporting\n\n28\n\n2% of the fleet \u00b7 out of sight",
+      "bottom": "Support status \u00b7 one mark an array\n\n1,214\nIn support\n68%\n\n444\nEnd of life by FY28\n25%\n\n122\nSupport lapsed\n7%",
+      "visibleLead": false,
+      "headerFacts": [
+        {
+          "label": "Installed arrays",
+          "value": "1,780"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "In support",
+          "value": "1,214"
+        },
+        {
+          "label": "End of life by FY28",
+          "value": "444"
+        },
+        {
+          "label": "Support lapsed",
+          "value": "122"
+        }
+      ],
+      "tileTitles": [
+        "Raw capacity",
+        "Median age",
+        "Not reporting"
+      ],
+      "nativeFacts": [
+        "Median age3.8 yearsthe oldest is 8.1 years",
+        "Support lapsed1227% of the installed base",
+        "End of life by FY2844425% of the installed base",
+        "Not phoning home28not reporting to Pure1"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "lc",
+      "record": {
+        "id": "lc",
+        "kind": "metric",
+        "big": {
+          "label": "Arrays \u00b7 support ends within 12 months",
+          "value": "399",
+          "foot": null,
+          "basis": "Arrays \u00b7 support ends within 12 months"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": true,
+          "claim": "Support-term expiry, with the renewal value and hardware context."
+        },
+        "ddl": null,
+        "series": null,
+        "tab": [
+          "install-base",
+          "Lifecycle"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 94,
+          "span": "",
+          "cells": [
+            {
+              "k": "Install base health",
+              "v": "70 of 100",
+              "s": "Watch \u00b7 3 of 5 measures on track"
+            },
+            {
+              "k": "Support coverage",
+              "v": "1,259 of 1,780",
+              "s": "Watch \u00b7 covered \u00b7 399 ending in 12 months \u00b7 122 lapsed"
+            },
+            {
+              "k": "systems ending support, next 12 mo",
+              "v": "399",
+              "s": "$30M support ARR on record \u00b7 to renew"
+            },
+            {
+              "k": "systems already lapsed",
+              "v": "122",
+              "s": "$8.7M support ARR on record \u00b7 to win back"
+            },
+            {
+              "k": "on Evergreen",
+              "v": "100%",
+              "s": "1,780 of 1,780 systems with a tier"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "Support ARR due",
+            "title": "Support ARR due",
+            "v": "$29.6M",
+            "line": "Within the next 12 months",
+            "shown": "Within the next 12 months"
+          },
+          {
+            "k": "Hardware ends first",
+            "title": "Hardware ends first",
+            "v": "650",
+            "line": "Across non-lapsed support records",
+            "shown": "Across non-lapsed support records"
+          },
+          {
+            "k": "On Evergreen",
+            "title": "On Evergreen",
+            "v": "100%",
+            "line": "Systems with a recorded tier",
+            "shown": "Systems with a recorded tier"
+          }
+        ],
+        "left": [],
+        "chart": {
+          "native": true,
+          "kind": "runway",
+          "trace": [
+            {
+              "shown": "122",
+              "label": "Lapsed",
+              "marks": 122,
+              "src": "native key + native field group"
+            },
+            {
+              "shown": "228",
+              "label": "Within 6 months",
+              "marks": 228,
+              "src": "native key + native field group"
+            },
+            {
+              "shown": "171",
+              "label": "6 to 12 months",
+              "marks": 171,
+              "src": "native key + native field group"
+            },
+            {
+              "shown": "1,259",
+              "label": "Later",
+              "marks": 1259,
+              "src": "native key + native field group"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": null,
+          "err": null
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Install base \u203a Lifecycle",
+        "asof": "As of 18 Aug 2026",
+        "page": "14 / 19"
+      },
+      "claim": "Support-term expiry, with the renewal value and hardware context.",
+      "header": "Arrays \u00b7 support ends within 12 months\n\n399",
+      "tiles": "Support ARR due\n\n$29.6M\n\nWithin the next 12 months\n\nHardware ends first\n\n650\n\nAcross non-lapsed support records\n\nOn Evergreen\n\n100%\n\nSystems with a recorded tier",
+      "bottom": "When support ends \u00b7 one mark an array, in time order\n\n122\nLapsed\n\n228\nWithin 6 months\n\n171\n6 to 12 months\n\n1,259\nLater\n\nToday",
+      "visibleLead": false,
+      "headerFacts": [
+        {
+          "label": "Arrays",
+          "value": "399"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "Lapsed",
+          "value": "122"
+        },
+        {
+          "label": "Within 6 months",
+          "value": "228"
+        },
+        {
+          "label": "6 to 12 months",
+          "value": "171"
+        },
+        {
+          "label": "Later",
+          "value": "1,259"
+        }
+      ],
+      "tileTitles": [
+        "Support ARR due",
+        "Hardware ends first",
+        "On Evergreen"
+      ],
+      "nativeFacts": [
+        "Within 6 months228$16.9M of support ARR",
+        "Lapsed122$8.7M of support ARR lapsed",
+        "Hardware ends first650end of life before the support term",
+        "Later than 12 months1,259support runs past the next year"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "cp",
+      "record": {
+        "id": "cp",
+        "kind": "metric",
+        "big": {
+          "label": "Usable capacity \u00b7 used on reporting arrays",
+          "value": "43%",
+          "foot": null,
+          "basis": "Usable capacity (%) \u00b7 used on reporting arrays, as of 18 Aug 2026"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": true,
+          "claim": "Usable capacity in use, with modelled runway and array-load context."
+        },
+        "ddl": null,
+        "series": null,
+        "tab": [
+          "install-base",
+          "Capacity"
+        ],
+        "strip": {
+          "err": null,
+          "ms": 50,
+          "span": "",
+          "cells": [
+            {
+              "k": "Install base health",
+              "v": "70 of 100",
+              "s": "Watch \u00b7 3 of 5 measures on track"
+            },
+            {
+              "k": "Capacity in use",
+              "v": "43%",
+              "s": "On track \u00b7 raw-capacity weighted \u00b7 1,752 of 1,780 arrays report"
+            },
+            {
+              "k": "Run-out, 12 months",
+              "v": "70 arrays",
+              "s": "On track \u00b7 of 1,752 with a projection \u00b7 13 within 6 months"
+            },
+            {
+              "k": "Array load",
+              "v": "9%",
+              "s": "On track \u00b7 157 of 1,752 arrays peak over 90%"
+            },
+            {
+              "k": "usable capacity free",
+              "v": "515 PB",
+              "s": "of 899 PB usable on 1,752 reporting arrays"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "Run-out, 12 months",
+            "title": "Run-out, 12 months",
+            "v": "70 arrays",
+            "line": "Modelled projection",
+            "shown": "Modelled projection"
+          },
+          {
+            "k": "Array load",
+            "title": "Array load",
+            "v": "9%",
+            "line": "On track \u00b7 157 of 1,752 arrays peak over 90%",
+            "shown": "On track \u00b7 157 of 1,752 arrays peak over 90%"
+          },
+          {
+            "k": "Usable capacity free",
+            "title": "Usable capacity free",
+            "v": "515 PB",
+            "line": "of 899 PB usable on 1,752 reporting arrays",
+            "shown": "of 899 PB usable on 1,752 reporting arrays"
+          },
+          {
+            "k": "Filling up",
+            "title": "Filling up",
+            "v": "1,278",
+            "line": "arrays more used than 30 days ago",
+            "shown": "arrays more used than 30 days ago"
+          }
+        ],
+        "left": [],
+        "chart": {
+          "native": true,
+          "kind": "capacity-field",
+          "trace": [
+            {
+              "shown": "1,390",
+              "label": "Under 60%",
+              "line": "79%",
+              "marks": 1390,
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "303",
+              "label": "60 to 79%",
+              "line": "17%",
+              "marks": 303,
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "51",
+              "label": "80 to 89%",
+              "line": "3%",
+              "marks": 51,
+              "src": "native band part (title)"
+            },
+            {
+              "shown": "8",
+              "label": "90% or more",
+              "line": "0%",
+              "marks": 8,
+              "src": "native band part (title)"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": null,
+          "err": null
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Install base \u203a Capacity",
+        "asof": "As of 18 Aug 2026",
+        "page": "15 / 19"
+      },
+      "claim": "Usable capacity in use, with modelled runway and array-load context.",
+      "header": "Usable capacity \u00b7 used on reporting arrays\n\n43%",
+      "tiles": "Run-out, 12 months\n\n70 arrays\n\nModelled projection\n\nArray load\n\n9%\n\nOn track \u00b7 157 of 1,752 arrays peak over 90%\n\nUsable capacity free\n\n515 PB\n\nof 899 PB usable on 1,752 reporting arrays\n\nFilling up\n\n1,278\n\narrays more used than 30 days ago",
+      "bottom": "Arrays by how full \u00b7 one mark a reporting array\n\n1,390\nUnder 60%\n79%\n\n303\n60 to 79%\n17%\n\n51\n80 to 89%\n3%\n\n8\n90% or more\n0%",
+      "visibleLead": false,
+      "headerFacts": [
+        {
+          "label": "Usable capacity",
+          "value": "43%"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "Under 60%",
+          "value": "1,390"
+        },
+        {
+          "label": "60 to 79%",
+          "value": "303"
+        },
+        {
+          "label": "80 to 89%",
+          "value": "51"
+        },
+        {
+          "label": "90% or more",
+          "value": "8"
+        }
+      ],
+      "tileTitles": [
+        "Run-out, 12 months",
+        "Array load",
+        "Usable capacity free",
+        "Filling up"
+      ],
+      "nativeFacts": [
+        "Usable capacity899.3 PB384.0 PB of it used",
+        "Raw capacity1.17 EBon the arrays that report",
+        "At 90% or more8arrays",
+        "Filling up1,278arrays more used than 30 days ago"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    },
+    {
+      "id": "svc",
+      "record": {
+        "id": "svc",
+        "kind": "metric",
+        "big": {
+          "label": "Open escalations",
+          "value": "14",
+          "foot": null,
+          "basis": "open escalations \u00b7 as of 18 Aug 2026"
+        },
+        "sup": [],
+        "hierarchy": {
+          "v": 1,
+          "primaryOnly": true,
+          "claim": "Active escalations, with the broader case-book context."
+        },
+        "ddl": null,
+        "series": null,
+        "tab": [
+          "service",
+          null
+        ],
+        "strip": {
+          "err": null,
+          "ms": 29,
+          "span": "",
+          "cells": [
+            {
+              "k": "Open today",
+              "v": "530",
+              "s": "of 5,682 cases since 18 Aug 2024"
+            },
+            {
+              "k": "Open now",
+              "v": "236",
+              "s": "opened more than a year ago \u00b7 of the 530 open \u00b7 77 at severity 1 or 2"
+            },
+            {
+              "k": "Who raises them",
+              "v": "14%",
+              "s": "raised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30"
+            },
+            {
+              "k": "How fast",
+              "v": "14.7 days",
+              "s": "median to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days \u00b7 7% reopened"
+            },
+            {
+              "k": "Where",
+              "v": "0.75",
+              "s": "customer cases per system at Fairview \u00b7 the most of 56 sites"
+            }
+          ]
+        },
+        "tiles": [
+          {
+            "k": "Open today",
+            "title": "Open today",
+            "v": "530",
+            "line": "of 5,682 cases since 18 Aug 2024",
+            "shown": "of 5,682 cases since 18 Aug 2024"
+          },
+          {
+            "k": "Who raises them",
+            "title": "Who raises them",
+            "v": "14%",
+            "line": "raised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30",
+            "shown": "raised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30"
+          },
+          {
+            "k": "How fast",
+            "title": "How fast",
+            "v": "14.7 days",
+            "line": "median to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days \u00b7 7% reopened",
+            "shown": "median to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days"
+          }
+        ],
+        "left": [
+          {
+            "k": "Open now",
+            "v": "236"
+          },
+          {
+            "k": "Where",
+            "v": "0.75"
+          }
+        ],
+        "chart": {
+          "native": true,
+          "kind": "escalation-plot",
+          "trace": [
+            {
+              "shown": "491 d",
+              "label": "ActiveDR promotion did not complete cleanly",
+              "line": "Level 2",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "490 d",
+              "label": "ActiveDR promotion did not complete cleanly",
+              "line": "Level 2",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "484 d",
+              "label": "Upgrade pre-check failing on cluster",
+              "line": "Level 1",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "483 d",
+              "label": "Upgrade pre-check failing on cluster",
+              "line": "Level 2",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "472 d",
+              "label": "Performance degradation following controller failover",
+              "line": "Level 1",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "401 d",
+              "label": "Unexpected latency spike during backup window",
+              "line": "Level 1",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "340 d",
+              "label": "Performance degradation following controller failover",
+              "line": "Executive",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "241 d",
+              "label": "Capacity reporting discrepancy in management console",
+              "line": "Level 2",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "239 d",
+              "label": "Upgrade pre-check failing on cluster",
+              "line": "Level 1",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "229 d",
+              "label": "Performance degradation following controller failover",
+              "line": "Level 2",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "225 d",
+              "label": "Unexpected latency spike during backup window",
+              "line": "Executive",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "186 d",
+              "label": "Unexpected latency spike during backup window",
+              "line": "Executive",
+              "src": "native escalation row"
+            },
+            {
+              "shown": "3",
+              "label": "Executive",
+              "src": "native key"
+            },
+            {
+              "shown": "5",
+              "label": "Level 2",
+              "src": "native key"
+            },
+            {
+              "shown": "6",
+              "label": "Level 1",
+              "src": "native key"
+            },
+            {
+              "shown": "0",
+              "label": "axis",
+              "src": "native axis"
+            },
+            {
+              "shown": "100",
+              "label": "axis",
+              "src": "native axis"
+            },
+            {
+              "shown": "200",
+              "label": "axis",
+              "src": "native axis"
+            },
+            {
+              "shown": "300",
+              "label": "axis",
+              "src": "native axis"
+            },
+            {
+              "shown": "400",
+              "label": "axis",
+              "src": "native axis"
+            },
+            {
+              "shown": "500",
+              "label": "axis",
+              "src": "native axis"
+            }
+          ]
+        },
+        "bandH": 432,
+        "lead": {
+          "kind": null,
+          "err": null
+        },
+        "dch": 1,
+        "period": null,
+        "crumb": "Service \u203a Service",
+        "asof": "As of 18 Aug 2026",
+        "page": "18 / 19"
+      },
+      "claim": "Active escalations, with the broader case-book context.",
+      "header": "Open escalations\n\n14",
+      "tiles": "Open today\n\n530\n\nof 5,682 cases since 18 Aug 2024\n\nWho raises them\n\n14%\n\nraised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30\n\nHow fast\n\n14.7 days\n\nmedian to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days",
+      "bottom": "Open escalations \u00b7 days open\n\nExecutive\n3\nLevel 2\n5\nLevel 1\n6\nand 2 more, newer than these\nActiveDR promotion did not complete cleanly\n491 d\nActiveDR promotion did not complete cleanly\n490 d\nUpgrade pre-check failing on cluster\n484 d\nUpgrade pre-check failing on cluster\n483 d\nPerformance degradation following controller failover\n472 d\nUnexpected latency spike during backup window\n401 d\n0\n100\n200\n300\n400\n500\nPerformance degradation following controller failover\n340 d\nCapacity reporting discrepancy in management console\n241 d\nUpgrade pre-check failing on cluster\n239 d\nPerformance degradation following controller failover\n229 d\nUnexpected latency spike during backup window\n225 d\nUnexpected latency spike during backup window\n186 d\n0\n100\n200\n300\n400\n500",
+      "visibleLead": false,
+      "headerFacts": [
+        {
+          "label": "Open escalations",
+          "value": "14"
+        }
+      ],
+      "bottomFacts": [
+        {
+          "label": "ActiveDR promotion did not complete cleanly, 491 d",
+          "value": "491 d"
+        },
+        {
+          "label": "ActiveDR promotion did not complete cleanly, 490 d",
+          "value": "490 d"
+        },
+        {
+          "label": "Upgrade pre-check failing on cluster, 484 d",
+          "value": "484 d"
+        },
+        {
+          "label": "Upgrade pre-check failing on cluster, 483 d",
+          "value": "483 d"
+        },
+        {
+          "label": "Performance degradation following controller failover, 472 d",
+          "value": "472 d"
+        },
+        {
+          "label": "Unexpected latency spike during backup window, 401 d",
+          "value": "401 d"
+        },
+        {
+          "label": "Performance degradation following controller failover, 340 d",
+          "value": "340 d"
+        },
+        {
+          "label": "Capacity reporting discrepancy in management console, 241 d",
+          "value": "241 d"
+        },
+        {
+          "label": "Upgrade pre-check failing on cluster, 239 d",
+          "value": "239 d"
+        },
+        {
+          "label": "Performance degradation following controller failover, 229 d",
+          "value": "229 d"
+        },
+        {
+          "label": "Unexpected latency spike during backup window, 225 d",
+          "value": "225 d"
+        },
+        {
+          "label": "Unexpected latency spike during backup window, 186 d",
+          "value": "186 d"
+        }
+      ],
+      "tileTitles": [
+        "Open today",
+        "Who raises them",
+        "How fast"
+      ],
+      "nativeFacts": [
+        "Sev 1 cases open5right now",
+        "Open cases530of 5,682 on record, all severities",
+        "Oldest escalation491 daysLevel 2",
+        "Escalations on record5514 open now"
+      ],
+      "frame": true,
+      "footer": true,
+      "drill": true,
+      "mesh": true,
+      "bk": {
+        "title": null,
+        "header": null,
+        "tiles": null,
+        "bottom": null
+      }
+    }
+  ],
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "count": 8,
+      "slides": [
+        {
+          "id": "ch-fin",
+          "record": {
+            "id": "ch-fin",
+            "kind": "area",
+            "bandH": 432,
+            "crumb": "Finance",
+            "asof": "As of 18 Aug 2026",
+            "page": "04 / 08",
+            "area": "fin",
+            "lead": null,
+            "leadRow": "ltv",
+            "drill": [
+              "revenue",
+              "CLV"
+            ],
+            "rows": [
+              {
+                "id": "ltv",
+                "tab": "ltv",
+                "k": "CLV",
+                "fig": "$550.5M",
+                "unit": "",
+                "cap": "modelled lifetime value, net of cost",
+                "chip": "The highest of 49 accounts",
+                "role": "big"
+              },
+              {
+                "id": "bk",
+                "tab": "bk",
+                "k": "Bookings",
+                "fig": "$55.2M",
+                "unit": "",
+                "cap": "net bookings, last 12 months",
+                "chip": "",
+                "role": "sup"
+              },
+              {
+                "id": "rn",
+                "tab": "rn",
+                "k": "Renewals",
+                "fig": "$9.1M",
+                "unit": "",
+                "cap": "renewals due in the next 12 months",
+                "chip": "",
+                "role": "sup"
+              }
+            ],
+            "index": [
+              {
+                "name": "CLV",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Bookings",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Renewals",
+                "st": "on",
+                "em": "On this slide"
+              }
+            ],
+            "tiles": [
+              {
+                "tab": "bk",
+                "k": "average booking",
+                "v": "$339K",
+                "line": "from $49K to $1.2M",
+                "shown": "from $49K to $1.2M"
+              },
+              {
+                "tab": "rn",
+                "k": "renewal rate",
+                "v": "83%",
+                "line": "126 of 152 kept",
+                "shown": "126 of 152 kept"
+              },
+              {
+                "tab": "bk",
+                "k": "partner sourced bookings %",
+                "v": "20%",
+                "line": "68 of 334 bookings through partners",
+                "shown": "68 of 334 bookings through partners"
+              },
+              {
+                "tab": "rn",
+                "k": "on-time renewal rate",
+                "v": "86%",
+                "line": "204 of 238 renewed by the end of the quarter they were due",
+                "shown": "204 of 238"
+              }
+            ],
+            "tile_tabs": [
+              "bk",
+              "rn"
+            ],
+            "strip_errors": [],
+            "chart": {
+              "native": true,
+              "kind": "band",
+              "metric": "ltv",
+              "trace": [
+                {
+                  "shown": "$614.3M",
+                  "label": "Realised",
+                  "line": "",
+                  "src": "native area strip part (title)"
+                },
+                {
+                  "shown": "$342.3M",
+                  "label": "Contracted",
+                  "line": "",
+                  "src": "native area strip part (title)"
+                },
+                {
+                  "shown": "$266.7M",
+                  "label": "Expected",
+                  "line": "",
+                  "src": "native area strip part (title)"
+                }
+              ]
+            },
+            "dch": 1,
+            "exhibit": {
+              "bigW": 547,
+              "gap": 64,
+              "tight": false
+            }
+          },
+          "claim": "CLV \u00b7 Bookings \u00b7 Renewals",
+          "header": "CLV\n\n$550.5M\n\nmodelled lifetime value, net of cost\n\nThe highest of 49 accounts\n\nBookings\n\n$55.2M\n\nnet bookings, last 12 months\n\nRenewals\n\n$9.1M\n\nrenewals due in the next 12 months",
+          "tiles": "Average booking\n\n$339K\n\nfrom $49K to $1.2M\n\nRenewal rate\n\n83%\n\n126 of 152 kept\n\nPartner sourced bookings %\n\n20%\n\n68 of 334 bookings through partners\n\nOn-time renewal rate\n\n86%\n\n204 of 238",
+          "bottom": "By stage, one $ base\n\n$614.3M\nRealised\n$342.3M\nContracted\n$266.7M\nExpected",
+          "visibleLead": false,
+          "headerFacts": [
+            {
+              "label": "CLV",
+              "value": "$550.5M"
+            },
+            {
+              "label": "Bookings",
+              "value": "$55.2M"
+            },
+            {
+              "label": "Renewals",
+              "value": "$9.1M"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Realised",
+              "value": "$614.3M"
+            },
+            {
+              "label": "Contracted",
+              "value": "$342.3M"
+            },
+            {
+              "label": "Expected",
+              "value": "$266.7M"
+            }
+          ],
+          "tileTitles": [
+            "Average booking",
+            "Renewal rate",
+            "Partner sourced bookings %",
+            "On-time renewal rate"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-deals",
+          "record": {
+            "id": "ch-deals",
+            "kind": "area",
+            "bandH": 432,
+            "crumb": "Deals",
+            "asof": "As of 18 Aug 2026",
+            "page": "05 / 08",
+            "area": "deals",
+            "lead": null,
+            "leadRow": "pipe",
+            "drill": [
+              "deals",
+              "Pipeline"
+            ],
+            "rows": [
+              {
+                "id": "pipe",
+                "tab": "pipe",
+                "k": "Pipeline",
+                "fig": "$16.6M",
+                "unit": "",
+                "cap": "open pipeline",
+                "chip": "9 open deals",
+                "role": "big"
+              },
+              {
+                "id": "pr",
+                "tab": "pr",
+                "k": "Pricing",
+                "fig": "42%",
+                "unit": "",
+                "cap": "off list, every booking",
+                "chip": "",
+                "role": "sup"
+              },
+              {
+                "id": "wl",
+                "tab": "wl",
+                "k": "Win/loss",
+                "fig": "56%",
+                "unit": "",
+                "cap": "of decided bids won",
+                "chip": "",
+                "role": "sup"
+              }
+            ],
+            "index": [
+              {
+                "name": "Pipeline",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Pricing",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Win/loss",
+                "st": "on",
+                "em": "On this slide"
+              }
+            ],
+            "tiles": [
+              {
+                "tab": "pipe",
+                "k": "In advanced stages",
+                "v": "48%",
+                "line": "$7.9M \u00b7 4 deals",
+                "shown": null
+              },
+              {
+                "tab": "pr",
+                "k": "net $ per TiB",
+                "v": "$564",
+                "line": "21% under the book median ($714)",
+                "shown": "21% under the book median ($714)"
+              },
+              {
+                "tab": "wl",
+                "k": "win rate, growth bids",
+                "v": "50%",
+                "line": "4 of 8 won \u00b7 new business 1 of 4",
+                "shown": "4 of 8 won \u00b7 new business 1 of 4"
+              },
+              {
+                "tab": "pipe",
+                "k": "Quality pipeline",
+                "v": "45%",
+                "line": "$7.4M \u00b7 4 deals",
+                "shown": null
+              }
+            ],
+            "tile_tabs": [
+              "pipe",
+              "pr",
+              "wl"
+            ],
+            "strip_errors": [],
+            "chart": {
+              "native": true,
+              "kind": "band",
+              "metric": "pipe",
+              "trace": [
+                {
+                  "shown": "$12.0M",
+                  "label": "Growth",
+                  "line": "",
+                  "src": "native area strip part (title)"
+                },
+                {
+                  "shown": "$4.6M",
+                  "label": "Renewals",
+                  "line": "",
+                  "src": "native area strip part (title)"
+                }
+              ]
+            },
+            "dch": 1,
+            "exhibit": {
+              "bigW": 472,
+              "gap": 64,
+              "tight": false
+            }
+          },
+          "claim": "Pipeline \u00b7 Pricing \u00b7 Win/loss",
+          "header": "Pipeline\n\n$16.6M\n\nopen pipeline\n\n9 open deals\n\nPricing\n\n42%\n\noff list, every booking\n\nWin/loss\n\n56%\n\nof decided bids won",
+          "tiles": "In advanced stages\n\n48%\n\nNet $ per TiB\n\n$564\n\n21% under the book median ($714)\n\nWin rate, growth bids\n\n50%\n\n4 of 8 won \u00b7 new business 1 of 4\n\nQuality pipeline\n\n45%",
+          "bottom": "By kind, one $ base\n\n$12.0M\nGrowth\n$4.6M\nRenewals",
+          "visibleLead": false,
+          "headerFacts": [
+            {
+              "label": "Pipeline",
+              "value": "$16.6M"
+            },
+            {
+              "label": "Pricing",
+              "value": "42%"
+            },
+            {
+              "label": "Win/loss",
+              "value": "56%"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Growth",
+              "value": "$12.0M"
+            },
+            {
+              "label": "Renewals",
+              "value": "$4.6M"
+            }
+          ],
+          "tileTitles": [
+            "In advanced stages",
+            "Net $ per TiB",
+            "Win rate, growth bids",
+            "Quality pipeline"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-ib",
+          "record": {
+            "id": "ch-ib",
+            "kind": "area",
+            "bandH": 432,
+            "crumb": "Install base",
+            "asof": "As of 18 Aug 2026",
+            "page": "06 / 08",
+            "area": "ib",
+            "lead": null,
+            "leadRow": "fleet",
+            "drill": [
+              "install-base",
+              "Fleet"
+            ],
+            "rows": [
+              {
+                "id": "fleet",
+                "tab": "fleet",
+                "k": "Fleet",
+                "fig": "1,780",
+                "unit": "",
+                "cap": "arrays installed",
+                "chip": "Median age 3.8 years",
+                "role": "big"
+              },
+              {
+                "id": "lc",
+                "tab": "lc",
+                "k": "Lifecycle",
+                "fig": "399",
+                "unit": "",
+                "cap": "arrays whose support ends within 12 months",
+                "chip": "",
+                "role": "sup"
+              },
+              {
+                "id": "cp",
+                "tab": "cp",
+                "k": "Capacity",
+                "fig": "43%",
+                "unit": "",
+                "cap": "of usable capacity used",
+                "chip": "",
+                "role": "sup"
+              },
+              {
+                "id": "rel",
+                "tab": "rel",
+                "k": "Reliability",
+                "fig": "76%",
+                "unit": "",
+                "cap": "of licenses kept every promise",
+                "chip": "",
+                "role": "sup"
+              }
+            ],
+            "index": [
+              {
+                "name": "Fleet",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Lifecycle",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Capacity",
+                "st": "on",
+                "em": "On this slide"
+              },
+              {
+                "name": "Reliability",
+                "st": "on",
+                "em": "On this slide"
+              }
+            ],
+            "tiles": [
+              {
+                "tab": "fleet",
+                "k": "Install base health",
+                "v": "70 of 100",
+                "line": "Watch \u00b7 3 of 5 measures on track",
+                "shown": null
+              },
+              {
+                "tab": "lc",
+                "k": "Support coverage",
+                "v": "1,259 of 1,780",
+                "line": "Watch \u00b7 covered \u00b7 399 ending in 12 months \u00b7 122 lapsed",
+                "shown": "Watch \u00b7 covered \u00b7 399 ending in 12 months"
+              },
+              {
+                "tab": "cp",
+                "k": "Run-out, 12 months",
+                "v": "70 arrays",
+                "line": "On track \u00b7 of 1,752 with a projection \u00b7 13 within 6 months",
+                "shown": "On track \u00b7 of 1,752 with a projection"
+              },
+              {
+                "tab": "fleet",
+                "k": "raw capacity",
+                "v": "1190 PB",
+                "line": "899 PB usable on the reporting",
+                "shown": null
+              }
+            ],
+            "tile_tabs": [
+              "fleet",
+              "lc",
+              "cp"
+            ],
+            "strip_errors": [],
+            "chart": {
+              "native": true,
+              "kind": "field",
+              "metric": "fleet",
+              "trace": [
+                {
+                  "shown": "1,214",
+                  "label": "In support",
+                  "marks": 1214,
+                  "src": "native area strip part (title)"
+                },
+                {
+                  "shown": "444",
+                  "label": "End of life by FY28",
+                  "marks": 444,
+                  "src": "native area strip part (title)"
+                },
+                {
+                  "shown": "122",
+                  "label": "Support lapsed",
+                  "marks": 122,
+                  "src": "native area strip part (title)"
+                }
+              ]
+            },
+            "dch": 1,
+            "exhibit": {
+              "bigW": 380,
+              "gap": 64,
+              "tight": false
+            }
+          },
+          "claim": "76% of licenses kept every promise.",
+          "header": "Fleet\n\n1,780\n\narrays installed\n\nMedian age 3.8 years\n\nLifecycle\n\n399\n\narrays whose support ends within 12 months\n\nCapacity\n\n43%\n\nof usable capacity used\n\nReliability\n\n76%\n\nof licenses kept every promise",
+          "tiles": "Install base health\n\n70 of 100\n\nSupport coverage\n\n1,259 of 1,780\n\nWatch \u00b7 covered \u00b7 399 ending in 12 months\n\nRun-out, 12 months\n\n70 arrays\n\nOn track \u00b7 of 1,752 with a projection\n\nRaw capacity\n\n1190 PB",
+          "bottom": "By support status, one mark an array\n\n1,214\nIn support\n\n444\nEnd of life by FY28\n\n122\nSupport lapsed",
+          "visibleLead": false,
+          "headerFacts": [
+            {
+              "label": "Fleet",
+              "value": "1,780"
+            },
+            {
+              "label": "Lifecycle",
+              "value": "399"
+            },
+            {
+              "label": "Capacity",
+              "value": "43%"
+            },
+            {
+              "label": "Reliability",
+              "value": "76%"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "In support",
+              "value": "1,214"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "444"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "122"
+            }
+          ],
+          "tileTitles": [
+            "Install base health",
+            "Support coverage",
+            "Run-out, 12 months",
+            "Raw capacity"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-svc",
+          "record": {
+            "id": "ch-svc",
+            "kind": "area",
+            "bandH": 432,
+            "crumb": "Service",
+            "asof": "As of 18 Aug 2026",
+            "page": "07 / 08",
+            "area": "svc",
+            "lead": null,
+            "leadRow": "esc",
+            "drill": [
+              "service",
+              null
+            ],
+            "rows": [
+              {
+                "id": "esc",
+                "tab": "svc",
+                "k": "Escalations",
+                "fig": "14",
+                "unit": "",
+                "cap": "open escalations",
+                "chip": "5 Sev 1 cases open",
+                "role": "big"
+              },
+              {
+                "id": "cases",
+                "tab": "svc",
+                "k": "Cases",
+                "fig": "698",
+                "unit": "",
+                "cap": "cases opened in the last 90 days",
+                "chip": "",
+                "role": "sup"
+              },
+              {
+                "id": "cx",
+                "tab": "svc",
+                "k": "Experience",
+                "fig": "3.8",
+                "unit": "/ 5",
+                "cap": "case satisfaction, last 12 months",
+                "chip": "",
+                "role": "sup"
+              }
+            ],
+            "index": [
+              {
+                "name": "Service",
+                "st": "on",
+                "em": "On this slide"
+              }
+            ],
+            "tiles": [
+              {
+                "tab": "svc",
+                "k": "Open now",
+                "v": "236",
+                "line": "opened more than a year ago \u00b7 of the 530 open \u00b7 77 at severity 1 or 2",
+                "shown": "opened more than a year ago \u00b7 of the 530 open"
+              },
+              {
+                "tab": "svc",
+                "k": "Who raises them",
+                "v": "14%",
+                "line": "raised by the customer \u00b7 819 of 5,682 \u00b7 0.47 per system, peers 0.30",
+                "shown": "raised by the customer \u00b7 819 of 5,682"
+              },
+              {
+                "tab": "svc",
+                "k": "How fast",
+                "v": "14.7 days",
+                "line": "median to close the customer\u2019s cases \u00b7 the systems\u2019 6.0 days \u00b7 7% reopened",
+                "shown": "median to close the customer\u2019s cases"
+              },
+              {
+                "tab": "svc",
+                "k": "Open today",
+                "v": "530",
+                "line": "of 5,682 cases since 18 Aug 2024",
+                "shown": "of 5,682 cases since 18 Aug 2024"
+              }
+            ],
+            "tile_tabs": [
+              "svc"
+            ],
+            "strip_errors": [],
+            "chart": {
+              "native": true,
+              "kind": "escalation-days",
+              "metric": "esc",
+              "trace": [
+                {
+                  "shown": "0 days \u2026 491 days open",
+                  "label": "axis",
+                  "src": "native track labels"
+                },
+                {
+                  "shown": "14 marks",
+                  "label": "Escalations",
+                  "src": "native track marks (count = 14)"
+                },
+                {
+                  "shown": "The oldest open 491 days",
+                  "label": "oldest",
+                  "src": "native row fact"
+                }
+              ]
+            },
+            "dch": 1,
+            "exhibit": {
+              "bigW": 380,
+              "gap": 64,
+              "tight": false
+            }
+          },
+          "claim": "Escalations \u00b7 Cases \u00b7 Experience",
+          "header": "Escalations\n\n14\n\nopen escalations\n\n5 Sev 1 cases open\n\nCases\n\n698\n\ncases opened in the last 90 days\n\nExperience\n\n3.8/ 5\n\ncase satisfaction, last 12 months",
+          "tiles": "Open now\n\n236\n\nopened more than a year ago \u00b7 of the 530 open\n\nWho raises them\n\n14%\n\nraised by the customer \u00b7 819 of 5,682\n\nHow fast\n\n14.7 days\n\nmedian to close the customer\u2019s cases\n\nOpen today\n\n530\n\nof 5,682 cases since 18 Aug 2024",
+          "bottom": "One mark an escalation, by days open\n\n0 days\n491 days open\n\nThe oldest open 491 days",
+          "visibleLead": false,
+          "headerFacts": [
+            {
+              "label": "Escalations",
+              "value": "14"
+            },
+            {
+              "label": "Cases",
+              "value": "698"
+            },
+            {
+              "label": "Experience",
+              "value": "3.8 / 5"
+            }
+          ],
+          "bottomFacts": [],
+          "tileTitles": [
+            "Open now",
+            "Who raises them",
+            "How fast",
+            "Open today"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "count": 20,
+      "slides": [
+        {
+          "id": "p-book",
+          "record": {
+            "id": "p-book",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Overview \u203a Where the book sits",
+            "asof": "As of 18 Aug 2026",
+            "page": "03 / 20",
+            "agg": "book",
+            "big": {
+              "label": "Bookings, 12 months",
+              "value": "$57.7M",
+              "foot": "169 bookings"
+            },
+            "sup": [
+              {
+                "k": "Renewals due, next 12 months",
+                "v": "$10.1M",
+                "d": "101 renewals"
+              },
+              {
+                "k": "Open pipeline",
+                "v": "$20.7M",
+                "d": "13 open deals"
+              }
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Bookings, 12 months",
+                  "shown": "$55.2M",
+                  "share": "96%",
+                  "label": "Kentworth Biosciences",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Bookings, 12 months",
+                  "shown": "$2.5M",
+                  "share": "4%",
+                  "label": "Granholm Logistics",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Renewals due, next 12 months",
+                  "shown": "$9.1M",
+                  "share": "90%",
+                  "label": "Kentworth Biosciences",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Renewals due, next 12 months",
+                  "shown": "$962K",
+                  "share": "10%",
+                  "label": "Granholm Logistics",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Open pipeline",
+                  "shown": "$16.6M",
+                  "share": "80%",
+                  "label": "Kentworth Biosciences",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Open pipeline",
+                  "shown": "$4.1M",
+                  "share": "20%",
+                  "label": "Granholm Logistics",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                }
+              ]
+            }
+          },
+          "claim": "Each figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.",
+          "header": null,
+          "tiles": null,
+          "bottom": "Each figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$55.2M\nKentworth Biosciences \u00b7 96%\nGranholm Logistics\n$2.5M \u00b7 4%\n\nRenewals due, next 12 months\n\n$9.1M\nKentworth Biosciences \u00b7 90%\n$962K\n10%\nGranholm Logistics\n$962K \u00b7 10%\n\nOpen pipeline\n\n$16.6M\nKentworth Biosciences \u00b7 80%\n$4.1M\nGranholm Logistics \u00b7 20%\nKentworth Biosciences\nGranholm Logistics",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$55.2M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$2.5M"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$9.1M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$962K"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$16.6M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$4.1M"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "fleet",
+          "record": {
+            "id": "fleet",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Fleet",
+            "asof": "As of 18 Aug 2026",
+            "page": "14 / 20",
+            "agg": "metric",
+            "big": {
+              "label": "Arrays installed \u00b7 In all",
+              "value": "1,845",
+              "foot": "123 with support lapsed"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "1,214",
+                  "label": "In support",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "444",
+                  "label": "End of life by FY28",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "122",
+                  "label": "Support lapsed",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "47",
+                  "label": "In support",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "17",
+                  "label": "End of life by FY28",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "1",
+                  "label": "Support lapsed",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "1,261",
+                  "label": "In support",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "461",
+                  "label": "End of life by FY28",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "123",
+                  "label": "Support lapsed",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Arrays installed, account by account, each read as its own Fleet tab reads it; an account the same colour on every slide.",
+          "header": "Arrays installed \u00b7 In all\n\n1,845\n\n123 with support lapsed\n\nIn all \u00b7 what it is made of\n\n1,261\n461\nIn support\n1,261\nEnd of life by FY28\n461\nSupport lapsed\n123",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 1,780\n\n1,214\nIn support\n444\nEnd of life by FY28\nSupport lapsed\n122\nSupport lapsed\n122\n\nGranholm Logistics \u00b7 65\n\n47\nIn support\n17\nEnd of life by FY28\nSupport lapsed\n1",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Arrays installed",
+              "value": "1,845"
+            },
+            {
+              "label": "In support",
+              "value": "1,261"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "461"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "123"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "In support",
+              "value": "1,214"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "444"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "122"
+            },
+            {
+              "label": "In support",
+              "value": "47"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "17"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "1"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "lc",
+          "record": {
+            "id": "lc",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Lifecycle",
+            "asof": "As of 18 Aug 2026",
+            "page": "15 / 20",
+            "agg": "metric",
+            "big": {
+              "label": "Support ends within 12 months \u00b7 In all",
+              "value": "407",
+              "foot": "232 within 6 months"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "228",
+                  "label": "Within 6 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "171",
+                  "label": "6 to 12 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "1,259",
+                  "label": "Later",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "122",
+                  "label": "Lapsed",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "4",
+                  "label": "Within 6 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "4",
+                  "label": "6 to 12 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "56",
+                  "label": "Later",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "1",
+                  "label": "Lapsed",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "232",
+                  "label": "Within 6 months",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "175",
+                  "label": "6 to 12 months",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "1,315",
+                  "label": "Later",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "123",
+                  "label": "Lapsed",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Support ends within 12 months, account by account, each read as its own Lifecycle tab reads it; an account the same colour on every slide.",
+          "header": "Support ends within 12 months \u00b7 In all\n\n407\n\n232 within 6 months\n\nIn all \u00b7 what it is made of\n\n232\n175\n1,315\nWithin 6 months\n232\n6 to 12 months\n175\nLater\n1,315\nLapsed\n123",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 399\n\n228\nWithin 6 months\n171\n6 to 12 months\n1,259\nLater\nLapsed\n122\n\nGranholm Logistics \u00b7 8\n\n4\n4\n56\nLater\nWithin 6 months\n4\n6 to 12 months\n4\nLapsed\n1",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Support ends within 12 months",
+              "value": "407"
+            },
+            {
+              "label": "Within 6 months",
+              "value": "232"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "175"
+            },
+            {
+              "label": "Later",
+              "value": "1,315"
+            },
+            {
+              "label": "Lapsed",
+              "value": "123"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Within 6 months",
+              "value": "228"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "171"
+            },
+            {
+              "label": "Later",
+              "value": "1,259"
+            },
+            {
+              "label": "Lapsed",
+              "value": "122"
+            },
+            {
+              "label": "Within 6 months",
+              "value": "4"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "4"
+            },
+            {
+              "label": "Later",
+              "value": "56"
+            },
+            {
+              "label": "Lapsed",
+              "value": "1"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "cp",
+          "record": {
+            "id": "cp",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Capacity",
+            "asof": "As of 18 Aug 2026",
+            "page": "16 / 20",
+            "agg": "metric",
+            "big": {
+              "label": "Usable capacity used \u00b7 Across the portfolio",
+              "value": "43%",
+              "foot": "8 arrays 90% full or more"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "The spread",
+                "v": "6 points",
+                "s": null
+              }
+            ],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "48",
+                  "label": "Under 60%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "13",
+                  "label": "60 to 79%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "4",
+                  "label": "80 to 89%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "1,390",
+                  "label": "Under 60%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "303",
+                  "label": "60 to 79%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "51",
+                  "label": "80 to 89%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "8",
+                  "label": "90% or more",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "1,438",
+                  "label": "Under 60%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "316",
+                  "label": "60 to 79%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "55",
+                  "label": "80 to 89%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "8",
+                  "label": "90% or more",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Usable capacity used, account by account, each read as its own Capacity tab reads it; an account the same colour on every slide.",
+          "header": "Usable capacity used \u00b7 Across the portfolio\n\n43%\n\n8 arrays 90% full or more\n\nAcross the portfolio \u00b7 what it is made of\n\n1,438\n316\nUnder 60%\n1,438\n60 to 79%\n316\n80 to 89%\n55\n90% or more\n8",
+          "tiles": "The spread\n\n6 points",
+          "bottom": "Account by account \u00b7 each band its own whole\n\nGranholm Logistics \u00b7 49%\n\n48\nUnder 60%\n13\n60 to 79%\n4\n80 to 89%\n\nKentworth Biosciences \u00b7 43%\n\n1,390\nUnder 60%\n303\n60 to 79%\n80 to 89%\n51\n90% or more\n8",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Usable capacity used",
+              "value": "43%"
+            },
+            {
+              "label": "Under 60%",
+              "value": "1,438"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "316"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "55"
+            },
+            {
+              "label": "90% or more",
+              "value": "8"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Under 60%",
+              "value": "48"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "13"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "4"
+            },
+            {
+              "label": "Under 60%",
+              "value": "1,390"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "303"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "51"
+            },
+            {
+              "label": "90% or more",
+              "value": "8"
+            }
+          ],
+          "tileTitles": [
+            "The spread"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "rn",
+          "record": {
+            "id": "rn",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Finance \u203a Renewals",
+            "asof": "As of 18 Aug 2026",
+            "page": "08 / 20",
+            "agg": "metric",
+            "big": {
+              "label": "Renewals due, next 12 months \u00b7 In all",
+              "value": "$10.1M",
+              "foot": "101 renewals due in the next 12 months"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "$3.8M",
+                  "label": "Not started",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "$2.9M",
+                  "label": "Quote in progress",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "$2.1M",
+                  "label": "Quote delivered",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Kentworth Biosciences",
+                  "shown": "$327K",
+                  "label": "Not available to renew",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "$180K",
+                  "label": "Not started",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "$356K",
+                  "label": "Quote in progress",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Granholm Logistics",
+                  "shown": "$426K",
+                  "label": "Quote delivered",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "$4.0M",
+                  "label": "Not started",
+                  "line": "39 renewals",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "$3.2M",
+                  "label": "Quote in progress",
+                  "line": "31 renewals",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "$2.5M",
+                  "label": "Quote delivered",
+                  "line": "24 renewals",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "$327K",
+                  "label": "Not available to renew",
+                  "line": "7 renewals",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Renewals due, next 12 months, account by account, each read as its own Renewals tab reads it; an account the same colour on every slide.",
+          "header": "Renewals due, next 12 months \u00b7 In all\n\n$10.1M\n\n101 renewals due in the next 12 months\n\nIn all \u00b7 what it is made of\n\n$4.0M\n$3.2M\n$2.5M\nNot started\n$4.0M\nQuote in progress\n$3.2M\nQuote delivered\n$2.5M\nNot available to renew\n$327K",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nKentworth Biosciences \u00b7 $9.1M\n\n$3.8M\nNot started \u00b7 37 renewals\n$2.9M\nQuote in progress \u00b7 27 renewals\n$2.1M\nQuote delivered \u00b7 21 renewals\nNot available to renew\n$327K \u00b7 7 renewals\n\nGranholm Logistics \u00b7 $962K\n\n$180K\nNot started \u00b7 2 renewals\n$356K\nQuote in progress \u00b7 4 renewals\n$426K\nQuote delivered \u00b7 3 renewals",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Renewals due, next 12 months",
+              "value": "$10.1M"
+            },
+            {
+              "label": "Not started",
+              "value": "$4.0M"
+            },
+            {
+              "label": "Quote in progress",
+              "value": "$3.2M"
+            },
+            {
+              "label": "Quote delivered",
+              "value": "$2.5M"
+            },
+            {
+              "label": "Not available to renew",
+              "value": "$327K"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Not started",
+              "value": "$3.8M"
+            },
+            {
+              "label": "Quote in progress",
+              "value": "$2.9M"
+            },
+            {
+              "label": "Quote delivered",
+              "value": "$2.1M"
+            },
+            {
+              "label": "Not available to renew",
+              "value": "$327K"
+            },
+            {
+              "label": "Not started",
+              "value": "$180K"
+            },
+            {
+              "label": "Quote in progress",
+              "value": "$356K"
+            },
+            {
+              "label": "Quote delivered",
+              "value": "$426K"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "svc",
+          "record": {
+            "id": "svc",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Service \u203a Service",
+            "asof": "As of 18 Aug 2026",
+            "page": "19 / 20",
+            "agg": "metric",
+            "big": {
+              "label": "Open escalations \u00b7 In all",
+              "value": "14",
+              "foot": "5 Sev 1 cases open"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "None on file",
+                "v": "1",
+                "s": "Granholm Logistics"
+              }
+            ],
+            "chart": {
+              "kind": "days",
+              "trace": [
+                {
+                  "account": "Kentworth Biosciences",
+                  "shown": "14",
+                  "dots": 14,
+                  "src": "native portfolio track (cx, fill) with the model escalation order (account)"
+                }
+              ]
+            },
+            "lead": null,
+            "dch": 1
+          },
+          "claim": "Open escalations, account by account, each read as its own Service tab reads it; an account the same colour on every slide.",
+          "header": "Open escalations \u00b7 In all\n\n14\n\n5 Sev 1 cases open",
+          "tiles": "None on file\n\n1\n\nGranholm Logistics",
+          "bottom": "Open escalations by days open \u00b7 one scale, each a dot\n\nKentworth Biosciences 14\n5 Sev 1 cases open\n\n0 days\n\n491 days open",
+          "visibleLead": false,
+          "headerFacts": [
+            {
+              "label": "Open escalations",
+              "value": "14"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "14"
+            }
+          ],
+          "tileTitles": [
+            "None on file"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "count": 9,
+      "slides": [
+        {
+          "id": "ch-fin",
+          "record": {
+            "id": "ch-fin",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Finance",
+            "asof": "As of 18 Aug 2026",
+            "page": "05 / 09",
+            "agg": "area",
+            "big": {
+              "label": "CLV \u00b7 modelled lifetime value, net of cost",
+              "value": "$578.3M",
+              "foot": "2 accounts modelled"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Bookings",
+                "v": "$57.7M",
+                "s": "net bookings, last 12 months"
+              },
+              {
+                "k": "Renewals",
+                "v": "$10.1M",
+                "s": "renewals due in the next 12 months"
+              },
+              {
+                "k": "On the 12 months before",
+                "v": "\u25b2 132%",
+                "s": "Bookings"
+              },
+              {
+                "k": "Renewed, last 12 months",
+                "v": "77 of 89",
+                "s": "Renewals"
+              }
+            ],
+            "index": [
+              "CLVOn this slide",
+              "BookingsOn this slide",
+              "RenewalsOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "CLV",
+                  "shown": "$550.5M",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "CLV",
+                  "shown": "$27.7M",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Bookings",
+                  "shown": "$55.2M",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Bookings",
+                  "shown": "$2.5M",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Renewals",
+                  "shown": "$9.1M",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Renewals",
+                  "shown": "$962K",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "CLV \u00b7 Bookings \u00b7 Renewals",
+          "header": null,
+          "tiles": "Bookings\n\n$57.7M\n\nnet bookings, last 12 months\n\nRenewals\n\n$10.1M\n\nrenewals due in the next 12 months\n\nOn the 12 months before\n\n\u25b2 132%\n\nBookings\n\nRenewed, last 12 months\n\n77 of 89\n\nRenewals",
+          "bottom": "Who holds each figure \u00b7 each band its own whole\n\nCLV\n\n$550.5M\nKentworth Biosciences\nGranholm Logistics\n$27.7M\n\nBookings\n\n$55.2M\nKentworth Biosciences\nGranholm Logistics\n$2.5M\n\nRenewals\n\n$9.1M\nKentworth Biosciences\n$962K\nGranholm Logistics",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$550.5M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$27.7M"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$55.2M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$2.5M"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$9.1M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$962K"
+            }
+          ],
+          "tileTitles": [
+            "Bookings",
+            "Renewals",
+            "On the 12 months before",
+            "Renewed, last 12 months"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-deals",
+          "record": {
+            "id": "ch-deals",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Deals",
+            "asof": "As of 18 Aug 2026",
+            "page": "06 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Pipeline \u00b7 open pipeline",
+              "value": "$20.7M",
+              "foot": "13 open deals"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Pricing",
+                "v": "42%",
+                "s": "off list, every booking"
+              },
+              {
+                "k": "Win/loss",
+                "v": "58%",
+                "s": "of decided bids won"
+              },
+              {
+                "k": "Off $1.1B at list",
+                "v": "$459.2M",
+                "s": "Pricing"
+              },
+              {
+                "k": "Won \u00b7 5 lost",
+                "v": "7",
+                "s": "Win/loss"
+              }
+            ],
+            "index": [
+              "PipelineOn this slide",
+              "PricingOn this slide",
+              "Win/lossOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Pipeline",
+                  "shown": "$16.6M",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Pipeline",
+                  "shown": "$4.1M",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "Pipeline \u00b7 Pricing \u00b7 Win/loss",
+          "header": null,
+          "tiles": "Pricing\n\n42%\n\noff list, every booking\n\nWin/loss\n\n58%\n\nof decided bids won\n\nOff $1.1B at list\n\n$459.2M\n\nPricing\n\nWon \u00b7 5 lost\n\n7\n\nWin/loss",
+          "bottom": "Who holds each figure \u00b7 by account\n\nPipeline\n\n$16.6M\nKentworth Biosciences\n$4.1M\nGranholm Logistics",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "$16.6M"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "$4.1M"
+            }
+          ],
+          "tileTitles": [
+            "Pricing",
+            "Win/loss",
+            "Off $1.1B at list",
+            "Won \u00b7 5 lost"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-ib",
+          "record": {
+            "id": "ch-ib",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Install base",
+            "asof": "As of 18 Aug 2026",
+            "page": "07 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Fleet \u00b7 arrays installed",
+              "value": "1,845",
+              "foot": ""
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Lifecycle",
+                "v": "407",
+                "s": "arrays whose support ends within 12 months"
+              },
+              {
+                "k": "Capacity",
+                "v": "43%",
+                "s": "of usable capacity used"
+              },
+              {
+                "k": "Reliability",
+                "v": "76%",
+                "s": "of licenses kept every promise"
+              },
+              {
+                "k": "Support ARR",
+                "v": "$30.2M",
+                "s": "Lifecycle"
+              }
+            ],
+            "index": [
+              "FleetOn this slide",
+              "LifecycleOn this slide",
+              "CapacityOn this slide",
+              "ReliabilityOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Fleet",
+                  "shown": "1,780",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Fleet",
+                  "shown": "65",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Lifecycle",
+                  "shown": "399",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Lifecycle",
+                  "shown": "8",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "76% of licenses kept every promise.",
+          "header": null,
+          "tiles": "Lifecycle\n\n407\n\narrays whose support ends within 12 months\n\nCapacity\n\n43%\n\nof usable capacity used\n\nReliability\n\n76%\n\nof licenses kept every promise\n\nSupport ARR\n\n$30.2M\n\nLifecycle",
+          "bottom": "Who holds each figure \u00b7 each band its own whole\n\nFleet\n\n1,780\nKentworth Biosciences\n65\nGranholm Logistics\n65\n\nLifecycle\n\n399\nKentworth Biosciences\nGranholm Logistics\n8",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "1,780"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "65"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "399"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "8"
+            }
+          ],
+          "tileTitles": [
+            "Lifecycle",
+            "Capacity",
+            "Reliability",
+            "Support ARR"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-svc",
+          "record": {
+            "id": "ch-svc",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Service",
+            "asof": "As of 18 Aug 2026",
+            "page": "08 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Escalations \u00b7 open escalations",
+              "value": "14",
+              "foot": "5 Sev 1 cases open"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Cases",
+                "v": "719",
+                "s": "cases opened in the last 90 days"
+              },
+              {
+                "k": "Experience",
+                "v": "3.8 / 5",
+                "s": "case satisfaction, last 12 months"
+              },
+              {
+                "k": "Open today",
+                "v": "552",
+                "s": "Cases"
+              },
+              {
+                "k": "Survey count",
+                "v": "38",
+                "s": "Experience"
+              }
+            ],
+            "index": [
+              "ServiceOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Escalations",
+                  "shown": "14",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Cases",
+                  "shown": "698",
+                  "label": "Kentworth Biosciences",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Cases",
+                  "shown": "21",
+                  "label": "Granholm Logistics",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "Escalations \u00b7 Cases \u00b7 Experience",
+          "header": null,
+          "tiles": "Cases\n\n719\n\ncases opened in the last 90 days\n\nExperience\n\n3.8 / 5\n\ncase satisfaction, last 12 months\n\nOpen today\n\n552\n\nCases\n\nSurvey count\n\n38\n\nExperience",
+          "bottom": "Who holds each figure \u00b7 each band its own whole\n\nEscalations\n\n14\nKentworth Biosciences\n\nCases\n\n698\nKentworth Biosciences\nGranholm Logistics\n21",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Kentworth Biosciences",
+              "value": "14"
+            },
+            {
+              "label": "Kentworth Biosciences",
+              "value": "698"
+            },
+            {
+              "label": "Granholm Logistics",
+              "value": "21"
+            }
+          ],
+          "tileTitles": [
+            "Cases",
+            "Experience",
+            "Open today",
+            "Survey count"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "count": 19,
+      "slides": [
+        {
+          "id": "p-book",
+          "record": {
+            "id": "p-book",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Overview \u203a Where the book sits",
+            "asof": "As of 18 Aug 2026",
+            "page": "03 / 19",
+            "agg": "book",
+            "big": {
+              "label": "Bookings, 12 months",
+              "value": "$1.2M",
+              "foot": "4 bookings"
+            },
+            "sup": [
+              {
+                "k": "Renewals due, next 12 months",
+                "v": "$2.4M",
+                "d": "32 renewals"
+              },
+              {
+                "k": "Open pipeline",
+                "v": "$4.4M",
+                "d": "3 open deals"
+              }
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Bookings, 12 months",
+                  "shown": "$770K",
+                  "share": "65%",
+                  "label": "Alderman Digital",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Bookings, 12 months",
+                  "shown": "$409K",
+                  "share": "35%",
+                  "label": "Harrowgate Materials",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Renewals due, next 12 months",
+                  "shown": "$2.4M",
+                  "share": "98%",
+                  "label": "Alderman Digital",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Renewals due, next 12 months",
+                  "shown": "$50K",
+                  "share": "2%",
+                  "label": "Harrowgate Materials",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Open pipeline",
+                  "shown": "$4.2M",
+                  "share": "95%",
+                  "label": "Alderman Digital",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                },
+                {
+                  "band": "Open pipeline",
+                  "shown": "$217K",
+                  "share": "5%",
+                  "label": "Harrowgate Materials",
+                  "src": "native treemap tile title; width from PRS_PTF on the member model"
+                }
+              ]
+            }
+          },
+          "claim": "Each figure as a field split by account: a tile an account, its area its share, an account the same colour on every slide.",
+          "header": null,
+          "tiles": null,
+          "bottom": "Each figure split by account \u00b7 each band its own whole\n\nBookings, 12 months\n\n$770K\nAlderman Digital \u00b7 65%\n$409K\nHarrowgate Materials \u00b7 35%\n\nRenewals due, next 12 months\n\n$2.4M\nAlderman Digital \u00b7 98%\nHarrowgate Materials\n$50K \u00b7 2%\n\nOpen pipeline\n\n$4.2M\nAlderman Digital \u00b7 95%\nHarrowgate Materials\n$217K \u00b7 5%\nAlderman Digital\nHarrowgate Materials",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Alderman Digital",
+              "value": "$770K"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$409K"
+            },
+            {
+              "label": "Alderman Digital",
+              "value": "$2.4M"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$50K"
+            },
+            {
+              "label": "Alderman Digital",
+              "value": "$4.2M"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$217K"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": false,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "fleet",
+          "record": {
+            "id": "fleet",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Fleet",
+            "asof": "As of 18 Aug 2026",
+            "page": "13 / 19",
+            "agg": "metric",
+            "big": {
+              "label": "Arrays installed \u00b7 In all",
+              "value": "113",
+              "foot": "6 with support lapsed"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Alderman Digital",
+                  "shown": "72",
+                  "label": "In support",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "22",
+                  "label": "End of life by FY28",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "6",
+                  "label": "Support lapsed",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "8",
+                  "label": "In support",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "5",
+                  "label": "End of life by FY28",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "80",
+                  "label": "In support",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "27",
+                  "label": "End of life by FY28",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "6",
+                  "label": "Support lapsed",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Arrays installed, account by account, each read as its own Fleet tab reads it; an account the same colour on every slide.",
+          "header": "Arrays installed \u00b7 In all\n\n113\n\n6 with support lapsed\n\nIn all \u00b7 what it is made of\n\n80\n27\n6\nIn support\n80\nEnd of life by FY28\n27\nSupport lapsed\n6",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 100\n\n72\nIn support\n22\nEnd of life by FY28\nSupport lapsed\n6\nSupport lapsed\n6\n\nHarrowgate Materials \u00b7 13\n\n8\nIn support\n5\nEnd of life by FY28",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Arrays installed",
+              "value": "113"
+            },
+            {
+              "label": "In support",
+              "value": "80"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "27"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "6"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "In support",
+              "value": "72"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "22"
+            },
+            {
+              "label": "Support lapsed",
+              "value": "6"
+            },
+            {
+              "label": "In support",
+              "value": "8"
+            },
+            {
+              "label": "End of life by FY28",
+              "value": "5"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "lc",
+          "record": {
+            "id": "lc",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Lifecycle",
+            "asof": "As of 18 Aug 2026",
+            "page": "14 / 19",
+            "agg": "metric",
+            "big": {
+              "label": "Support ends within 12 months \u00b7 In all",
+              "value": "26",
+              "foot": "12 within 6 months"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Alderman Digital",
+                  "shown": "12",
+                  "label": "Within 6 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "13",
+                  "label": "6 to 12 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "69",
+                  "label": "Later",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "6",
+                  "label": "Lapsed",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "1",
+                  "label": "6 to 12 months",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "12",
+                  "label": "Later",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "12",
+                  "label": "Within 6 months",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "14",
+                  "label": "6 to 12 months",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "81",
+                  "label": "Later",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "6",
+                  "label": "Lapsed",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Support ends within 12 months, account by account, each read as its own Lifecycle tab reads it; an account the same colour on every slide.",
+          "header": "Support ends within 12 months \u00b7 In all\n\n26\n\n12 within 6 months\n\nIn all \u00b7 what it is made of\n\n12\n14\n81\n6\nWithin 6 months\n12\n6 to 12 months\n14\nLater\n81\nLapsed\n6",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 25\n\n12\nWithin 6 months\n13\n6 to 12 months\n69\nLater\nLapsed\n6\n\nHarrowgate Materials \u00b7 1\n\n1\n6 to 12 months\n12\nLater",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Support ends within 12 months",
+              "value": "26"
+            },
+            {
+              "label": "Within 6 months",
+              "value": "12"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "14"
+            },
+            {
+              "label": "Later",
+              "value": "81"
+            },
+            {
+              "label": "Lapsed",
+              "value": "6"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Within 6 months",
+              "value": "12"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "13"
+            },
+            {
+              "label": "Later",
+              "value": "69"
+            },
+            {
+              "label": "Lapsed",
+              "value": "6"
+            },
+            {
+              "label": "6 to 12 months",
+              "value": "1"
+            },
+            {
+              "label": "Later",
+              "value": "12"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "cp",
+          "record": {
+            "id": "cp",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Install base \u203a Capacity",
+            "asof": "As of 18 Aug 2026",
+            "page": "15 / 19",
+            "agg": "metric",
+            "big": {
+              "label": "Usable capacity used \u00b7 Across the portfolio",
+              "value": "39%",
+              "foot": "0 arrays 90% full or more"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "The spread",
+                "v": "14 points",
+                "s": null
+              }
+            ],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "9",
+                  "label": "Under 60%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "1",
+                  "label": "60 to 79%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "3",
+                  "label": "80 to 89%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "81",
+                  "label": "Under 60%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "10",
+                  "label": "60 to 79%",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "5",
+                  "label": "80 to 89%",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "90",
+                  "label": "Under 60%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "11",
+                  "label": "60 to 79%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "8",
+                  "label": "80 to 89%",
+                  "line": "",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Usable capacity used, account by account, each read as its own Capacity tab reads it; an account the same colour on every slide.",
+          "header": "Usable capacity used \u00b7 Across the portfolio\n\n39%\n\n0 arrays 90% full or more\n\nAcross the portfolio \u00b7 what it is made of\n\n90\n11\n8\nUnder 60%\n90\n60 to 79%\n11\n80 to 89%\n8",
+          "tiles": "The spread\n\n14 points",
+          "bottom": "Account by account \u00b7 each band its own whole\n\nHarrowgate Materials \u00b7 51%\n\n9\nUnder 60%\n1\n60 to 79%\n3\n80 to 89%\n\nAlderman Digital \u00b7 37%\n\n81\nUnder 60%\n10\n60 to 79%\n5\n80 to 89%\n5",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Usable capacity used",
+              "value": "39%"
+            },
+            {
+              "label": "Under 60%",
+              "value": "90"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "11"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "8"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Under 60%",
+              "value": "9"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "1"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "3"
+            },
+            {
+              "label": "Under 60%",
+              "value": "81"
+            },
+            {
+              "label": "60 to 79%",
+              "value": "10"
+            },
+            {
+              "label": "80 to 89%",
+              "value": "5"
+            }
+          ],
+          "tileTitles": [
+            "The spread"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "rn",
+          "record": {
+            "id": "rn",
+            "kind": "story",
+            "bandH": 432,
+            "crumb": "Finance \u203a Renewals",
+            "asof": "As of 18 Aug 2026",
+            "page": "08 / 19",
+            "agg": "metric",
+            "big": {
+              "label": "Renewals due, next 12 months \u00b7 In all",
+              "value": "$2.4M",
+              "foot": "32 renewals due in the next 12 months"
+            },
+            "sup": [],
+            "tiles": [],
+            "chart": {
+              "kind": "composition",
+              "trace": [
+                {
+                  "band": "Alderman Digital",
+                  "shown": "$2.0M",
+                  "label": "Not started",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Alderman Digital",
+                  "shown": "$341K",
+                  "label": "Not available to renew",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "band": "Harrowgate Materials",
+                  "shown": "$50K",
+                  "label": "Not started",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "lead": {
+              "kind": "agg-whole",
+              "trace": [
+                {
+                  "shown": "$2.1M",
+                  "label": "Not started",
+                  "line": "26 renewals",
+                  "src": "native strip part (title, flex value)"
+                },
+                {
+                  "shown": "$341K",
+                  "label": "Not available to renew",
+                  "line": "6 renewals",
+                  "src": "native strip part (title, flex value)"
+                }
+              ]
+            },
+            "dch": 1
+          },
+          "claim": "Renewals due, next 12 months, account by account, each read as its own Renewals tab reads it; an account the same colour on every slide.",
+          "header": "Renewals due, next 12 months \u00b7 In all\n\n$2.4M\n\n32 renewals due in the next 12 months\n\nIn all \u00b7 what it is made of\n\n$2.1M\n$341K\nNot started\n$2.1M\nNot available to renew\n$341K",
+          "tiles": null,
+          "bottom": "Account by account \u00b7 each band its own whole\n\nAlderman Digital \u00b7 $2.4M\n\n$2.0M\nNot started \u00b7 25 renewals\n$341K\n6 renewals\nNot available to renew\n$341K \u00b7 6 renewals\n\nHarrowgate Materials \u00b7 $50K\n\n$50K\nNot started \u00b7 1 renewal",
+          "visibleLead": true,
+          "headerFacts": [
+            {
+              "label": "Renewals due, next 12 months",
+              "value": "$2.4M"
+            },
+            {
+              "label": "Not started",
+              "value": "$2.1M"
+            },
+            {
+              "label": "Not available to renew",
+              "value": "$341K"
+            }
+          ],
+          "bottomFacts": [
+            {
+              "label": "Not started",
+              "value": "$2.0M"
+            },
+            {
+              "label": "Not available to renew",
+              "value": "$341K"
+            },
+            {
+              "label": "Not started",
+              "value": "$50K"
+            }
+          ],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "svc",
+          "record": {
+            "id": "svc",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Service \u203a Service",
+            "asof": "As of 18 Aug 2026",
+            "page": "18 / 19",
+            "agg": "empty",
+            "line": "Nothing of this kind on file for these accounts.",
+            "accounts": [
+              "Alderman Digital",
+              "Harrowgate Materials"
+            ]
+          },
+          "claim": "Nothing of this kind on file for these accounts.",
+          "header": null,
+          "tiles": null,
+          "bottom": "Nothing of this kind on file for these accounts.\n\n2 accounts read\n\nAlderman Digital\nHarrowgate Materials",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [],
+          "tileTitles": [],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "count": 9,
+      "slides": [
+        {
+          "id": "ch-fin",
+          "record": {
+            "id": "ch-fin",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Finance",
+            "asof": "As of 18 Aug 2026",
+            "page": "05 / 09",
+            "agg": "area",
+            "big": {
+              "label": "CLV \u00b7 modelled lifetime value, net of cost",
+              "value": "$36.8M",
+              "foot": "2 accounts modelled"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Bookings",
+                "v": "$1.2M",
+                "s": "net bookings, last 12 months"
+              },
+              {
+                "k": "Renewals",
+                "v": "$2.4M",
+                "s": "renewals due in the next 12 months"
+              },
+              {
+                "k": "On the 12 months before",
+                "v": "\u25b2 66%",
+                "s": "Bookings"
+              },
+              {
+                "k": "Renewed, last 12 months",
+                "v": "2 of 3",
+                "s": "Renewals"
+              }
+            ],
+            "index": [
+              "CLVOn this slide",
+              "BookingsOn this slide",
+              "RenewalsOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "CLV",
+                  "shown": "$32.4M",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "CLV",
+                  "shown": "$4.5M",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Bookings",
+                  "shown": "$770K",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Bookings",
+                  "shown": "$409K",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Renewals",
+                  "shown": "$2.4M",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Renewals",
+                  "shown": "$50K",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "CLV \u00b7 Bookings \u00b7 Renewals",
+          "header": null,
+          "tiles": "Bookings\n\n$1.2M\n\nnet bookings, last 12 months\n\nRenewals\n\n$2.4M\n\nrenewals due in the next 12 months\n\nOn the 12 months before\n\n\u25b2 66%\n\nBookings\n\nRenewed, last 12 months\n\n2 of 3\n\nRenewals",
+          "bottom": "Who holds each figure \u00b7 each band its own whole\n\nCLV\n\n$32.4M\nAlderman Digital\n$4.5M\nHarrowgate Materials\n\nBookings\n\n$770K\nAlderman Digital\n$409K\nHarrowgate Materials\n\nRenewals\n\n$2.4M\nAlderman Digital\nHarrowgate Materials\n$50K",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Alderman Digital",
+              "value": "$32.4M"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$4.5M"
+            },
+            {
+              "label": "Alderman Digital",
+              "value": "$770K"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$409K"
+            },
+            {
+              "label": "Alderman Digital",
+              "value": "$2.4M"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$50K"
+            }
+          ],
+          "tileTitles": [
+            "Bookings",
+            "Renewals",
+            "On the 12 months before",
+            "Renewed, last 12 months"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-deals",
+          "record": {
+            "id": "ch-deals",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Deals",
+            "asof": "As of 18 Aug 2026",
+            "page": "06 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Pipeline \u00b7 open pipeline",
+              "value": "$4.4M",
+              "foot": "3 open deals"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Pricing",
+                "v": "42%",
+                "s": "off list, every booking"
+              },
+              {
+                "k": "Off $65.4M at list",
+                "v": "$27.6M",
+                "s": "Pricing"
+              }
+            ],
+            "index": [
+              "PipelineOn this slide",
+              "PricingOn this slide",
+              "Win/lossNothing on record"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Pipeline",
+                  "shown": "$4.2M",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Pipeline",
+                  "shown": "$217K",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "Pipeline \u00b7 Pricing \u00b7 Win/loss",
+          "header": null,
+          "tiles": "Pricing\n\n42%\n\noff list, every booking\n\nOff $65.4M at list\n\n$27.6M\n\nPricing",
+          "bottom": "Who holds each figure \u00b7 by account\n\nPipeline\n\n$4.2M\nAlderman Digital\nHarrowgate Materials\n$217K",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Alderman Digital",
+              "value": "$4.2M"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "$217K"
+            }
+          ],
+          "tileTitles": [
+            "Pricing",
+            "Off $65.4M at list"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-ib",
+          "record": {
+            "id": "ch-ib",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Install base",
+            "asof": "As of 18 Aug 2026",
+            "page": "07 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Fleet \u00b7 arrays installed",
+              "value": "113",
+              "foot": ""
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Lifecycle",
+                "v": "26",
+                "s": "arrays whose support ends within 12 months"
+              },
+              {
+                "k": "Capacity",
+                "v": "39%",
+                "s": "of usable capacity used"
+              },
+              {
+                "k": "Reliability",
+                "v": "87%",
+                "s": "of licenses kept every promise"
+              },
+              {
+                "k": "Support ARR",
+                "v": "$1.5M",
+                "s": "Lifecycle"
+              }
+            ],
+            "index": [
+              "FleetOn this slide",
+              "LifecycleOn this slide",
+              "CapacityOn this slide",
+              "ReliabilityOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Fleet",
+                  "shown": "100",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Fleet",
+                  "shown": "13",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Lifecycle",
+                  "shown": "25",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Lifecycle",
+                  "shown": "1",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "87% of licenses kept every promise.",
+          "header": null,
+          "tiles": "Lifecycle\n\n26\n\narrays whose support ends within 12 months\n\nCapacity\n\n39%\n\nof usable capacity used\n\nReliability\n\n87%\n\nof licenses kept every promise\n\nSupport ARR\n\n$1.5M\n\nLifecycle",
+          "bottom": "Who holds each figure \u00b7 each band its own whole\n\nFleet\n\n100\nAlderman Digital\n13\nHarrowgate Materials\n\nLifecycle\n\n25\nAlderman Digital\n1\nHarrowgate Materials\n1",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Alderman Digital",
+              "value": "100"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "13"
+            },
+            {
+              "label": "Alderman Digital",
+              "value": "25"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "1"
+            }
+          ],
+          "tileTitles": [
+            "Lifecycle",
+            "Capacity",
+            "Reliability",
+            "Support ARR"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        },
+        {
+          "id": "ch-svc",
+          "record": {
+            "id": "ch-svc",
+            "kind": "story",
+            "bandH": 520,
+            "crumb": "Service",
+            "asof": "As of 18 Aug 2026",
+            "page": "08 / 09",
+            "agg": "area",
+            "big": {
+              "label": "Escalations \u00b7 open escalations",
+              "value": "0",
+              "foot": "1 Sev 1 case open"
+            },
+            "sup": [],
+            "tiles": [
+              {
+                "k": "Cases",
+                "v": "41",
+                "s": "cases opened in the last 90 days"
+              },
+              {
+                "k": "Experience",
+                "v": "4.4 / 5",
+                "s": "case satisfaction, last 12 months"
+              },
+              {
+                "k": "Open today",
+                "v": "39",
+                "s": "Cases"
+              },
+              {
+                "k": "Survey count",
+                "v": "8",
+                "s": "Experience"
+              }
+            ],
+            "index": [
+              "ServiceOn this slide"
+            ],
+            "chart": {
+              "kind": "account-bands",
+              "trace": [
+                {
+                  "band": "Cases",
+                  "shown": "37",
+                  "label": "Alderman Digital",
+                  "src": "native strip part (prsPtArea)"
+                },
+                {
+                  "band": "Cases",
+                  "shown": "4",
+                  "label": "Harrowgate Materials",
+                  "src": "native strip part (prsPtArea)"
+                }
+              ]
+            }
+          },
+          "claim": "Escalations \u00b7 Cases \u00b7 Experience",
+          "header": null,
+          "tiles": "Cases\n\n41\n\ncases opened in the last 90 days\n\nExperience\n\n4.4 / 5\n\ncase satisfaction, last 12 months\n\nOpen today\n\n39\n\nCases\n\nSurvey count\n\n8\n\nExperience",
+          "bottom": "Who holds each figure \u00b7 by account\n\nCases\n\n37\nAlderman Digital\n4\nHarrowgate Materials\n4",
+          "visibleLead": false,
+          "headerFacts": [],
+          "bottomFacts": [
+            {
+              "label": "Alderman Digital",
+              "value": "37"
+            },
+            {
+              "label": "Harrowgate Materials",
+              "value": "4"
+            }
+          ],
+          "tileTitles": [
+            "Cases",
+            "Experience",
+            "Open today",
+            "Survey count"
+          ],
+          "nativeFacts": [],
+          "frame": true,
+          "footer": true,
+          "drill": true,
+          "mesh": true,
+          "bk": {
+            "title": null,
+            "header": null,
+            "tiles": null,
+            "bottom": null
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "findings": [],
+  "skipped": [
+    "70-account sweep",
+    "full role matrix",
+    "CVD certification",
+    "real devices",
+    "performance certification",
+    "Reliability content edits"
+  ],
+  "clv_geometry": {
+    "geo": {
+      "lead": [
+        95,
+        204,
+        1568,
+        140
+      ],
+      "tiles": [
+        95,
+        372,
+        1568,
+        120
+      ],
+      "low": [
+        95,
+        512,
+        1568,
+        398
+      ],
+      "inkBottom": 904,
+      "inkRight": 1663
+    },
+    "over": [],
+    "hits": [],
+    "note": "Model inputs \u00b7 gross margin 68% \u00b7 acquisition 30% \u00b7 retention 2.5%Model periods \u00b7 contract terms and remaining useful life; retention cost through FY31"
+  }
+}

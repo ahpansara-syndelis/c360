@@ -1,0 +1,10 @@
+/* B-18 · only the shared marks move; surrounding copy quietly changes state. */
+#prs-canvas .prsm-rest { opacity: 1; transition: none; }
+#prs-canvas .prsm-rest *, #prs-canvas .prsm-landed * { animation: none !important; }
+#prs-canvas .prsm-rest .prs-r, #prs-canvas .prsm-landed .prs-r { opacity: 1; transform: none; filter: none; }
+#prs-canvas .prsm-rest .prs-field rect, #prs-canvas .prsm-landed .prs-field rect { opacity: 1; transform: none; }
+.prsm-layer { position: absolute; inset: 0; width: 1920px; height: 1080px; z-index: 3; pointer-events: none; overflow: hidden; }
+.prsm-mark { transform-box: view-box; transform-origin: 0 0; }
+@media (prefers-reduced-motion: reduce) {
+  .prsm-layer { display: none; }
+}

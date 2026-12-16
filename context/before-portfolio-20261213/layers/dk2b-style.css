@@ -1,0 +1,93 @@
+/* Sentinel · Present · deck master v2, BRIEF depth (dk2b-): the area slide in the master's zones. Layers over
+   out/deck2-master.css (present-full) and changes none of its rules; the native area rows it places are styled only under
+   .dk2-slide .dk2b-row. Zones are the master's: title 90, subtitle 150, exhibit 212-424, index 421, tiles 450-590, chart
+   610-916. Light Sentinel palette, no new shadows. To move into source-round5 as r5_pm_d2b.css. */
+
+/* the claim: the master's subtitle line; its figures in ink */
+.dk2-slide .dk2-sub > p.dk2-subt .prs-fig { font-weight:600; color:var(--dk2-ink); }
+
+/* ── the exhibit: the native area rows, as the big figure and the supporting figures ── */
+.dk2-slide .dk2-ex > .dk2b-row { display:block; grid-template-columns:none; gap:0; padding:0; margin:0; border:0; background:none; box-shadow:none; min-width:0; }
+.dk2-slide .dk2-ex > .dk2b-row.dk2-big { position:relative; height:212px; }
+.dk2-slide .dk2b-row .prs-ar-a { min-width:0; }
+.dk2-slide .dk2b-row .prs-ar-k { display:block; margin:0; gap:0; font:500 18px/24px var(--prs-sans); letter-spacing:0; text-transform:none; color:var(--dk2-ink2); white-space:nowrap; }
+.dk2-slide .dk2b-row .prs-ar-k span { display:inline; }
+.dk2-slide .dk2b-row .prs-ar-v { display:block; margin:0; white-space:nowrap; }
+.dk2-slide .dk2b-row .prs-ar-v > i { font-style:normal; font-weight:500; color:var(--dk2-ink2); letter-spacing:0; }
+.dk2-slide .dk2b-row .prs-ar-cap { margin:0 !important; font:400 16px/22px var(--prs-sans); letter-spacing:0; color:var(--dk2-ink2); white-space:nowrap; }
+.dk2-slide .dk2-ex .dk2b-row .prs-ar-fig { display:inline-block; vertical-align:baseline; letter-spacing:-.03em; color:var(--dk2-ink); white-space:nowrap; font-variant-numeric:lining-nums; }
+/* the lead: label · caption on one line, the figure in the header's numeral, its chip as the line under it */
+.dk2-slide .dk2b-lead .prs-ar-a { position:absolute; left:0; top:0; right:0; bottom:0; }
+.dk2-slide .dk2b-lead .prs-ar-k { position:absolute; left:0; top:0; }
+.dk2-slide .dk2b-lead .prs-ar-cap { position:absolute; left:calc(var(--dk2b-kw, 80px) + 6px); top:0; font:400 18px/24px var(--prs-sans); }
+.dk2-slide .dk2b-lead .prs-ar-cap::before { content:'·'; margin:0 8px 0 0; }
+.dk2-slide .dk2b-lead .prs-ar-v { position:absolute; left:0; top:23px; }
+.dk2-slide .dk2-ex .dk2b-lead .prs-ar-fig { font:500 136px/112px var(--prs-sans) !important; letter-spacing:-.04em; }
+.dk2-slide .dk2b-lead .prs-ar-v > i { font-size:46px; line-height:1; margin-left:.16em; }
+.dk2-slide .dk2b-lead .prs-ar-b { position:absolute; left:0; top:166px; display:block; gap:0; }
+.dk2-slide .dk2b-lead .prs-ar-top { display:block; }
+.dk2-slide .dk2b-lead .prs-ar-ch { display:block; padding:0; border:0; border-radius:0; background:none; font:400 16px/22px var(--prs-sans); letter-spacing:0; color:var(--dk2-ink2); white-space:nowrap; }
+.dk2-slide .dk2b-lead .prs-ar-ch.up { color:#246A60; }
+.dk2-slide .dk2b-lead .prs-ar-ch.down { color:#B53A40; }
+.dk2-slide .dk2b-lead :is(.prs-ar-f, .prs-ar-viz) { display:none; }
+.dk2-slide .dk2b-lead .prs-ar-fig .dk2-word { font-size:.3em; margin-left:.16em; letter-spacing:-.01em; }
+/* a supporting figure: name, figure, caption (the master's .dk2-sup measures) */
+.dk2-slide .dk2-ex > .dk2b-row.dk2-sup .prs-ar-v { margin-top:6px; }
+.dk2-slide .dk2-ex .dk2b-row.dk2-sup .prs-ar-fig { font:500 56px/56px var(--prs-sans) !important; letter-spacing:-.03em; }
+.dk2-slide .dk2b-row.dk2-sup .prs-ar-v > i { font-size:24px; margin-left:.3em; }
+.dk2-slide .dk2b-row.dk2-sup .prs-ar-cap { margin-top:6px !important; }
+.dk2-slide .dk2b-row.dk2-sup .prs-ar-b { display:none; }
+.dk2-slide .dk2b-tight .dk2b-row.dk2-sup .prs-ar-fig { font-size:48px !important; line-height:56px !important; }
+.dk2-slide .dk2b-tight .dk2b-row.dk2-sup .prs-ar-cap { font-size:15px; }
+.dk2-slide .dk2b-row:focus-visible { outline:2px solid var(--dk2-petrol); outline-offset:6px; border-radius:4px; }
+
+/* ── the index: each tab of the area and where it is ── */
+.dk2-slide .dk2-body > .dk2b-ix { display:flex; align-items:center; gap:26px; padding:0; list-style:none; }
+.dk2b-ixi { display:flex; align-items:center; gap:8px; outline:none; border-radius:4px; }
+.dk2b-ixi b { font:500 15px/22px var(--prs-sans); color:var(--dk2-ink2); }
+.dk2b-ixi em { font:400 15px/22px var(--prs-sans); font-style:normal; color:var(--dk2-ink3); }
+.dk2b-ixi em::before { content:'·'; margin:0 7px 0 1px; }
+.dk2b-ixi-off b { font-weight:400; color:var(--dk2-ink3); }
+.dk2b-ixic { display:grid; place-items:center; width:20px; height:20px; }
+.dk2b-ixi-svg { width:17px; height:17px; display:block; overflow:visible; }
+.dk2b-ixi-svg path { fill:none; stroke:var(--dk2-petrol); stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.dk2b-ixi-off .dk2b-ixi-svg path { stroke:var(--dk2-ink3); }
+.dk2b-ixi:focus-visible { box-shadow:0 0 0 2px #FFFFFF, 0 0 0 4px var(--dk2-petrol); }
+
+/* ── the chart: product lines as bars on one $ scale ── */
+.dk2b-br { position:absolute; outline:none; }
+.dk2b-bl { position:absolute; left:0; top:50%; transform:translateY(-50%); display:flex; align-items:center; gap:12px; font:400 19px/24px var(--prs-sans); color:var(--dk2-ink); white-space:nowrap; }
+.dk2b-bl i { display:block; width:10px; height:10px; border-radius:2.5px; }
+.dk2b-bt { position:absolute; top:50%; height:26px; margin-top:-13px; border-radius:7px; background:rgba(60,63,71,.06); }
+.dk2b-bt > i { position:absolute; left:0; top:0; bottom:0; border-radius:7px; transform-origin:0 50%; }
+.dk2b-bv { position:absolute; top:50%; transform:translateY(-50%); font:500 22px/26px var(--prs-sans); letter-spacing:-.015em; color:var(--dk2-ink); white-space:nowrap; font-variant-numeric:tabular-nums lining-nums; }
+.dk2b-br:focus-visible .dk2b-bl { color:var(--dk2-petrol); }
+@media (hover: hover) { .dk2b-chart:has(.dk2b-br:hover) .dk2b-br:not(:hover) .dk2b-bt > i { opacity:.45; } }
+.dk2b-chart .dk2-sg em { opacity:1; }
+
+/* the escalations by days open, and a figure on its track */
+.dk2b-escw, .dk2b-trkw { position:absolute; outline:none; }
+.dk2b-esc, .dk2b-trk { display:block; overflow:visible; }
+.dk2b-esc-d { stroke:#FFFFFF; stroke-width:2; }
+.dk2b-esc-o { margin:0; font:500 16px/22px var(--prs-sans); color:var(--dk2-ink); white-space:nowrap; }
+.dk2b-trk-l { stroke:rgba(60,63,71,.22); stroke-width:2; }
+.dk2b-trk-m { stroke:rgba(60,63,71,.32); stroke-width:1.5; }
+.dk2b-trk-t { font:400 15px var(--prs-sans); fill:var(--dk2-ink3); }
+.dk2b-trk-d { stroke:#FFFFFF; stroke-width:3; }
+.dk2b-escw:focus-visible, .dk2b-trkw:focus-visible { box-shadow:0 0 0 2px #FFFFFF, 0 0 0 4px var(--dk2-petrol); border-radius:6px; }
+
+@media (forced-colors: active) { .dk2b-bt > i { forced-color-adjust:none; } }
+.dk2-moving .dk2b-row { will-change:transform, opacity; }
+
+/* dch (2026-12-09, DEV review pending): the area rows in the common lead (the master's dch geometry) */
+.dk2-slide.dch-slide .dk2-ex > .dk2b-row.dk2-big { position:absolute; left:0; top:0; width:500px; height:140px; }
+.dk2-slide.dch-slide .dk2-ex .dk2b-lead .prs-ar-fig { font:500 100px/84px var(--prs-sans) !important; letter-spacing:-.04em; }
+.dk2-slide.dch-slide .dk2b-lead .prs-ar-v { top:28px; }
+.dk2-slide.dch-slide .dk2b-lead .prs-ar-v > i { font-size:34px; }
+.dk2-slide.dch-slide .dk2b-lead .prs-ar-b { top:118px; }
+.dk2-slide.dch-slide .dch-sups > .dk2b-row.dk2-sup .prs-ar-k { font:500 15px/19px var(--prs-sans); }
+.dk2-slide.dch-slide .dch-sups > .dk2b-row.dk2-sup .prs-ar-v { margin-top:1px; }
+.dk2-slide.dch-slide .dk2-ex .dch-sups > .dk2b-row.dk2-sup .prs-ar-fig { font:500 30px/31px var(--prs-sans) !important; letter-spacing:-.02em; }
+.dk2-slide.dch-slide .dch-sups > .dk2b-row.dk2-sup .prs-ar-v > i { font-size:15px; margin-left:.3em; }
+.dk2-slide.dch-slide .dch-sups > .dk2b-row.dk2-sup .prs-ar-cap { margin-top:1px !important; font:400 13px/16px var(--prs-sans); overflow:hidden; text-overflow:ellipsis; }
+.dk2-slide.dch-slide .dch-chart > .dch-w { position:absolute; left:0; top:0; outline:none; }

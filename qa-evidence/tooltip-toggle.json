@@ -1,0 +1,28 @@
+{
+  "findings": [],
+  "errors": [],
+  "checks": {
+    "default": {
+      "enabled": false,
+      "text": "TooltipsOff"
+    },
+    "final": {
+      "enabled": false,
+      "open": false,
+      "trigger": "pointer",
+      "pending": false,
+      "slide": null,
+      "name": null
+    }
+  },
+  "dev": {
+    "md5": "422a1124ca00412cbb55d5c8d14be95e",
+    "sha256": "f319172de44ca739bf68f2bb749d13aef50890eaea35ced68464d8a07e69f0dc",
+    "bytes": 15532423
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  }
+}

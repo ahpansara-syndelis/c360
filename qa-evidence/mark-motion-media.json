@@ -1,0 +1,16 @@
+{
+  "video": "out/media/present-data-mark-build.webm",
+  "duration_seconds": 5.884563290979713,
+  "frames": [
+    180,
+    450,
+    1050
+  ],
+  "slides": [
+    "cp",
+    "pr",
+    "svc",
+    "ltv"
+  ],
+  "setup_trimmed": true
+}

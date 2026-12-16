@@ -1,0 +1,1049 @@
+{
+ "dev": {
+  "md5": "6bf92ca9c7e2b7822d4b45c7768c551a",
+  "sha256": "dcd92c3fd0bca4c00804d593d3753d14fecea9329a4ca34bb793422cd4b2b774",
+  "bytes": 15093664
+ },
+ "prod": {
+  "md5": "e86c76dbd18626dc997df6c3f347838e",
+  "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+  "bytes": 15008827
+ },
+ "checks": {
+  "profile": {
+   "path": "prs-wc-me",
+   "role": "sales.ld"
+  },
+  "ld_deck": [
+   "cover",
+   "ov",
+   "ch-fin",
+   "ltv",
+   "bk",
+   "rn",
+   "ch-deals",
+   "pipe",
+   "pr",
+   "wl",
+   "ch-ib",
+   "fleet",
+   "lc",
+   "cp",
+   "rel",
+   "ch-svc",
+   "svc",
+   "close"
+  ],
+  "slides": {
+   "pipe": {
+    "master": true,
+    "id": "pipe",
+    "kind": "metric",
+    "claim": "Open pipeline is $16.6M across 9 deals; $13.1M of it is dated to close in FY27 Q4.",
+    "big": {
+     "label": "Open pipeline",
+     "value": "$16.6M",
+     "foot": null,
+     "basis": "Open pipeline ($) · as of 18 Aug 2026"
+    },
+    "bigText": "$16.6M",
+    "sup": [],
+    "tiles": [
+     {
+      "k": "Pipeline to booking conversion",
+      "title": "Pipeline to booking conversion",
+      "v": "26%",
+      "line": "5 of 19 deals won · $5.9M",
+      "shown": "5 of 19 deals won · $5.9M"
+     },
+     {
+      "k": "Renewal share",
+      "title": "Renewal share",
+      "v": "28%",
+      "line": "$4.6M · next 11 Nov",
+      "shown": "$4.6M · next 11 Nov"
+     }
+    ],
+    "period": null,
+    "lead": {
+     "kind": "ddl-quarters",
+     "trace": [
+      {
+       "shown": "no deals",
+       "label": "FY27 Q3",
+       "src": "pl4Model open by r3QKey"
+      },
+      {
+       "shown": "$13.1M",
+       "label": "FY27 Q4",
+       "src": "pl4Model open by r3QKey"
+      },
+      {
+       "shown": "$3.5M",
+       "label": "FY28 Q1",
+       "src": "pl4Model open by r3QKey"
+      },
+      {
+       "shown": "no deals",
+       "label": "FY28 Q2",
+       "src": "pl4Model open by r3QKey"
+      }
+     ]
+    },
+    "chart": {
+     "kind": "ddl-pipe",
+     "native": true,
+     "n": 5,
+     "trace": [
+      {
+       "shown": "$3.3M",
+       "label": "FA-XL170 refresh",
+       "id": "OPP-000050",
+       "line": "pushed ×3 · 56 days in Awaiting PO · usually 24 · rival named: HPE",
+       "days": 56,
+       "usual": 24,
+       "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+      },
+      {
+       "shown": "$3.3M",
+       "label": "FA-XL170 refresh",
+       "id": "OPP-000051",
+       "line": "104 days in Negotiating · usually 35",
+       "days": 104,
+       "usual": 35,
+       "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+      },
+      {
+       "shown": "$1.3M",
+       "label": "FB-S500 expansion",
+       "id": "OPP-000082",
+       "line": "pushed ×2",
+       "days": 53,
+       "usual": 39,
+       "src": "pl4Model open + pl4Flags; usual = PL4_DATA.stageDays"
+      },
+      {
+       "shown": "$2.2M",
+       "label": "Lost at Negotiating",
+       "src": "pl4Model lose.byStage"
+      },
+      {
+       "shown": "$4.1M",
+       "label": "Lost, 3 years",
+       "src": "pl4Model lose.lostV"
+      }
+     ]
+    },
+    "ddl": {
+     "v": 1,
+     "claim": "Open pipeline is $16.6M across 9 deals; $13.1M of it is dated to close in FY27 Q4.",
+     "nativeClaim": "Open pipeline is $16.6M across 9 deals, 5.3 times where FY27 started.",
+     "basis": "Opportunities register through pl4Model (the Pipeline tab’s model), open deals as of 2026-08-18, grouped by the fiscal quarter of their close date (r3QKey)",
+     "trace": [
+      {
+       "shown": "$16.6M",
+       "label": "Open pipeline",
+       "n": 9,
+       "src": "pl4Model k1.v (= M.pipe.v)"
+      },
+      {
+       "shown": "$13.1M",
+       "label": "FY27 Q4",
+       "n": 7,
+       "adv": "$7.9M",
+       "src": "pl4Model open by r3QKey(close date); advanced = stage ≥ 4"
+      },
+      {
+       "shown": "$3.5M",
+       "label": "FY28 Q1",
+       "n": 2,
+       "adv": "$0",
+       "src": "pl4Model open by r3QKey(close date); advanced = stage ≥ 4"
+      },
+      {
+       "shown": "$9.2M",
+       "label": "Slipping",
+       "n": 5,
+       "src": "pl4Model watch"
+      },
+      {
+       "shown": "3",
+       "label": "Pushed twice or more",
+       "src": "pl4Model watch.counts"
+      },
+      {
+       "shown": "4",
+       "label": "Stalled in its stage",
+       "src": "pl4Model watch.counts"
+      }
+     ]
+    },
+    "drill": true,
+    "sups": 0,
+    "leadCharts": 1,
+    "leadTables": 0,
+    "views": 2,
+    "actions": 0,
+    "geo": {
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "low": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "next": null,
+     "inkBottom": 850,
+     "inkRight": 1663
+    },
+    "over": [],
+    "hits": [],
+    "small": [],
+    "parts": {
+     "lead": 5,
+     "low": 6,
+     "nums": 7
+    }
+   },
+   "pr": {
+    "master": true,
+    "id": "pr",
+    "kind": "metric",
+    "claim": "30–40% off was the most common discount: 64 of the 234 bookings in the last 4 quarters.",
+    "big": {
+     "label": "Discount off list · last 4 quarters",
+     "value": "41.6%",
+     "foot": "234 bookings · down 0.4 pts on the 4 quarters before",
+     "basis": "Bookings register through r3drRows (no page chips), last 4 quarters (234 bookings) against the 4 quarters before; bands r3bdOf; tiles: the tab's KPI strip, every booking"
+    },
+    "bigText": "41.6%",
+    "sup": [],
+    "tiles": [
+     {
+      "k": "net $ per TiB",
+      "title": "Net $ per TiB",
+      "v": "$564",
+      "line": "21% under the book median ($714)",
+      "shown": "21% under the book median ($714)"
+     },
+     {
+      "k": "discount off list",
+      "title": "Discount off list",
+      "v": "41.9%",
+      "line": "$442.9M off $1.06B at list",
+      "shown": "$442.9M off $1.06B at list"
+     }
+    ],
+    "period": "Every booking on record · the Pricing tab’s own KPI strip, a different window from the slide above and below",
+    "lead": {
+     "kind": "ddl-bands",
+     "trace": [
+      {
+       "shown": "3",
+       "label": "0–20%",
+       "src": "r3bdOf band of each booking in the window"
+      },
+      {
+       "shown": "41",
+       "label": "20–30%",
+       "src": "r3bdOf band of each booking in the window"
+      },
+      {
+       "shown": "64",
+       "label": "30–40%",
+       "src": "r3bdOf band of each booking in the window"
+      },
+      {
+       "shown": "61",
+       "label": "40–50%",
+       "src": "r3bdOf band of each booking in the window"
+      },
+      {
+       "shown": "43",
+       "label": "50–60%",
+       "src": "r3bdOf band of each booking in the window"
+      },
+      {
+       "shown": "22",
+       "label": "60–70%",
+       "src": "r3bdOf band of each booking in the window"
+      }
+     ]
+    },
+    "chart": {
+     "kind": "ddl-pr",
+     "native": true,
+     "n": 16,
+     "trace": [
+      {
+       "shown": "47.5%",
+       "label": "Deal size: Small deals",
+       "line": "+5.9 pts · $2.0M",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "40.9%",
+       "label": "Deal size: Mid-size deals",
+       "line": "−0.7 pts · $499K",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "34.8%",
+       "label": "Deal size: Large deals",
+       "line": "−6.8 pts · $1.5M",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "30%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "35%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "40%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "45%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "50%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "45.2%",
+       "label": "Business type: Renewal",
+       "line": "+3.6 pts · $711K",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "41.1%",
+       "label": "Business type: Existing",
+       "line": "−0.5 pts · $390K",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "41.0%",
+       "label": "Business type: New to product",
+       "line": "−0.6 pts · $146K",
+       "src": "r3drCut + r3drBody usd formula"
+      },
+      {
+       "shown": "30%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "35%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "40%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "45%",
+       "label": "axis",
+       "src": "axis tick"
+      },
+      {
+       "shown": "50%",
+       "label": "axis",
+       "src": "axis tick"
+      }
+     ]
+    },
+    "ddl": {
+     "v": 1,
+     "claim": "30–40% off was the most common discount: 64 of the 234 bookings in the last 4 quarters.",
+     "nativeClaim": "Kentworth Biosciences pays $564 a TiB net, 21% under the book median ($714), at 41.9% off list.",
+     "basis": "Bookings register through r3drRows (no page chips), last 4 quarters (234 bookings) against the 4 quarters before; bands r3bdOf; tiles: the tab's KPI strip, every booking",
+     "trace": [
+      {
+       "shown": "41.6%",
+       "label": "Kentworth, all deals",
+       "n": 234,
+       "src": "r3drSt(*).now.d = 1 − net/list"
+      },
+      {
+       "shown": "3",
+       "label": "0–20% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "41",
+       "label": "20–30% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "64",
+       "label": "30–40% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "61",
+       "label": "40–50% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "43",
+       "label": "50–60% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "22",
+       "label": "60–70% off",
+       "src": "bookings in the window by r3bdOf(1 − net/list)"
+      },
+      {
+       "shown": "12.7 pts",
+       "label": "Deal size",
+       "src": "r3drCut d.gap"
+      },
+      {
+       "shown": "4.2 pts",
+       "label": "Business type",
+       "src": "r3drCut d.gap"
+      }
+     ]
+    },
+    "drill": true,
+    "sups": 0,
+    "leadCharts": 1,
+    "leadTables": 0,
+    "views": 2,
+    "actions": 0,
+    "geo": {
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "low": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "next": null,
+     "inkBottom": 780,
+     "inkRight": 1663
+    },
+    "over": [],
+    "hits": [],
+    "small": [],
+    "parts": {
+     "lead": 7,
+     "low": 6,
+     "nums": 13
+    }
+   },
+   "wl": {
+    "master": true,
+    "id": "wl",
+    "kind": "metric",
+    "claim": "Kentworth has won 5 of its 9 decided bids since FY24 (56%) — $5.9M of the $10.1M bid.",
+    "big": {
+     "label": "Win rate · all decided bids on record",
+     "value": "56%",
+     "foot": null,
+     "basis": "Win rate (%) · all decided bids on record"
+    },
+    "bigText": "56%",
+    "sup": [],
+    "tiles": [
+     {
+      "k": "win rate, growth bids",
+      "title": "Win rate, growth bids",
+      "v": "50%",
+      "line": "4 of 8 won · new business 1 of 4",
+      "shown": "4 of 8 won · new business 1 of 4"
+     },
+     {
+      "k": "median days to close",
+      "title": "Median days to close",
+      "v": "145 won · days 242 lost · days",
+      "line": "similar 128 won · 171 lost",
+      "shown": "similar 128 won · 171 lost"
+     },
+     {
+      "k": "renewal win rate",
+      "title": "Renewal win rate",
+      "v": "100%",
+      "line": "1 of 1 renewal won",
+      "shown": "1 of 1 renewal won"
+     }
+    ],
+    "period": "All history · 9 decided bids · FY24–FY27",
+    "lead": {
+     "kind": "ddl-wlq",
+     "trace": [
+      {
+       "shown": "$1.1M",
+       "label": "FY24 Q2",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$2.1M",
+       "label": "FY24 Q3",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$926K",
+       "label": "FY24 Q4",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$2.5M",
+       "label": "FY26 Q2",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$1.3M",
+       "label": "FY26 Q3",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$284K / $596K",
+       "label": "FY27 Q1",
+       "src": "wl4Model dec by r3QKey"
+      },
+      {
+       "shown": "$1.2M",
+       "label": "FY27 Q2",
+       "src": "wl4Model dec by r3QKey"
+      }
+     ]
+    },
+    "chart": {
+     "kind": "ddl-wl",
+     "native": true,
+     "n": 8,
+     "trace": [
+      {
+       "shown": "$3.2M / $284K",
+       "label": "FA-X70R3",
+       "src": "wl4Model dec by model"
+      },
+      {
+       "shown": "$1.1M / $2.1M",
+       "label": "FB-S200",
+       "src": "wl4Model dec by model"
+      },
+      {
+       "shown": "$0 / $2.5M",
+       "label": "FA-C70R4",
+       "src": "wl4Model dec by model"
+      },
+      {
+       "shown": "$0 / $926K",
+       "label": "CBS-V20",
+       "src": "wl4Model dec by model"
+      },
+      {
+       "shown": "$1.2M",
+       "label": "FA-X70R3 expansion",
+       "id": "OPP-000064",
+       "line": "Pricing · Cloud native",
+       "src": "wl4Model lost"
+      },
+      {
+       "shown": "$596K",
+       "label": "FA-X70R3 expansion",
+       "id": "OPP-000098",
+       "line": "Product / features · Cloud native",
+       "src": "wl4Model lost"
+      },
+      {
+       "shown": "$1.3M",
+       "label": "FA-X70R3 refresh",
+       "id": "OPP-000056",
+       "line": "No immediate need · Hitachi",
+       "src": "wl4Model lost"
+      },
+      {
+       "shown": "$1.1M",
+       "label": "FB-S200 new workload",
+       "id": "OPP-H0034",
+       "line": "Incumbent vendor · HPE",
+       "src": "wl4Model lost"
+      }
+     ]
+    },
+    "ddl": {
+     "v": 1,
+     "claim": null,
+     "nativeClaim": null,
+     "basis": "Opportunities and win/loss registers through wl4Model(P-002, 'all'): 9 decided bids since FY24 by the fiscal quarter they closed (r3QKey); no-decision bids left out",
+     "trace": [
+      {
+       "shown": "$5.9M",
+       "label": "Won",
+       "n": 5,
+       "src": "wl4Model rate.wv"
+      },
+      {
+       "shown": "$4.3M",
+       "label": "Lost",
+       "n": 4,
+       "src": "wl4Model rate.lv"
+      },
+      {
+       "shown": "$1.1M",
+       "label": "FY24 Q2",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$2.1M",
+       "label": "FY24 Q3",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$926K",
+       "label": "FY24 Q4",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$2.5M",
+       "label": "FY26 Q2",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$1.3M",
+       "label": "FY26 Q3",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$284K / $596K",
+       "label": "FY27 Q1",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$1.2M",
+       "label": "FY27 Q2",
+       "src": "wl4Model dec by r3QKey(close date)"
+      },
+      {
+       "shown": "$3.2M / $284K",
+       "label": "FA-X70R3",
+       "n": "3 lost, 1 won",
+       "src": "wl4Model dec grouped by model"
+      },
+      {
+       "shown": "$1.1M / $2.1M",
+       "label": "FB-S200",
+       "n": "1 lost, 1 won",
+       "src": "wl4Model dec grouped by model"
+      },
+      {
+       "shown": "$0 / $2.5M",
+       "label": "FA-C70R4",
+       "n": "0 lost, 2 won",
+       "src": "wl4Model dec grouped by model"
+      },
+      {
+       "shown": "$0 / $926K",
+       "label": "CBS-V20",
+       "n": "0 lost, 1 won",
+       "src": "wl4Model dec grouped by model"
+      }
+     ]
+    },
+    "drill": true,
+    "sups": 0,
+    "leadCharts": 1,
+    "leadTables": 0,
+    "views": 2,
+    "actions": 0,
+    "geo": {
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "low": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "next": null,
+     "inkBottom": 824,
+     "inkRight": 1663
+    },
+    "over": [],
+    "hits": [],
+    "small": [],
+    "parts": {
+     "lead": 16,
+     "low": 8,
+     "nums": 11
+    }
+   }
+  },
+  "alerts": {
+   "pipe": {
+    "on": true,
+    "lead": 2,
+    "low": 26
+   },
+   "pr": {
+    "on": true,
+    "lead": 18,
+    "low": 39
+   },
+   "wl": {
+    "on": true,
+    "lead": 8,
+    "low": 16
+   }
+  },
+  "dock_1440": {
+   "overlap": false,
+   "dock": true
+  },
+  "dock_1280": {
+   "overlap": false,
+   "dock": true
+  },
+  "customer": {
+   "aud": "customer",
+   "ids": [
+    "cover",
+    "ov",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "rel",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "ddl": 0
+  },
+  "trace": {
+   "pipe": {
+    "tokens": 13,
+    "not_in_native_text": [
+     "$3.5M"
+    ],
+    "unexplained": []
+   },
+   "pr": {
+    "tokens": 38,
+    "not_in_native_text": [
+     "35%",
+     "45%",
+     "70%"
+    ],
+    "unexplained": []
+   },
+   "wl": {
+    "tokens": 14,
+    "not_in_native_text": [
+     "56%"
+    ],
+    "unexplained": []
+   }
+  },
+  "sdm": {
+   "role": "sales.dm",
+   "deck": [
+    "cover",
+    "ov",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "pipe": {
+    "claim": "Open pipeline is $16.6M across 9 deals; $13.1M of it is dated to close in FY27 Q4.",
+    "ddl": true,
+    "actions": 0,
+    "over": [],
+    "hits": []
+   },
+   "wl": {
+    "claim": "Kentworth has won 5 of its 9 decided bids since FY24 (56%) — $5.9M of the $10.1M bid.",
+    "ddl": true,
+    "actions": 0,
+    "over": [],
+    "hits": []
+   },
+   "brief": 8
+  },
+  "rapid": {
+   "jobs": 0,
+   "outs": 0,
+   "slides": 1,
+   "idx": 5
+  },
+  "walk_bad": [],
+  "partial_role": "ops.an",
+  "partial_pipe": "no pipe slide for ops.an ['cover', 'ov', 'health', 'ch-ib', 'fleet', 'lc', 'cp', 'rel', 'close']",
+  "drill": {
+   "pipe": {
+    "open": false,
+    "acct": "P-002",
+    "sec": "deals",
+    "view": "Pipeline"
+   },
+   "pr": {
+    "open": false,
+    "acct": "P-002",
+    "sec": "deals",
+    "view": "Pricing"
+   },
+   "wl": {
+    "open": false,
+    "acct": "P-002",
+    "sec": "deals",
+    "view": "Win/loss"
+   }
+  },
+  "reduced": [
+   [
+    "pipe",
+    0,
+    true
+   ],
+   [
+    "wl",
+    0,
+    true
+   ]
+  ],
+  "w390": {
+   "scroll": false,
+   "geo": {
+    "lead": [
+     95,
+     204,
+     1568,
+     140
+    ],
+    "tiles": [
+     95,
+     372,
+     1568,
+     120
+    ],
+    "low": [
+     95,
+     512,
+     1568,
+     398
+    ],
+    "next": null,
+    "inkBottom": 824,
+    "inkRight": 1663
+   }
+  },
+  "save": {
+   "saved": {
+    "k": "saved",
+    "rec": 16
+   },
+   "reopen": {
+    "n": 16,
+    "role": "sales.dm",
+    "ddl": true
+   }
+  },
+  "regression_vs_7c5eb8ee": {
+   "method": "archived pre-ddl dk2 sources rebuilt byte-exact to 7c5eb8ee (file://), every slide text + box geometry compared, reduced motion",
+   "result": {
+    "None|full": {
+     "ids_same": true,
+     "n": 16,
+     "changed": [
+      "pipe",
+      "wl"
+     ],
+     "errs": []
+    },
+    "sales.ld|full": {
+     "ids_same": true,
+     "n": 18,
+     "changed": [
+      "pipe",
+      "pr",
+      "wl"
+     ],
+     "errs": []
+    },
+    "None|brief": {
+     "ids_same": true,
+     "n": 8,
+     "changed": [],
+     "errs": []
+    }
+   }
+  },
+  "thin_accounts": {
+   "P-010": {
+    "ids": [
+     "cover",
+     "ov",
+     "ch-fin",
+     "ltv",
+     "bk",
+     "rn",
+     "ch-deals",
+     "pipe",
+     "pr",
+     "wl",
+     "ch-ib",
+     "fleet",
+     "lc",
+     "cp",
+     "rel",
+     "ch-svc",
+     "close"
+    ],
+    "pipe": {
+     "kind": "metric",
+     "ddl": "off",
+     "lead": null,
+     "chart": "cuts-ledger",
+     "claim": "Open pipeline is $370K across 1 deal, 47% of where FY27 started.",
+     "next": false
+    },
+    "pr": {
+     "kind": "metric",
+     "ddl": "off",
+     "lead": "track",
+     "chart": "discount-tracks",
+     "claim": "Beacon Networks pays $652 a TiB net, 9% under the book median ($714), at 41.8% off list.",
+     "next": false
+    },
+    "wl": {
+     "kind": "metric",
+     "ddl": "off",
+     "lead": "bids",
+     "chart": "bid-register",
+     "claim": "Beacon has won all 4 of its decided bids since FY24: $5.9M.",
+     "next": false
+    },
+    "scan": [],
+    "errs": []
+   },
+   "P-008": {
+    "ids": [
+     "cover",
+     "ov",
+     "ch-fin",
+     "ltv",
+     "bk",
+     "rn",
+     "ch-deals",
+     "pipe",
+     "pr",
+     "wl",
+     "ch-ib",
+     "fleet",
+     "lc",
+     "cp",
+     "rel",
+     "ch-svc",
+     "close"
+    ],
+    "pipe": {
+     "kind": "metric",
+     "ddl": "off",
+     "lead": "cut",
+     "chart": "cuts-ledger",
+     "claim": "Open pipeline is $4.1M across 4 deals, 75% of where FY27 started.",
+     "next": false
+    },
+    "pr": {
+     "kind": "metric",
+     "ddl": "on",
+     "lead": "ddl-bands",
+     "chart": "ddl-pr",
+     "claim": "30–40% off was the most common discount: 7 of the 20 bookings in the last 4 quarters.",
+     "next": false
+    },
+    "wl": {
+     "kind": "metric",
+     "ddl": "on",
+     "lead": "ddl-wlq",
+     "chart": "ddl-wl",
+     "claim": "Granholm has won 2 of its 3 decided bids since FY23 — $1.1M of the $3.8M bid.",
+     "next": false
+    },
+    "scan": [],
+    "errs": []
+   },
+   "note": "P-010: v1 on all three. P-008: pipe v1 (pl4Model few=true); pr and wl ddl."
+  }
+ },
+ "findings": [],
+ "errors": [],
+ "skipped": [
+  "83/70 sweep",
+  "full role matrix (sales.dm, sales.ld, cx.csm partial only)",
+  "video",
+  "CVD",
+  "real devices",
+  "portfolio/territory decks (aggregate story slides, untouched)",
+  "partial renewals-only Pipeline form: not reachable through the deck API for ops.an / cx.csm; guarded to v1"
+ ],
+ "scan_ld": [],
+ "scan_sdm": [],
+ "round": "simple hierarchy: header = figure + one primary chart; breakdown <= 2 views; facts only",
+ "previous_rounds": {
+  "517ef931": "out/archive/before-deals-factual-20261209/deals-decisions.json (suggestion strip)",
+  "6f8309e5": "out/archive/before-deals-simple-20261209/deals-decisions.json (facts, dense header)"
+ },
+ "images_read_this_round": 2
+}

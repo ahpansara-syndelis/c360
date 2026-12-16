@@ -1,0 +1,23 @@
+/* Approved local Step 2: Focus depth. Native brief/full semantics and controls remain intact. */
+.prs .prs-dpf.prs-wz-step[data-depth=brief] .prs-wz-opts { grid-template-columns:1.55fr 1fr; }
+.prs .prs-dpf.prs-wz-step[data-depth=full] .prs-wz-opts { grid-template-columns:1fr 1.55fr; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh { max-width:1000px; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh h2 { font-size:44px; line-height:1.05; color:#121317; letter-spacing:-.03em; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh > p:last-child { max-width:960px; font-size:17px; line-height:1.5; color:#3C3F47; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh > .prs-eb { font-size:12px; color:#596670; text-transform:none; letter-spacing:.02em; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on { border-color:var(--prs-brand); background:#EDF5F9; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp .prs-wz-ovd { background:none; height:244px; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-ovd { background:none; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp:not(.on) .prs-wz-fc { width:150px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 74px)) rotate(calc(var(--f) * 4deg)); }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:245px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 139px)) rotate(calc(var(--f) * 4deg)); }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on > b { font-size:30px; }
+.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on > small b { font-size:28px; }
+@media (max-width:1000px) {
+  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:160px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 80px)) rotate(calc(var(--f) * 4deg)); }
+}
+@media (max-width:640px) {
+  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-opts { grid-template-columns:minmax(0,1fr) !important; }
+  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh h2 { font-size:35px; }
+  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:150px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 77px)) rotate(calc(var(--f) * 3deg)); }
+}
+@media (prefers-reduced-motion:reduce) { .prs-dpf * { animation:none !important; transition:none !important; } }

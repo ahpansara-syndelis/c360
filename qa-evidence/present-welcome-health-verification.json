@@ -1,0 +1,83 @@
+{
+  "findings": [],
+  "errors": [],
+  "checks": {
+    "native": {
+      "score": 55,
+      "native": 55,
+      "badge": "Account healthOverview score55/ 100",
+      "aria": "Account health: 55 out of 100. Source: Overview account-health model.",
+      "cards": [
+        "FinanceBookings tabNet bookings$55.2MLast 12 months162 bookings",
+        "DealsPipeline tabOpen pipeline$16.6MAs of 18 Aug 20269 open deals",
+        "Install baseFleet tabArrays installed1,780As of 18 Aug 2026122 with support lapsed",
+        "ServiceService tabOpen escalations14As of 18 Aug 2026The oldest open 491 days"
+      ]
+    },
+    "roles": {
+      "sales.dm": "55",
+      "sales.ae": "55",
+      "tech.mgr": "55",
+      "fin.an": "55",
+      "tech.se": "55",
+      "fin.ld": "55"
+    },
+    "states": {
+      "customer": false,
+      "missing": false,
+      "zero": "0"
+    },
+    "1440": {
+      "overflow": false,
+      "health": [
+        1152.703125,
+        690.421875,
+        1384,
+        756.421875
+      ],
+      "header": [
+        56,
+        688.859375,
+        1384,
+        758
+      ],
+      "intersects": false
+    },
+    "1280": {
+      "overflow": false,
+      "health": [
+        1000.703125,
+        545.90625,
+        1232,
+        611.90625
+      ],
+      "header": [
+        48,
+        544.34375,
+        1232,
+        613.484375
+      ],
+      "intersects": false
+    },
+    "390": {
+      "overflow": false,
+      "health": [
+        16,
+        965.296875,
+        247.296875,
+        1031.296875
+      ],
+      "header": [
+        16,
+        869,
+        374,
+        1031.296875
+      ],
+      "intersects": false
+    },
+    "four_cards_unchanged": true,
+    "static_reduced_motion": true
+  },
+  "source": "PRS.M.health.score = rounded Overview modelFor(account).comp.score, out of100. No native rating label; none invented.",
+  "page_md5": "08dcd0b184181ae4b598042174ba8feb"
+}

@@ -1,0 +1,238 @@
+{
+  "dev": {
+    "md5": "885e7354a75e70d7e64b58fe7bdebce7",
+    "sha256": "bc9603906b70def548d69c6bcac56e13c44c473d0a29ff6d0cabaa4459628ffb",
+    "bytes": 15203059
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "cases": [
+    {
+      "text": "Q1 FY28\n$3.4M\n\nDue by quarter \u00b7 Q3 FY27 to Q2 FY28\n\nQ3 FY27\n$4.5M\nQ4 FY27\n$1.1M\nQ1 FY28\n$3.4M\nQ2 FY28\n$0\n\nAs of 18 Aug 2026 \u00b7 Financials \u203a Renewals",
+      "w": 310,
+      "h": 224.734375,
+      "x": 848,
+      "y": 227,
+      "valueSize": 18,
+      "titleSize": 13,
+      "mini": 1,
+      "ratio": 0,
+      "notes": 0,
+      "rows": 0,
+      "within": true,
+      "id": "rn"
+    },
+    {
+      "text": "Install base health\n70 of 100\n\nRecorded scale\n\nStatus\nWatch\nmeasures on track\n3 / 5\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+      "w": 310,
+      "h": 180.6875,
+      "x": 306,
+      "y": 348,
+      "valueSize": 18,
+      "titleSize": 13,
+      "mini": 0,
+      "ratio": 1,
+      "notes": 0,
+      "rows": 2,
+      "within": true,
+      "id": "cp"
+    },
+    {
+      "text": "On large deals\n31.5%\n\nlarge deals, $750K and over\n\nDiscount off list \u00b7 all records\n\nAll bookings\n41.9%\nLarge deals\n31.5%\nSmall deals\n47.0%\nBooking count\n140\n\nAs of 18 Aug 2026 \u00b7 Deals \u203a Pricing",
+      "w": 310,
+      "h": 261.21875,
+      "x": 707,
+      "y": 308,
+      "valueSize": 18,
+      "titleSize": 13,
+      "mini": 1,
+      "ratio": 0,
+      "notes": 1,
+      "rows": 1,
+      "within": true,
+      "id": "pr"
+    },
+    {
+      "text": "Realised\n$614.3M\n\nModel revenue by status\n\nRealised\n$614.3M\nContracted\n$342.3M\nExpected\n$266.7M\n\nAs of 18 Aug 2026 \u00b7 Overview lifetime value, a model: rates are inputs, not register data",
+      "w": 310,
+      "h": 213.375,
+      "x": 848,
+      "y": 232,
+      "valueSize": 18,
+      "titleSize": 13,
+      "mini": 1,
+      "ratio": 0,
+      "notes": 0,
+      "rows": 0,
+      "within": true,
+      "id": "ltv"
+    },
+    {
+      "text": "HW \u00b7 Median age\n324 d\n\nAge of currently open cases \u00b7 at the as-of date\n\nOpen now\n402\n\nAs of 18 Aug 2026 \u00b7 Escalations and cases registers",
+      "w": 310,
+      "h": 137.84375,
+      "x": 695,
+      "y": 480,
+      "valueSize": 18,
+      "titleSize": 13,
+      "mini": 0,
+      "ratio": 0,
+      "notes": 1,
+      "rows": 1,
+      "within": true,
+      "id": "svc"
+    },
+    {
+      "text": "Median days to close\n\nsimilar 128 won \u00b7 171 lost\n\nwon\n145 days\nlost\n242 days\n\nAs of 18 Aug 2026 \u00b7 Deals \u203a Win/loss",
+      "w": 310,
+      "h": 163.6875,
+      "x": 907,
+      "y": 356,
+      "valueSize": null,
+      "titleSize": 13,
+      "mini": 0,
+      "ratio": 0,
+      "notes": 1,
+      "rows": 2,
+      "within": true,
+      "id": "wl"
+    }
+  ],
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "ch-fin",
+          "count": 40,
+          "invalid": 0
+        },
+        {
+          "id": "ch-ib",
+          "count": 44,
+          "invalid": 0
+        },
+        {
+          "id": "ch-svc",
+          "count": 19,
+          "invalid": 0
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "slides": [
+        {
+          "id": "fleet",
+          "count": 22,
+          "invalid": 0
+        },
+        {
+          "id": "lc",
+          "count": 40,
+          "invalid": 0
+        },
+        {
+          "id": "cp",
+          "count": 39,
+          "invalid": 0
+        },
+        {
+          "id": "rn",
+          "count": 41,
+          "invalid": 0
+        },
+        {
+          "id": "svc",
+          "count": 37,
+          "invalid": 0
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "ch-fin",
+          "count": 31,
+          "invalid": 0
+        },
+        {
+          "id": "ch-ib",
+          "count": 29,
+          "invalid": 0
+        },
+        {
+          "id": "ch-svc",
+          "count": 24,
+          "invalid": 0
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "slides": [
+        {
+          "id": "fleet",
+          "count": 22,
+          "invalid": 0
+        },
+        {
+          "id": "lc",
+          "count": 38,
+          "invalid": 0
+        },
+        {
+          "id": "cp",
+          "count": 39,
+          "invalid": 0
+        },
+        {
+          "id": "rn",
+          "count": 31,
+          "invalid": 0
+        },
+        {
+          "id": "svc",
+          "count": 4,
+          "invalid": 0
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "ch-fin",
+          "count": 32,
+          "invalid": 0
+        },
+        {
+          "id": "ch-ib",
+          "count": 31,
+          "invalid": 0
+        },
+        {
+          "id": "ch-svc",
+          "count": 23,
+          "invalid": 0
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "errors": [],
+  "skipped": [
+    "70-account sweep",
+    "full-role/FPS/device certification",
+    "new motion/content redesign"
+  ]
+}

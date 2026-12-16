@@ -1,0 +1,2849 @@
+{
+ "current": {
+  "dev_md5": "7c5eb8eedb10459ed45468355dd2d538",
+  "prod_md5": "e86c76dbd18626dc997df6c3f347838e",
+  "geo_ok": true,
+  "geo": {
+   "master": true,
+   "id": "bk",
+   "kind": "adopt",
+   "dch": true,
+   "bandH": 432,
+   "band": [
+    0,
+    -0.0,
+    1758,
+    432
+   ],
+   "lead": [
+    95,
+    204,
+    1568,
+    140
+   ],
+   "ex": [
+    95,
+    204,
+    1568,
+    140
+   ],
+   "exBottom": 349,
+   "exRight": 1663,
+   "tiles": [
+    95,
+    372,
+    1568,
+    120
+   ],
+   "bottom": [
+    95,
+    512,
+    1568,
+    398
+   ],
+   "bottomInk": 910,
+   "footer": [
+    0,
+    918,
+    1758,
+    70
+   ],
+   "leadChart": {
+    "kind": "quarters",
+    "trace": [
+     {
+      "shown": "No bookings",
+      "label": "FY25 Q3",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "No bookings",
+      "label": "FY25 Q4",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "No bookings",
+      "label": "FY26 Q1",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "$21.3M",
+      "label": "FY26 Q2",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "$19.6M",
+      "label": "FY26 Q3",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "No bookings",
+      "label": "FY26 Q4",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "$17.5M",
+      "label": "FY27 Q1",
+      "src": "Bookings tab quarters (crown model)"
+     },
+     {
+      "shown": "$21.6M",
+      "label": "FY27 Q2",
+      "src": "Bookings tab quarters (crown model)"
+     }
+    ],
+    "foot": "Customer since Jul 2018 \u00b7 records begin May 2023"
+   },
+   "chart": null
+  },
+  "facts": {
+   "bigText": "$138.1M",
+   "q8": "$80.1M",
+   "lq": "$21.6M",
+   "recK": "Bookings on record \u00b7 since May 2023",
+   "recD": "Customer since Jul 2018 \u00b7 records begin May 2023"
+  },
+  "lead_trace": [
+   {
+    "shown": "No bookings",
+    "label": "FY25 Q3",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "No bookings",
+    "label": "FY25 Q4",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "No bookings",
+    "label": "FY26 Q1",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "$21.3M",
+    "label": "FY26 Q2",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "$19.6M",
+    "label": "FY26 Q3",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "No bookings",
+    "label": "FY26 Q4",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "$17.5M",
+    "label": "FY27 Q1",
+    "src": "Bookings tab quarters (crown model)"
+   },
+   {
+    "shown": "$21.6M",
+    "label": "FY27 Q2",
+    "src": "Bookings tab quarters (crown model)"
+   }
+  ],
+  "labels": {
+   "q": [
+    "Q3@16",
+    "Q4@16",
+    "Q1@16",
+    "Q2@16",
+    "Q3@16",
+    "Q4@16",
+    "Q1@16",
+    "Q2@16"
+   ],
+   "fy": [
+    "FY25@14",
+    "FY26@14",
+    "FY27@14"
+   ],
+   "clip": [],
+   "overlap": [],
+   "gapQtoFY": 1.9999969133332343,
+   "cells": 9,
+   "mesh": "std",
+   "leadParts": 8,
+   "lowParts": 14
+  },
+  "alerts": {
+   "on": true,
+   "lead": 5,
+   "low": 23
+  },
+  "errors": [],
+  "findings": [],
+  "scope": "Focused Bookings readability recheck on DEV 7c5eb8ee (type-only change: quarter labels 12->16 px, fiscal-year labels 12->14 px). Wider QA in the same file (\"prior\") ran on 5185cdd9."
+ },
+ "prior_5185cdd9": {
+  "scope": "Focused DEV chart-layout check (dch): SDM full metric families, one brief area per domain, portfolio/territory samples, authorized Pricing once; not an 83/70 sweep.",
+  "findings": [],
+  "errors": [],
+  "checks": {
+   "acct_full": [
+    "cover",
+    "ov",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "metrics": {
+    "bk": {
+     "geo": {
+      "master": true,
+      "id": "bk",
+      "kind": "adopt",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 349,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 910,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "quarters",
+       "trace": [
+        {
+         "shown": "No bookings",
+         "label": "FY25 Q3",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY25 Q4",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY26 Q1",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$21.3M",
+         "label": "FY26 Q2",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$19.6M",
+         "label": "FY26 Q3",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY26 Q4",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$17.5M",
+         "label": "FY27 Q1",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$21.6M",
+         "label": "FY27 Q2",
+         "src": "Bookings tab quarters (crown model)"
+        }
+       ],
+       "foot": "Customer since Jul 2018 \u00b7 records begin May 2023"
+      },
+      "chart": null
+     },
+     "rec": {
+      "id": "bk",
+      "kind": "adopt",
+      "big": null,
+      "sup": null,
+      "tiles": [],
+      "lead": {
+       "kind": "quarters",
+       "trace": [
+        {
+         "shown": "No bookings",
+         "label": "FY25 Q3",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY25 Q4",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY26 Q1",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$21.3M",
+         "label": "FY26 Q2",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$19.6M",
+         "label": "FY26 Q3",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "No bookings",
+         "label": "FY26 Q4",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$17.5M",
+         "label": "FY27 Q1",
+         "src": "Bookings tab quarters (crown model)"
+        },
+        {
+         "shown": "$21.6M",
+         "label": "FY27 Q2",
+         "src": "Bookings tab quarters (crown model)"
+        }
+       ],
+       "foot": "Customer since Jul 2018 \u00b7 records begin May 2023"
+      },
+      "chart": null,
+      "bigText": "$138.1M",
+      "q8": "$80.1M",
+      "lq": "$21.6M",
+      "recK": "Bookings on record \u00b7 since May 2023",
+      "recD": "Customer since Jul 2018 \u00b7 records begin May 2023",
+      "parts": 8,
+      "lowParts": 9,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "rn": {
+     "geo": {
+      "master": true,
+      "id": "rn",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 850,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "series",
+       "trace": [
+        {
+         "shown": "$4.5M",
+         "label": "Q3 FY27",
+         "src": "native series"
+        },
+        {
+         "shown": "$1.1M",
+         "label": "Q4 FY27",
+         "src": "native series"
+        },
+        {
+         "shown": "$3.4M",
+         "label": "Q1 FY28",
+         "src": "native series"
+        },
+        {
+         "shown": "$0",
+         "label": "Q2 FY28",
+         "src": "native series"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "status-bands",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "rn",
+      "kind": "metric",
+      "big": {
+       "label": "Renewals \u00b7 due in the next 12 months",
+       "value": "$9.1M",
+       "foot": null,
+       "basis": "Renewals ($) \u00b7 due in the next 12 months"
+      },
+      "sup": [
+       {
+        "k": "Due within 90 days",
+        "v": "$4.5M",
+        "d": "40 renewals"
+       },
+       {
+        "k": "Largest coming up",
+        "v": "$389K",
+        "d": "FlashArray FA-XL170 \u00b7 21 Oct \u00b7 quote in progress"
+       }
+      ],
+      "tiles": [
+       "92%",
+       "83%",
+       "86%",
+       "$2.3M"
+      ],
+      "lead": {
+       "kind": "series",
+       "trace": [
+        {
+         "shown": "$4.5M",
+         "label": "Q3 FY27",
+         "src": "native series"
+        },
+        {
+         "shown": "$1.1M",
+         "label": "Q4 FY27",
+         "src": "native series"
+        },
+        {
+         "shown": "$3.4M",
+         "label": "Q1 FY28",
+         "src": "native series"
+        },
+        {
+         "shown": "$0",
+         "label": "Q2 FY28",
+         "src": "native series"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "status-bands",
+       "metric": null,
+       "n": 8,
+       "trace": [
+        {
+         "shown": "$3.8M",
+         "label": "Not started",
+         "line": "37 systems",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "$2.9M",
+         "label": "Quote in progress",
+         "line": "27 systems",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "$2.1M",
+         "label": "Quote delivered",
+         "line": "21 systems",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "$327K",
+         "label": "Not available to renew",
+         "line": "7 systems",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "70",
+         "label": "Renewed",
+         "line": "",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "11",
+         "label": "Overdue",
+         "line": "",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "1",
+         "label": "Lost",
+         "line": "",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "1",
+         "label": "End of life",
+         "line": "",
+         "src": "native band part (title)"
+        }
+       ]
+      },
+      "bigText": "$9.1M",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 4,
+      "lowParts": 8,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "pipe": {
+     "geo": {
+      "master": true,
+      "id": "pipe",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 344,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 826,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "cut",
+       "trace": [
+        {
+         "shown": "$12.0M",
+         "label": "Growth",
+         "line": "72%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$4.6M",
+         "label": "Renewal",
+         "line": "28%",
+         "src": "native cut band part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "cuts-ledger",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "pipe",
+      "kind": "metric",
+      "big": {
+       "label": "Open pipeline",
+       "value": "$16.6M",
+       "foot": null,
+       "basis": "Open pipeline ($) \u00b7 as of 18 Aug 2026"
+      },
+      "sup": [
+       {
+        "k": "Start of FY27",
+        "v": "$3.1M",
+        "d": "open pipeline when the year began"
+       }
+      ],
+      "tiles": [
+       "48%",
+       "45%",
+       "26%",
+       "28%"
+      ],
+      "lead": {
+       "kind": "cut",
+       "trace": [
+        {
+         "shown": "$12.0M",
+         "label": "Growth",
+         "line": "72%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$4.6M",
+         "label": "Renewal",
+         "line": "28%",
+         "src": "native cut band part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "cuts-ledger",
+       "metric": null,
+       "n": 7,
+       "trace": [
+        {
+         "shown": "$7.9M",
+         "label": "Advanced, negotiating on",
+         "line": "48%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$8.7M",
+         "label": "Earlier stages",
+         "line": "52%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$7.4M",
+         "label": "No warning flag",
+         "line": "45%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$9.2M",
+         "label": "Flagged",
+         "line": "55%",
+         "src": "native cut band part (title)"
+        },
+        {
+         "shown": "$3.3M",
+         "label": "FA-XL170 refresh",
+         "line": "11 Nov 2026",
+         "src": "native ledger row"
+        },
+        {
+         "shown": "$3.3M",
+         "label": "FA-XL170 refresh",
+         "line": "30 Jan 2027",
+         "src": "native ledger row"
+        },
+        {
+         "shown": "$2.5M",
+         "label": "FA-XL170 expansion",
+         "line": "23 Dec 2026",
+         "src": "native ledger row"
+        }
+       ]
+      },
+      "bigText": "$16.6M",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 2,
+      "lowParts": 7,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "wl": {
+     "geo": {
+      "master": true,
+      "id": "wl",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 852,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "bids",
+       "trace": [
+        {
+         "shown": "$1.1M",
+         "label": "FB-S200 new workload, Jun 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$2.1M",
+         "label": "FB-S200 new workload, Sep 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$926K",
+         "label": "CBS-V20 expansion, Dec 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.4M",
+         "label": "FA-C70R4 refresh, Jun 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.1M",
+         "label": "FA-C70R4 expansion, Jul 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.3M",
+         "label": "FA-X70R3 refresh, Oct 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$596K",
+         "label": "FA-X70R3 expansion, Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$284K",
+         "label": "FA-X70R3 refresh, Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.2M",
+         "label": "FA-X70R3 expansion, May 2026",
+         "src": "native bid row"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "bid-register",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "wl",
+      "kind": "metric",
+      "big": {
+       "label": "Win rate \u00b7 all decided bids on record",
+       "value": "56%",
+       "foot": null,
+       "basis": "Win rate (%) \u00b7 all decided bids on record"
+      },
+      "sup": [
+       {
+        "k": "Won",
+        "v": "$5.9M",
+        "d": "5 bids"
+       },
+       {
+        "k": "Lost",
+        "v": "$4.3M",
+        "d": "4 bids"
+       }
+      ],
+      "tiles": [
+       "50%",
+       "145 won \u00b7 days 242 lost \u00b7 days",
+       "100%"
+      ],
+      "lead": {
+       "kind": "bids",
+       "trace": [
+        {
+         "shown": "$1.1M",
+         "label": "FB-S200 new workload, Jun 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$2.1M",
+         "label": "FB-S200 new workload, Sep 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$926K",
+         "label": "CBS-V20 expansion, Dec 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.4M",
+         "label": "FA-C70R4 refresh, Jun 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.1M",
+         "label": "FA-C70R4 expansion, Jul 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.3M",
+         "label": "FA-X70R3 refresh, Oct 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$596K",
+         "label": "FA-X70R3 expansion, Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$284K",
+         "label": "FA-X70R3 refresh, Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.2M",
+         "label": "FA-X70R3 expansion, May 2026",
+         "src": "native bid row"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "bid-register",
+       "metric": null,
+       "n": 9,
+       "trace": [
+        {
+         "shown": "$1.2M",
+         "label": "FA-X70R3 expansion",
+         "line": "Lost \u00b7 pricing \u00b7 May 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$284K",
+         "label": "FA-X70R3 refresh",
+         "line": "Won \u00b7 Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$596K",
+         "label": "FA-X70R3 expansion",
+         "line": "Lost \u00b7 product / features \u00b7 Feb 2026",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.3M",
+         "label": "FA-X70R3 refresh",
+         "line": "Lost \u00b7 no immediate need \u00b7 Oct 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.1M",
+         "label": "FA-C70R4 expansion",
+         "line": "Won \u00b7 Jul 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$1.4M",
+         "label": "FA-C70R4 refresh",
+         "line": "Won \u00b7 Jun 2025",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$926K",
+         "label": "CBS-V20 expansion",
+         "line": "Won \u00b7 Dec 2023",
+         "src": "native bid row"
+        },
+        {
+         "shown": "$2.1M",
+         "label": "FB-S200 new workload",
+         "line": "Won \u00b7 Sep 2023",
+         "src": "native bid row"
+        }
+       ]
+      },
+      "bigText": "56%",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 9,
+      "lowParts": 9,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "fleet": {
+     "geo": {
+      "master": true,
+      "id": "fleet",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 882,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "status-band",
+       "trace": [
+        {
+         "shown": "1,214",
+         "label": "In support",
+         "line": "68%",
+         "src": "native key + native records"
+        },
+        {
+         "shown": "444",
+         "label": "End of life by FY28",
+         "line": "25%",
+         "src": "native key + native records"
+        },
+        {
+         "shown": "122",
+         "label": "Support lapsed",
+         "line": "7%",
+         "src": "native key + native records"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "array-field",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "fleet",
+      "kind": "metric",
+      "big": {
+       "label": "Installed arrays",
+       "value": "1,780",
+       "foot": null,
+       "basis": "Installed arrays \u00b7 as of 18 Aug 2026"
+      },
+      "sup": [
+       {
+        "k": "Support lapsed",
+        "v": "122",
+        "d": "7% of the installed base"
+       },
+       {
+        "k": "End of life by FY28",
+        "v": "444",
+        "d": "25% of the installed base"
+       }
+      ],
+      "tiles": [
+       "70 of 100",
+       "1190 PB",
+       "3.8 yrs",
+       "28"
+      ],
+      "lead": {
+       "kind": "status-band",
+       "trace": [
+        {
+         "shown": "1,214",
+         "label": "In support",
+         "line": "68%",
+         "src": "native key + native records"
+        },
+        {
+         "shown": "444",
+         "label": "End of life by FY28",
+         "line": "25%",
+         "src": "native key + native records"
+        },
+        {
+         "shown": "122",
+         "label": "Support lapsed",
+         "line": "7%",
+         "src": "native key + native records"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "array-field",
+       "metric": null,
+       "n": 3,
+       "trace": [
+        {
+         "shown": "1,214",
+         "label": "In support",
+         "line": "68%",
+         "marks": 1214,
+         "src": "native key + native records"
+        },
+        {
+         "shown": "444",
+         "label": "End of life by FY28",
+         "line": "25%",
+         "marks": 444,
+         "src": "native key + native records"
+        },
+        {
+         "shown": "122",
+         "label": "Support lapsed",
+         "line": "7%",
+         "marks": 122,
+         "src": "native key + native records"
+        }
+       ]
+      },
+      "bigText": "1,780",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 3,
+      "lowParts": 6,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "lc": {
+     "geo": {
+      "master": true,
+      "id": "lc",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 876,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "runway-band",
+       "trace": [
+        {
+         "shown": "122",
+         "label": "Lapsed",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "228",
+         "label": "Within 6 months",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "171",
+         "label": "6 to 12 months",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "1,259",
+         "label": "Later",
+         "line": "",
+         "src": "native key + native field group"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "runway",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "lc",
+      "kind": "metric",
+      "big": {
+       "label": "Arrays \u00b7 support ends within 12 months",
+       "value": "399",
+       "foot": null,
+       "basis": "Arrays \u00b7 support ends within 12 months"
+      },
+      "sup": [
+       {
+        "k": "Within 6 months",
+        "v": "228",
+        "d": "$16.9M of support ARR"
+       },
+       {
+        "k": "Hardware ends first",
+        "v": "650",
+        "d": "end of life before the support term"
+       }
+      ],
+      "tiles": [
+       "70 of 100",
+       "1,259 of 1,780",
+       "122",
+       "100%"
+      ],
+      "lead": {
+       "kind": "runway-band",
+       "trace": [
+        {
+         "shown": "122",
+         "label": "Lapsed",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "228",
+         "label": "Within 6 months",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "171",
+         "label": "6 to 12 months",
+         "line": "",
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "1,259",
+         "label": "Later",
+         "line": "",
+         "src": "native key + native field group"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "runway",
+       "metric": null,
+       "n": 4,
+       "trace": [
+        {
+         "shown": "122",
+         "label": "Lapsed",
+         "marks": 122,
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "228",
+         "label": "Within 6 months",
+         "marks": 228,
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "171",
+         "label": "6 to 12 months",
+         "marks": 171,
+         "src": "native key + native field group"
+        },
+        {
+         "shown": "1,259",
+         "label": "Later",
+         "marks": 1259,
+         "src": "native key + native field group"
+        }
+       ]
+      },
+      "bigText": "399",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 4,
+      "lowParts": 8,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "cp": {
+     "geo": {
+      "master": true,
+      "id": "cp",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 874,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "capacity-band",
+       "trace": [
+        {
+         "shown": "1,390",
+         "label": "Under 60%",
+         "line": "79%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "303",
+         "label": "60 to 79%",
+         "line": "17%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "51",
+         "label": "80 to 89%",
+         "line": "3%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "8",
+         "label": "90% or more",
+         "line": "0%",
+         "src": "native band part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "capacity-field",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "cp",
+      "kind": "metric",
+      "big": {
+       "label": "Usable capacity \u00b7 used on reporting arrays",
+       "value": "43%",
+       "foot": "1,278 arrays more used than 30 days ago",
+       "basis": "Usable capacity (%) \u00b7 used on reporting arrays, as of 18 Aug 2026"
+      },
+      "sup": [
+       {
+        "k": "Usable capacity",
+        "v": "899.3 PB",
+        "d": "384.0 PB of it used"
+       },
+       {
+        "k": "Raw capacity",
+        "v": "1.17 EB",
+        "d": "on the arrays that report"
+       }
+      ],
+      "tiles": [
+       "70 of 100",
+       "70 arrays",
+       "9%",
+       "515 PB"
+      ],
+      "lead": {
+       "kind": "capacity-band",
+       "trace": [
+        {
+         "shown": "1,390",
+         "label": "Under 60%",
+         "line": "79%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "303",
+         "label": "60 to 79%",
+         "line": "17%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "51",
+         "label": "80 to 89%",
+         "line": "3%",
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "8",
+         "label": "90% or more",
+         "line": "0%",
+         "src": "native band part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "capacity-field",
+       "metric": null,
+       "n": 4,
+       "trace": [
+        {
+         "shown": "1,390",
+         "label": "Under 60%",
+         "line": "79%",
+         "marks": 1390,
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "303",
+         "label": "60 to 79%",
+         "line": "17%",
+         "marks": 303,
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "51",
+         "label": "80 to 89%",
+         "line": "3%",
+         "marks": 51,
+         "src": "native band part (title)"
+        },
+        {
+         "shown": "8",
+         "label": "90% or more",
+         "line": "0%",
+         "marks": 8,
+         "src": "native band part (title)"
+        }
+       ]
+      },
+      "bigText": "43%",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 4,
+      "lowParts": 8,
+      "ct": [
+       0
+      ]
+     }
+    },
+    "svc": {
+     "geo": {
+      "master": true,
+      "id": "svc",
+      "kind": "metric",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 348,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 850,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "escalation-dots",
+       "trace": [
+        {
+         "shown": "491 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "490 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "484 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "483 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "472 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "401 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "340 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "241 d",
+         "label": "Capacity reporting discrepancy in management console",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "239 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "229 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "225 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "186 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "0",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "100",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "200",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "300",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "400",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "500",
+         "label": "axis",
+         "src": "native axis"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "escalation-plot",
+       "native": true
+      }
+     },
+     "rec": {
+      "id": "svc",
+      "kind": "metric",
+      "big": {
+       "label": "Open escalations",
+       "value": "14",
+       "foot": null,
+       "basis": "open escalations \u00b7 as of 18 Aug 2026"
+      },
+      "sup": [
+       {
+        "k": "Oldest escalation",
+        "v": "491 days",
+        "d": "Level 2"
+       },
+       {
+        "k": "Escalations on record",
+        "v": "55",
+        "d": "14 open now"
+       }
+      ],
+      "tiles": [
+       "530",
+       "236",
+       "14%",
+       "14.7 days"
+      ],
+      "lead": {
+       "kind": "escalation-dots",
+       "trace": [
+        {
+         "shown": "491 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "490 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "484 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "483 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "472 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "401 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "340 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "241 d",
+         "label": "Capacity reporting discrepancy in management console",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "239 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "229 d",
+         "label": "Performance degradation following controller failover",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "225 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "186 d",
+         "label": "Unexpected latency spike during backup window",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "0",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "100",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "200",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "300",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "400",
+         "label": "axis",
+         "src": "native axis"
+        },
+        {
+         "shown": "500",
+         "label": "axis",
+         "src": "native axis"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "escalation-plot",
+       "metric": null,
+       "n": 21,
+       "trace": [
+        {
+         "shown": "491 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "line": "Level 2",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "490 d",
+         "label": "ActiveDR promotion did not complete cleanly",
+         "line": "Level 2",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "484 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "line": "Level 1",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "483 d",
+         "label": "Upgrade pre-check failing on cluster",
+         "line": "Level 2",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "472 d",
+         "label": "Performance degradation following controller failover",
+         "line": "Level 1",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "401 d",
+         "label": "Unexpected latency spike during backup window",
+         "line": "Level 1",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "340 d",
+         "label": "Performance degradation following controller failover",
+         "line": "Executive",
+         "src": "native escalation row"
+        },
+        {
+         "shown": "241 d",
+         "label": "Capacity reporting discrepancy in management console",
+         "line": "Level 2",
+         "src": "native escalation row"
+        }
+       ]
+      },
+      "bigText": "14",
+      "q8": null,
+      "lq": null,
+      "recK": null,
+      "recD": null,
+      "parts": 12,
+      "lowParts": 12,
+      "ct": [
+       0
+      ]
+     }
+    }
+   },
+   "first_frame_pipe": "$16.6M",
+   "walk": {
+    "stats0": {
+     "changes": 11,
+     "instant": 0,
+     "swap": 10,
+     "band": 2,
+     "plain": 0,
+     "open": 1,
+     "prebuilt": 5,
+     "built": 6
+    },
+    "stats1": {
+     "changes": 26,
+     "instant": 0,
+     "swap": 25,
+     "band": 12,
+     "plain": 0,
+     "open": 1,
+     "prebuilt": 16,
+     "built": 10
+    },
+    "end": {
+     "i": 15,
+     "jobs": 0,
+     "outs": 0,
+     "slides": 1,
+     "cells": 10
+    },
+    "bad": []
+   },
+   "rapid": {
+    "jobs": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "collab": {
+    "bk": {
+     "on": true,
+     "lead": 1,
+     "low": 23
+    },
+    "pipe": {
+     "on": true,
+     "lead": 4,
+     "low": 11
+    },
+    "fleet": {
+     "on": true,
+     "lead": 5,
+     "low": 6
+    }
+   },
+   "dock_1440": {
+    "box": [
+     44,
+     1016
+    ],
+    "panel": [
+     1060,
+     1440
+    ],
+    "overlap": false,
+    "dock": true
+   },
+   "dock_1280": {
+    "box": [
+     38,
+     882
+    ],
+    "panel": [
+     920,
+     1280
+    ],
+    "overlap": false,
+    "dock": true
+   },
+   "drill_bk": {
+    "open": false,
+    "sec": "revenue",
+    "view": "Bookings"
+   },
+   "reduced": [
+    [
+     "bk",
+     0,
+     true
+    ],
+    [
+     "rn",
+     0,
+     true
+    ],
+    [
+     "pipe",
+     0,
+     true
+    ],
+    [
+     "wl",
+     0,
+     true
+    ],
+    [
+     "fleet",
+     0,
+     true
+    ],
+    [
+     "lc",
+     0,
+     true
+    ],
+    [
+     "cp",
+     0,
+     true
+    ],
+    [
+     "svc",
+     0,
+     true
+    ]
+   ],
+   "acct_brief": [
+    "cover",
+    "ov",
+    "health",
+    "ch-fin",
+    "ch-deals",
+    "ch-ib",
+    "ch-svc",
+    "close"
+   ],
+   "areas": {
+    "ch-fin": {
+     "geo": {
+      "master": true,
+      "id": "ch-fin",
+      "kind": "area",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 344,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 716,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "area-band",
+       "metric": "bk",
+       "trace": [
+        {
+         "shown": "$24.1M",
+         "label": "FlashArray//X",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "$18.3M",
+         "label": "FlashBlade//S",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "$7.5M",
+         "label": "FlashArray//XL",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "$4.3M",
+         "label": "FlashBlade//E",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "$973K",
+         "label": "Cloud Block Store",
+         "line": "",
+         "src": "native area strip part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "band",
+       "native": true
+      }
+     },
+     "lead": {
+      "kind": "area-band",
+      "metric": "bk",
+      "trace": [
+       {
+        "shown": "$24.1M",
+        "label": "FlashArray//X",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$18.3M",
+        "label": "FlashBlade//S",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$7.5M",
+        "label": "FlashArray//XL",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$4.3M",
+        "label": "FlashBlade//E",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$973K",
+        "label": "Cloud Block Store",
+        "line": "",
+        "src": "native area strip part (title)"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "band",
+      "metric": "rn",
+      "n": 4,
+      "trace": [
+       {
+        "shown": "$3.8M",
+        "label": "Not started",
+        "line": "37 renewals",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$2.9M",
+        "label": "Quote in progress",
+        "line": "27 renewals",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$2.1M",
+        "label": "Quote delivered",
+        "line": "21 renewals",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$327K",
+        "label": "Not available to renew",
+        "line": "7 renewals",
+        "src": "native area strip part (title)"
+       }
+      ]
+     },
+     "big": "$55.2M"
+    },
+    "ch-deals": {
+     "geo": {
+      "master": true,
+      "id": "ch-deals",
+      "kind": "area",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 344,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 708,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "area-band",
+       "metric": "pipe",
+       "trace": [
+        {
+         "shown": "$12.0M",
+         "label": "Growth",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "$4.6M",
+         "label": "Renewals",
+         "line": "",
+         "src": "native area strip part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "bids",
+       "native": true
+      }
+     },
+     "lead": {
+      "kind": "area-band",
+      "metric": "pipe",
+      "trace": [
+       {
+        "shown": "$12.0M",
+        "label": "Growth",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "$4.6M",
+        "label": "Renewals",
+        "line": "",
+        "src": "native area strip part (title)"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "bids",
+      "metric": "wl",
+      "n": 2,
+      "trace": [
+       {
+        "shown": "5",
+        "label": "won",
+        "marks": 5,
+        "src": "native field + row chip"
+       },
+       {
+        "shown": "4",
+        "label": "lost",
+        "marks": 4,
+        "src": "native field + row chip"
+       }
+      ]
+     },
+     "big": "$16.6M"
+    },
+    "ch-ib": {
+     "geo": {
+      "master": true,
+      "id": "ch-ib",
+      "kind": "area",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 350,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 804,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "area-band",
+       "metric": "fleet",
+       "trace": [
+        {
+         "shown": "1,214",
+         "label": "In support",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "444",
+         "label": "End of life by FY28",
+         "line": "",
+         "src": "native area strip part (title)"
+        },
+        {
+         "shown": "122",
+         "label": "Support lapsed",
+         "line": "",
+         "src": "native area strip part (title)"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "field",
+       "native": true
+      }
+     },
+     "lead": {
+      "kind": "area-band",
+      "metric": "fleet",
+      "trace": [
+       {
+        "shown": "1,214",
+        "label": "In support",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "444",
+        "label": "End of life by FY28",
+        "line": "",
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "122",
+        "label": "Support lapsed",
+        "line": "",
+        "src": "native area strip part (title)"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "field",
+      "metric": "lc",
+      "n": 4,
+      "trace": [
+       {
+        "shown": "228",
+        "label": "Within 6 months",
+        "marks": 228,
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "171",
+        "label": "6 to 12 months",
+        "marks": 171,
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "1,259",
+        "label": "Later",
+        "marks": 1259,
+        "src": "native area strip part (title)"
+       },
+       {
+        "shown": "122",
+        "label": "Lapsed",
+        "marks": 122,
+        "src": "native area strip part (title)"
+       }
+      ]
+     },
+     "big": "1,780"
+    },
+    "ch-svc": {
+     "geo": {
+      "master": true,
+      "id": "ch-svc",
+      "kind": "area",
+      "dch": true,
+      "bandH": 432,
+      "band": [
+       0,
+       -0.0,
+       1758,
+       432
+      ],
+      "lead": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "ex": [
+       95,
+       204,
+       1568,
+       140
+      ],
+      "exBottom": 350,
+      "exRight": 1663,
+      "tiles": [
+       95,
+       372,
+       1568,
+       120
+      ],
+      "bottom": [
+       95,
+       512,
+       1568,
+       398
+      ],
+      "bottomInk": 756,
+      "footer": [
+       0,
+       918,
+       1758,
+       70
+      ],
+      "leadChart": {
+       "kind": "area-dots",
+       "metric": "esc",
+       "trace": [
+        {
+         "shown": "14 marks",
+         "label": "Escalations",
+         "src": "native track marks"
+        },
+        {
+         "shown": "0 days \u2026 491 days open",
+         "label": "axis",
+         "src": "native track labels"
+        }
+       ]
+      },
+      "chart": {
+       "kind": "track",
+       "native": true
+      }
+     },
+     "lead": {
+      "kind": "area-dots",
+      "metric": "esc",
+      "trace": [
+       {
+        "shown": "14 marks",
+        "label": "Escalations",
+        "src": "native track marks"
+       },
+       {
+        "shown": "0 days \u2026 491 days open",
+        "label": "axis",
+        "src": "native track labels"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "track",
+      "metric": "cx",
+      "n": 3,
+      "trace": [
+       {
+        "shown": "1",
+        "label": "track label",
+        "src": "native track"
+       },
+       {
+        "shown": "3",
+        "label": "track label",
+        "src": "native track"
+       },
+       {
+        "shown": "5",
+        "label": "track label",
+        "src": "native track"
+       }
+      ]
+     },
+     "big": "14"
+    }
+   },
+   "multi_full": 17,
+   "multi_pipe": {
+    "geo": {
+     "master": true,
+     "id": "pipe",
+     "kind": "story",
+     "dch": true,
+     "bandH": 432,
+     "band": [
+      0,
+      -0.0,
+      1758,
+      432
+     ],
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "ex": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "exBottom": 344,
+     "exRight": 1663,
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "bottom": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "bottomInk": 824,
+     "footer": [
+      0,
+      918,
+      1758,
+      70
+     ],
+     "leadChart": {
+      "kind": "agg-whole",
+      "trace": [
+       {
+        "shown": "$13.8M",
+        "label": "Growth",
+        "line": "",
+        "src": "native strip part (title, flex value)"
+       },
+       {
+        "shown": "$6.9M",
+        "label": "Renewals",
+        "line": "",
+        "src": "native strip part (title, flex value)"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "composition",
+      "native": null
+     }
+    },
+    "lead": {
+     "kind": "agg-whole",
+     "trace": [
+      {
+       "shown": "$13.8M",
+       "label": "Growth",
+       "line": "",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "shown": "$6.9M",
+       "label": "Renewals",
+       "line": "",
+       "src": "native strip part (title, flex value)"
+      }
+     ]
+    },
+    "chart": {
+     "kind": "composition",
+     "metric": null,
+     "n": 4,
+     "trace": [
+      {
+       "band": "Kentworth Biosciences",
+       "shown": "$12.0M",
+       "label": "Growth",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Kentworth Biosciences",
+       "shown": "$4.6M",
+       "label": "Renewals",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Granholm Logistics",
+       "shown": "$1.7M",
+       "label": "Growth",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Granholm Logistics",
+       "shown": "$2.4M",
+       "label": "Renewals",
+       "src": "native strip part (title, flex value)"
+      }
+     ]
+    }
+   },
+   "multi_pop": [
+    "Kentworth BiosciencesP-002",
+    "Granholm LogisticsP-008"
+   ],
+   "multi_brief": 9,
+   "terr_full": 16,
+   "terr_fleet": {
+    "geo": {
+     "master": true,
+     "id": "fleet",
+     "kind": "story",
+     "dch": true,
+     "bandH": 432,
+     "band": [
+      0,
+      -0.0,
+      1758,
+      432
+     ],
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "ex": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "exBottom": 344,
+     "exRight": 1663,
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "bottom": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "bottomInk": 824,
+     "footer": [
+      0,
+      918,
+      1758,
+      70
+     ],
+     "leadChart": {
+      "kind": "agg-whole",
+      "trace": [
+       {
+        "shown": "80",
+        "label": "In support",
+        "line": "",
+        "src": "native strip part (title, flex value)"
+       },
+       {
+        "shown": "27",
+        "label": "End of life by FY28",
+        "line": "",
+        "src": "native strip part (title, flex value)"
+       },
+       {
+        "shown": "6",
+        "label": "Support lapsed",
+        "line": "",
+        "src": "native strip part (title, flex value)"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "composition",
+      "native": null
+     }
+    },
+    "lead": {
+     "kind": "agg-whole",
+     "trace": [
+      {
+       "shown": "80",
+       "label": "In support",
+       "line": "",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "shown": "27",
+       "label": "End of life by FY28",
+       "line": "",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "shown": "6",
+       "label": "Support lapsed",
+       "line": "",
+       "src": "native strip part (title, flex value)"
+      }
+     ]
+    },
+    "chart": {
+     "kind": "composition",
+     "metric": null,
+     "n": 5,
+     "trace": [
+      {
+       "band": "Alderman Digital",
+       "shown": "72",
+       "label": "In support",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Alderman Digital",
+       "shown": "22",
+       "label": "End of life by FY28",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Alderman Digital",
+       "shown": "6",
+       "label": "Support lapsed",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Harrowgate Materials",
+       "shown": "8",
+       "label": "In support",
+       "src": "native strip part (title, flex value)"
+      },
+      {
+       "band": "Harrowgate Materials",
+       "shown": "5",
+       "label": "End of life by FY28",
+       "src": "native strip part (title, flex value)"
+      }
+     ]
+    }
+   },
+   "terr_pop": [
+    "Alderman DigitalA-0003",
+    "Harrowgate MaterialsA-0034"
+   ],
+   "terr_brief": 9,
+   "pr_access": {
+    "ok": true,
+    "form": "full",
+    "st": "open"
+   },
+   "pr": {
+    "role": "sales.ld",
+    "geo": {
+     "master": true,
+     "id": "pr",
+     "kind": "metric",
+     "dch": true,
+     "bandH": 432,
+     "band": [
+      0,
+      -0.0,
+      1758,
+      432
+     ],
+     "lead": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "ex": [
+      95,
+      204,
+      1568,
+      140
+     ],
+     "exBottom": 344,
+     "exRight": 1663,
+     "tiles": [
+      95,
+      372,
+      1568,
+      120
+     ],
+     "bottom": [
+      95,
+      512,
+      1568,
+      398
+     ],
+     "bottomInk": 866,
+     "footer": [
+      0,
+      918,
+      1758,
+      70
+     ],
+     "leadChart": {
+      "kind": "track",
+      "trace": [
+       {
+        "shown": "41.9%",
+        "label": "Every booking",
+        "src": "native track row"
+       }
+      ]
+     },
+     "chart": {
+      "kind": "discount-tracks",
+      "native": true
+     }
+    },
+    "lead": {
+     "kind": "track",
+     "trace": [
+      {
+       "shown": "41.9%",
+       "label": "Every booking",
+       "src": "native track row"
+      }
+     ]
+    },
+    "big": "42%"
+   },
+   "w390": {
+    "scroll": false,
+    "geo": true
+   },
+   "save_reopen": {
+    "saved": {
+     "k": "saved",
+     "n": 1,
+     "rec": 16
+    },
+    "reopen": {
+     "n": 16,
+     "role": "sales.dm",
+     "dch": 0
+    },
+    "brief": 8,
+    "errors": [],
+    "ok": true
+   }
+  },
+  "skipped": [
+   "83/70 sweep",
+   "full role matrix",
+   "video/frame strip",
+   "CVD",
+   "real device"
+  ],
+  "dev_md5": "5185cdd9e9d80c3b3a8e70b5fd7246cd",
+  "scan_full": [],
+  "scan_brief": [],
+  "scan_multi": [],
+  "scan_terr": [],
+  "prod_md5": "e86c76dbd18626dc997df6c3f347838e"
+ }
+}

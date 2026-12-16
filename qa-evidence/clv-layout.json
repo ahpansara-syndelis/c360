@@ -1,0 +1,602 @@
+{
+ "dev": {
+  "md5": "45e02c16ea01d84de7a649299cd2a45d",
+  "sha256": "56bda1fe3f8fa240c06aee3e1620cac00a68a676271bfd95ce0a22ff2403efb9",
+  "bytes": 15107381
+ },
+ "prod": {
+  "md5": "e86c76dbd18626dc997df6c3f347838e",
+  "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+  "bytes": 15008827
+ },
+ "checks": {
+  "default": {
+   "self": true,
+   "role": "sales.ld",
+   "health": true,
+   "aud": "internal"
+  },
+  "deck": [
+   "cover",
+   "ov",
+   "health",
+   "ch-fin",
+   "ltv",
+   "bk",
+   "rn",
+   "ch-deals",
+   "pipe",
+   "pr",
+   "wl",
+   "ch-ib",
+   "fleet",
+   "lc",
+   "cp",
+   "rel",
+   "ch-svc",
+   "svc",
+   "close"
+  ],
+  "model": {
+   "total": "$550.5M",
+   "revenue": "$1.22B",
+   "parts": [
+    "$614.3M",
+    "$342.3M",
+    "$266.7M"
+   ],
+   "net": [
+    "$550.5M",
+    "$391.5M",
+    "$9.1M",
+    "$174.3M",
+    "$97.9M"
+   ],
+   "raw": {
+    "total": 550541878.6008195,
+    "revenue": 1223299635.0945477,
+    "realised": 614259767,
+    "contracted": 342322744.5127808,
+    "expected": 266717123.58176684,
+    "cogs": 391455883.23025525,
+    "cac": 9115954,
+    "crc": 174321948.45590925,
+    "oh": 97863970.80756383,
+    "rank": 1,
+    "of": 49,
+    "pb": "FY19",
+    "renRate": 0.9314606741573034,
+    "winRate": 0.5185185185185185,
+    "winN": 27,
+    "rates": {
+     "gm": 68,
+     "acq": 30,
+     "ret": 2.5,
+     "oh": 8
+    }
+   }
+  },
+  "first_frame": {
+   "big": "$550.5M",
+   "tiles": [
+    "FY19",
+    "93%",
+    "52%"
+   ],
+   "cols": [
+    "$1.22B",
+    "$391.5M",
+    "$9.1M",
+    "$174.3M",
+    "$97.9M",
+    "$550.5M"
+   ]
+  },
+  "slide": {
+   "master": true,
+   "id": "ltv",
+   "kind": "metric",
+   "dch": true,
+   "title": "Lifetime value",
+   "claim": "Modelled lifetime value is $550.5M net of cost, the highest of 49 accounts.",
+   "nativeSubInDom": true,
+   "big": {
+    "label": "Modelled lifetime value · net of cost",
+    "value": "$550.5M",
+    "foot": "Costs are modelled, not booked",
+    "basis": "Overview lifetime value, a model (native slide M.ltv = lifetimeValue): Revenue $1.22B = Realised $614.3M + Contracted $342.3M + Expected $266.7M; What is left of it = Net $550.5M + Cost to deliver $391.5M + Cost to win $9.1M + Cost to keep $174.3M + Overhead $97.9M on the same revenue; rates are model inputs"
+   },
+   "bigText": "$550.5M",
+   "bigLabel": "Modelled lifetime value · net of cost",
+   "bigFoot": "Costs are modelled, not booked",
+   "sup": [
+    {
+     "k": "Revenue",
+     "v": "$1.22B",
+     "d": "Realised, contracted and expected"
+    }
+   ],
+   "tiles": [
+    {
+     "k": "Paid back",
+     "title": "Paid back",
+     "v": "FY19",
+     "line": "the year cumulative net turned positive",
+     "shown": "the year cumulative net turned positive"
+    },
+    {
+     "k": "Renewal rate, modelled",
+     "title": "Renewal rate, modelled",
+     "v": "93%",
+     "line": "arrays still in support, held between 30% and 95%",
+     "shown": "arrays still in support, held between 30% and 95%"
+    },
+    {
+     "k": "Win rate",
+     "title": "Win rate",
+     "v": "52%",
+     "line": "27 decided deals",
+     "shown": "27 decided deals"
+    }
+   ],
+   "tileN": 3,
+   "tileCharts": 0,
+   "lead": {
+    "kind": "clvx-net",
+    "trace": [
+     {
+      "shown": "$550.5M",
+      "label": "Net",
+      "line": "45%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$391.5M",
+      "label": "Cost to deliver",
+      "line": "32%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$9.1M",
+      "label": "Cost to win",
+      "line": "<1%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$174.3M",
+      "label": "Cost to keep",
+      "line": "14%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$97.9M",
+      "label": "Overhead",
+      "line": "8%",
+      "src": "native band part (title)"
+     }
+    ]
+   },
+   "chart": {
+    "kind": "clvx-bridge",
+    "native": true,
+    "trace": [
+     {
+      "shown": "$1.22B",
+      "label": "Revenue",
+      "src": "native row key (em)"
+     },
+     {
+      "shown": "$614.3M",
+      "label": "Realised",
+      "line": "50%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$342.3M",
+      "label": "Contracted",
+      "line": "28%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$266.7M",
+      "label": "Expected",
+      "line": "22%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$391.5M",
+      "label": "Cost to deliver",
+      "line": "32%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$9.1M",
+      "label": "Cost to win",
+      "line": "<1%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$174.3M",
+      "label": "Cost to keep",
+      "line": "14%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$97.9M",
+      "label": "Overhead",
+      "line": "8%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "$550.5M",
+      "label": "Net",
+      "line": "45%",
+      "src": "native band part (title)"
+     },
+     {
+      "shown": "Costs are modelled, not booked: gross margin 68% · acquisition 30% · retention 2.5% · overhead 8%",
+      "label": "caption",
+      "src": "native caption (.prs-cap)"
+     }
+    ]
+   },
+   "ddl": {
+    "v": 1,
+    "claim": null,
+    "nativeClaim": null,
+    "basis": "Overview lifetime value, a model (native slide M.ltv = lifetimeValue): Revenue $1.22B = Realised $614.3M + Contracted $342.3M + Expected $266.7M; What is left of it = Net $550.5M + Cost to deliver $391.5M + Cost to win $9.1M + Cost to keep $174.3M + Overhead $97.9M on the same revenue; rates are model inputs",
+    "trace": [
+     {
+      "shown": "$1.22B",
+      "label": "Revenue",
+      "src": "native row key (em)"
+     },
+     {
+      "shown": "FY19",
+      "label": "Paid back",
+      "line": "the year cumulative net turned positive",
+      "src": "native fact"
+     },
+     {
+      "shown": "93%",
+      "label": "Renewal rate, modelled",
+      "line": "arrays still in support, held between 30% and 95%",
+      "src": "native fact"
+     },
+     {
+      "shown": "52%",
+      "label": "Win rate",
+      "line": "27 decided deals",
+      "src": "native fact"
+     }
+    ]
+   },
+   "leadCap": "What is left of it · of $1.22B revenue",
+   "leadSegs": [
+    {
+     "name": "Net",
+     "value": "$550.5M",
+     "w": 266.4219204491012
+    },
+    {
+     "name": "Cost to deliver",
+     "value": "$391.5M",
+     "w": 189.43758506247303
+    },
+    {
+     "name": "Cost to win",
+     "value": "$9.1M",
+     "w": 4.406269725729815
+    },
+    {
+     "name": "Cost to keep",
+     "value": "$174.3M",
+     "w": 84.35929065751955
+    },
+    {
+     "name": "Overhead",
+     "value": "$97.9M",
+     "w": 47.35937201323651
+    }
+   ],
+   "stack": [
+    {
+     "name": "Expected",
+     "value": "$266.7M",
+     "dash": true,
+     "x": 138.0000219373817,
+     "y": 570.0000160947625,
+     "w": 175.99999514952364,
+     "h": 51.875068485418915
+    },
+    {
+     "name": "Contracted",
+     "value": "$342.3M",
+     "dash": false,
+     "x": 138.0000219373817,
+     "y": 621.8750845801814,
+     "w": 175.99999514952364,
+     "h": 66.59374195950866
+    },
+    {
+     "name": "Realised",
+     "value": "$614.3M",
+     "dash": false,
+     "x": 138.0000219373817,
+     "y": 688.46882653969,
+     "w": 175.99999514952364,
+     "h": 119.50002171690548
+    }
+   ],
+   "stackBox": {
+    "x": 138.0000219373817,
+    "y": 570.0000160947625,
+    "w": 175.99999514952364,
+    "h": 238.00006922952608
+   },
+   "floorY": 808.0000853242885,
+   "cols": [
+    {
+     "part": "Cost",
+     "name": "Cost to deliver",
+     "value": "$391.5M",
+     "x": 399.0000314178582,
+     "y": 570.0000160947625,
+     "w": 176.0000194019054,
+     "h": 76.18759614140197
+    },
+    {
+     "part": "Cost",
+     "name": "Cost to win",
+     "value": "$9.1M",
+     "x": 660.0000408983346,
+     "y": 645.9999958109522,
+     "w": 175.9999708971419,
+     "h": 3.000116631908594
+    },
+    {
+     "part": "Cost",
+     "name": "Cost to keep",
+     "value": "$174.3M",
+     "x": 922.0000245830961,
+     "y": 648.000041229049,
+     "w": 176.0000194019054,
+     "h": 33.89056928497585
+    },
+    {
+     "part": "Cost",
+     "name": "Overhead",
+     "value": "$97.9M",
+     "x": 1183.000082568336,
+     "y": 682.0000372604775,
+     "w": 176.0000194019054,
+     "h": 18.999994929047453
+    },
+    {
+     "part": "Net",
+     "name": "Net",
+     "value": "$550.5M",
+     "x": 1444.000140553576,
+     "y": 701.0000321895249,
+     "w": 176.0000194019054,
+     "h": 107.09376433784273
+    }
+   ],
+   "views": 1,
+   "note": "Costs are modelled, not booked: gross margin 68% · acquisition 30% · retention 2.5% · overhead 8%",
+   "src": "Source · Overview lifetime value, a model: rates are inputs, not register data",
+   "asof": "As of 18 Aug 2026",
+   "page": "05 / 19",
+   "crumb": "Finance › CLV",
+   "notes": {
+    "read": "The Overview’s lifetime value: revenue realised, contracted and expected, then the four modelled costs, and its rank among operating accounts.",
+    "leaves": "Not shown to a profile without margin-derived value or to a customer: the figure is scaled by margin, so it inherits the margin restriction.",
+    "from": "Financials › CLV"
+   },
+   "keepNative": {
+    "claim": true,
+    "ev": true,
+    "facts": 3
+   },
+   "drill": true,
+   "sups": 1,
+   "actions": 0,
+   "mesh": true,
+   "frame": true,
+   "geo": {
+    "lead": [
+     95,
+     204,
+     1568,
+     140
+    ],
+    "tiles": [
+     95,
+     372,
+     1568,
+     120
+    ],
+    "low": [
+     95,
+     512,
+     1568,
+     398
+    ],
+    "inkBottom": 894,
+    "inkRight": 1663
+   },
+   "over": [],
+   "hits": [],
+   "small": [],
+   "parts": {
+    "lead": 7,
+    "low": 8,
+    "nums": 14
+   }
+  },
+  "lead_ratio": 0.45,
+  "lead_span": 600.0,
+  "bridge": {
+   "stack_bottom_on_floor": true,
+   "net_ratio": 0.45,
+   "net_on_floor": true,
+   "chain": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "net_top_meets_chain": true
+  },
+  "tokens": {
+   "n": 24,
+   "untraced": []
+  },
+  "alerts": {
+   "on": true,
+   "head": 2,
+   "lead": 10,
+   "low": 21,
+   "all": 74
+  },
+  "dock_1440": {
+   "overlap": false,
+   "dock": true
+  },
+  "dock_1280": {
+   "overlap": false,
+   "dock": true
+  },
+  "walk": {
+   "bad": [],
+   "end": {
+    "jobs": 0,
+    "outs": 0,
+    "slides": 1,
+    "id": "ltv",
+    "big": "$550.5M"
+   }
+  },
+  "brief": {
+   "ids": [
+    "cover",
+    "ov",
+    "health",
+    "ch-fin",
+    "ch-deals",
+    "ch-ib",
+    "ch-svc",
+    "close"
+   ],
+   "fin": {
+    "kind": "area",
+    "lead": {
+     "kind": "area-band",
+     "metric": "ltv",
+     "trace": [
+      {
+       "shown": "$614.3M",
+       "label": "Realised",
+       "line": "",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$342.3M",
+       "label": "Contracted",
+       "line": "",
+       "src": "native area strip part (title)"
+      },
+      {
+       "shown": "$266.7M",
+       "label": "Expected",
+       "line": "",
+       "src": "native area strip part (title)"
+      }
+     ]
+    },
+    "leadRow": "ltv"
+   }
+  },
+  "multi": {
+   "full": 20,
+   "brief": 9,
+   "clvx_nodes": 0
+  },
+  "terr": {
+   "full": 19,
+   "brief": 9,
+   "clvx_nodes": 0
+  },
+  "customer": {
+   "aud": "customer",
+   "ltv": false,
+   "leak": []
+  },
+  "drill": {
+   "open": false,
+   "acct": "P-002",
+   "sec": "revenue",
+   "view": "CLV"
+  },
+  "sales.dm": {
+   "role": "sales.dm",
+   "n": 16,
+   "ltv": false,
+   "leak": [],
+   "clvx": 0
+  },
+  "tech.ld": {
+   "role": "tech.ld",
+   "n": 14,
+   "ltv": false,
+   "leak": [],
+   "clvx": 0
+  },
+  "reduced": {
+   "jobs": 0,
+   "outs": 0,
+   "clvx": true
+  },
+  "w390": {
+   "scroll": false,
+   "low": [
+    95,
+    512,
+    1568,
+    398
+   ],
+   "over": []
+  },
+  "save": {
+   "saved": {
+    "k": "saved",
+    "rec": 19
+   },
+   "reopen": {
+    "n": 19,
+    "role": "sales.ld",
+    "clvx": true
+   }
+  },
+  "regression": {
+   "n": 19,
+   "same_ids": true,
+   "differ": [
+    "ltv"
+   ]
+  }
+ },
+ "findings": [],
+ "errors": [],
+ "skipped": [
+  "83/70 sweep",
+  "full role matrix (sales.ld default, sales.dm, tech.ld, customer only)",
+  "other accounts (P-010 / P-008)",
+  "video",
+  "CVD (native palette inherited, not re-certified)",
+  "performance profile",
+  "real devices",
+  "phone stage reflow (390 checked once for page scroll only)"
+ ],
+ "scan": []
+}

@@ -1,0 +1,256 @@
+{
+ "scope": "Focused DEV finalization check; isolated contexts; synthetic names; not an 83/70 sweep.",
+ "findings": [],
+ "errors": [],
+ "checks": {
+  "welcome_top": {
+   "bar": false,
+   "palette": false,
+   "ids": [],
+   "midIsProductBar": true,
+   "fixedNav": [],
+   "api": [
+    "__presentAllOpen",
+    "__pcfgOpen",
+    "__pcfgSetup",
+    "__dk2aGo"
+   ],
+   "attr": "A",
+   "pdc": [
+    "A"
+   ],
+   "pwsx": true,
+   "health": true,
+   "scroll": false
+  },
+  "setup_full": {
+   "opening": [
+    "Cover",
+    "The company",
+    "Account health"
+   ],
+   "extra": [
+    "health"
+   ],
+   "top": false
+  },
+  "ui_full": [
+   "cover",
+   "ov",
+   "health",
+   "ch-fin",
+   "bk",
+   "rn",
+   "ch-deals",
+   "pipe",
+   "wl",
+   "ch-ib",
+   "fleet",
+   "lc",
+   "cp",
+   "ch-svc",
+   "svc",
+   "close"
+  ],
+  "bands_A": {
+   "ov": "124,216,252",
+   "fin": "153,220,196",
+   "deals": "245,194,137",
+   "ib": "191,181,239",
+   "svc": "236,177,199"
+  },
+  "stale_attr": "A",
+  "hud": [
+   [
+    "prs-hsave",
+    true
+   ],
+   [
+    "prs-hal",
+    true
+   ],
+   [
+    "comments (bar button, or the docked panel that replaces it)",
+    true
+   ]
+  ],
+  "save": {
+   "k": "saved",
+   "n": 1,
+   "rec": {
+    "extra": [
+     "health"
+    ],
+    "n": 16
+   }
+  },
+  "comments_key": {
+   "focusInPanel": true,
+   "dock": true
+  },
+  "alerts_on": true,
+  "ui_brief": [
+   "cover",
+   "ov",
+   "health",
+   "ch-fin",
+   "ch-deals",
+   "ch-ib",
+   "ch-svc",
+   "close"
+  ],
+  "modes": [
+   {
+    "scope": "acct",
+    "depth": "full",
+    "count": 16,
+    "since": false,
+    "pbook": false,
+    "plook": false,
+    "locked": []
+   },
+   {
+    "scope": "acct",
+    "depth": "brief",
+    "count": 8,
+    "since": false,
+    "pbook": false,
+    "plook": false,
+    "locked": []
+   },
+   {
+    "scope": "multi",
+    "depth": "full",
+    "count": 17,
+    "since": false,
+    "pbook": true,
+    "plook": true,
+    "locked": []
+   },
+   {
+    "scope": "multi",
+    "depth": "brief",
+    "count": 9,
+    "since": false,
+    "pbook": true,
+    "plook": true,
+    "locked": []
+   },
+   {
+    "scope": "terr",
+    "depth": "full",
+    "count": 16,
+    "since": false,
+    "pbook": true,
+    "plook": true,
+    "locked": []
+   },
+   {
+    "scope": "terr",
+    "depth": "brief",
+    "count": 9,
+    "since": false,
+    "pbook": true,
+    "plook": true,
+    "locked": []
+   }
+  ],
+  "query_B": "A",
+  "bands_query_B": {
+   "ov": "124,216,252",
+   "fin": "153,220,196",
+   "deals": "245,194,137",
+   "ib": "191,181,239",
+   "svc": "236,177,199"
+  },
+  "saved_since_open": {
+   "seq": [
+    "cover",
+    "ov",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "k": "saved",
+   "extra": [
+    "health"
+   ],
+   "role": "sales.dm"
+  },
+  "saved_since_update": {
+   "opening": [
+    "Cover",
+    "The company",
+    "Account health"
+   ],
+   "extra": [
+    "health"
+   ],
+   "pick": [
+    "bk",
+    "rn",
+    "pipe",
+    "fleet",
+    "lc",
+    "cp",
+    "svc",
+    "ltv",
+    "pr",
+    "rel"
+   ],
+   "n": 15,
+   "count": 1
+  },
+  "w390": {
+   "top": {
+    "bar": false,
+    "palette": false,
+    "ids": [],
+    "midIsProductBar": true,
+    "fixedNav": [],
+    "api": [
+     "__presentAllOpen",
+     "__pcfgOpen",
+     "__pcfgSetup",
+     "__dk2aGo"
+    ],
+    "attr": "A",
+    "pdc": [
+     "A"
+    ],
+    "pwsx": true,
+    "health": true,
+    "scroll": false
+   },
+   "opening": [
+    "Cover",
+    "The company",
+    "Account health"
+   ],
+   "scroll": false,
+   "count": 16
+  }
+ },
+ "skipped": [
+  "83/70 sweep",
+  "P-010/P-008",
+  "full role matrix",
+  "PROD verify",
+  "video"
+ ],
+ "dev_md5": "e86c76dbd18626dc997df6c3f347838e",
+ "scan_1440": [],
+ "scan_390": [],
+ "prod_md5": "351eb5abaaa218d867ed8de6a7561f1b"
+}

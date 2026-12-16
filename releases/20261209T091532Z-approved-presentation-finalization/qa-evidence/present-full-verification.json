@@ -1,0 +1,3338 @@
+{
+ "url": "http://127.0.0.1:8772/present-full.html?quick#a/P-002",
+ "errors": [],
+ "findings": [],
+ "checks": {
+  "first_render": {
+   "id": "cover",
+   "n": 19,
+   "ids": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "pr",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "rel",
+    "ch-svc",
+    "svc",
+    "close"
+   ],
+   "adapters": [
+    "bk",
+    "rn",
+    "pipe",
+    "pr",
+    "wl",
+    "fleet",
+    "lc",
+    "cp",
+    "svc",
+    "rel",
+    "cover",
+    "ch-fin",
+    "ch-deals",
+    "ch-ib",
+    "ch-svc",
+    "since",
+    "health",
+    "ov",
+    "close"
+   ],
+   "go": [
+    "cover",
+    "ov",
+    "since",
+    "health",
+    "ch-fin",
+    "bk",
+    "rn",
+    "ch-deals",
+    "pipe",
+    "pr",
+    "wl",
+    "ch-ib",
+    "fleet",
+    "lc",
+    "cp",
+    "rel",
+    "ch-svc",
+    "svc",
+    "close"
+   ]
+  },
+  "slides_1440": {
+   "cover": {
+    "kind": "cover",
+    "leaves": 33,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ov": {
+    "kind": "story",
+    "leaves": 69,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "since": {
+    "kind": "story",
+    "leaves": 68,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "health": {
+    "kind": "story",
+    "leaves": 64,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-fin": {
+    "kind": "divider",
+    "leaves": 28,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "bk": {
+    "kind": "adopt",
+    "leaves": 13,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "rn": {
+    "kind": "metric",
+    "leaves": 64,
+    "chart": {
+     "native": true,
+     "kind": "status-bands",
+     "trace": [
+      {
+       "shown": "$3.8M",
+       "label": "Not started",
+       "line": "37 systems",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "$2.9M",
+       "label": "Quote in progress",
+       "line": "27 systems",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "$2.1M",
+       "label": "Quote delivered",
+       "line": "21 systems",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "$327K",
+       "label": "Not available to renew",
+       "line": "7 systems",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "70",
+       "label": "Renewed",
+       "line": "",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "11",
+       "label": "Overdue",
+       "line": "",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "1",
+       "label": "Lost",
+       "line": "",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "1",
+       "label": "End of life",
+       "line": "",
+       "src": "native band part (title)"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-deals": {
+    "kind": "divider",
+    "leaves": 31,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "pipe": {
+    "kind": "metric",
+    "leaves": 60,
+    "chart": {
+     "native": true,
+     "kind": "cuts-ledger",
+     "trace": [
+      {
+       "shown": "$12.0M",
+       "label": "Growth",
+       "line": "72%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$4.6M",
+       "label": "Renewal",
+       "line": "28%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$7.9M",
+       "label": "Advanced, negotiating on",
+       "line": "48%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$8.7M",
+       "label": "Earlier stages",
+       "line": "52%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$7.4M",
+       "label": "No warning flag",
+       "line": "45%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$9.2M",
+       "label": "Flagged",
+       "line": "55%",
+       "src": "native cut band part (title)"
+      },
+      {
+       "shown": "$3.3M",
+       "label": "FA-XL170 refresh",
+       "line": "11 Nov 2026",
+       "src": "native ledger row"
+      },
+      {
+       "shown": "$3.3M",
+       "label": "FA-XL170 refresh",
+       "line": "30 Jan 2027",
+       "src": "native ledger row"
+      },
+      {
+       "shown": "$2.5M",
+       "label": "FA-XL170 expansion",
+       "line": "23 Dec 2026",
+       "src": "native ledger row"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "pr": {
+    "kind": "metric",
+    "leaves": 45,
+    "chart": {
+     "native": true,
+     "kind": "discount-tracks",
+     "trace": [
+      {
+       "shown": "47.0%",
+       "label": "Small deals, under $250K",
+       "src": "native track row"
+      },
+      {
+       "shown": "41.9%",
+       "label": "Every booking",
+       "src": "native track row"
+      },
+      {
+       "shown": "31.5%",
+       "label": "Large deals, $750K and over",
+       "src": "native track row"
+      },
+      {
+       "shown": "0%",
+       "label": "axis",
+       "src": "native track axis"
+      },
+      {
+       "shown": "35%",
+       "label": "axis",
+       "src": "native track axis"
+      },
+      {
+       "shown": "70%",
+       "label": "axis",
+       "src": "native track axis"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "wl": {
+    "kind": "metric",
+    "leaves": 88,
+    "chart": {
+     "native": true,
+     "kind": "bid-register",
+     "trace": [
+      {
+       "shown": "$1.2M",
+       "label": "FA-X70R3 expansion",
+       "line": "Lost · pricing · May 2026",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$284K",
+       "label": "FA-X70R3 refresh",
+       "line": "Won · Feb 2026",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$596K",
+       "label": "FA-X70R3 expansion",
+       "line": "Lost · product / features · Feb 2026",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$1.3M",
+       "label": "FA-X70R3 refresh",
+       "line": "Lost · no immediate need · Oct 2025",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$1.1M",
+       "label": "FA-C70R4 expansion",
+       "line": "Won · Jul 2025",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$1.4M",
+       "label": "FA-C70R4 refresh",
+       "line": "Won · Jun 2025",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$926K",
+       "label": "CBS-V20 expansion",
+       "line": "Won · Dec 2023",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$2.1M",
+       "label": "FB-S200 new workload",
+       "line": "Won · Sep 2023",
+       "src": "native bid row"
+      },
+      {
+       "shown": "$1.1M",
+       "label": "FB-S200 new workload",
+       "line": "Lost · incumbent vendor · Jun 2023",
+       "src": "native bid row"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-ib": {
+    "kind": "divider",
+    "leaves": 36,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "fleet": {
+    "kind": "metric",
+    "leaves": 50,
+    "chart": {
+     "native": true,
+     "kind": "array-field",
+     "trace": [
+      {
+       "shown": "1,214",
+       "label": "In support",
+       "line": "68%",
+       "marks": 1214,
+       "src": "native key + native records"
+      },
+      {
+       "shown": "444",
+       "label": "End of life by FY28",
+       "line": "25%",
+       "marks": 444,
+       "src": "native key + native records"
+      },
+      {
+       "shown": "122",
+       "label": "Support lapsed",
+       "line": "7%",
+       "marks": 122,
+       "src": "native key + native records"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "lc": {
+    "kind": "metric",
+    "leaves": 50,
+    "chart": {
+     "native": true,
+     "kind": "runway",
+     "trace": [
+      {
+       "shown": "122",
+       "label": "Lapsed",
+       "marks": 122,
+       "src": "native key + native field group"
+      },
+      {
+       "shown": "228",
+       "label": "Within 6 months",
+       "marks": 228,
+       "src": "native key + native field group"
+      },
+      {
+       "shown": "171",
+       "label": "6 to 12 months",
+       "marks": 171,
+       "src": "native key + native field group"
+      },
+      {
+       "shown": "1,259",
+       "label": "Later",
+       "marks": 1259,
+       "src": "native key + native field group"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "cp": {
+    "kind": "metric",
+    "leaves": 51,
+    "chart": {
+     "native": true,
+     "kind": "capacity-band",
+     "trace": [
+      {
+       "shown": "1,390",
+       "label": "Under 60%",
+       "line": "79%",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "303",
+       "label": "60 to 79%",
+       "line": "17%",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "51",
+       "label": "80 to 89%",
+       "line": "3%",
+       "src": "native band part (title)"
+      },
+      {
+       "shown": "8",
+       "label": "90% or more",
+       "line": "0%",
+       "src": "native band part (title)"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "rel": {
+    "kind": "frame",
+    "leaves": 13,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "ch-svc": {
+    "kind": "divider",
+    "leaves": 21,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "svc": {
+    "kind": "metric",
+    "leaves": 81,
+    "chart": {
+     "native": true,
+     "kind": "escalation-plot",
+     "trace": [
+      {
+       "shown": "491 d",
+       "label": "ActiveDR promotion did not complete cleanly",
+       "line": "Level 2",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "490 d",
+       "label": "ActiveDR promotion did not complete cleanly",
+       "line": "Level 2",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "484 d",
+       "label": "Upgrade pre-check failing on cluster",
+       "line": "Level 1",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "483 d",
+       "label": "Upgrade pre-check failing on cluster",
+       "line": "Level 2",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "472 d",
+       "label": "Performance degradation following controller failover",
+       "line": "Level 1",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "401 d",
+       "label": "Unexpected latency spike during backup window",
+       "line": "Level 1",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "340 d",
+       "label": "Performance degradation following controller failover",
+       "line": "Executive",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "241 d",
+       "label": "Capacity reporting discrepancy in management console",
+       "line": "Level 2",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "239 d",
+       "label": "Upgrade pre-check failing on cluster",
+       "line": "Level 1",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "229 d",
+       "label": "Performance degradation following controller failover",
+       "line": "Level 2",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "225 d",
+       "label": "Unexpected latency spike during backup window",
+       "line": "Executive",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "186 d",
+       "label": "Unexpected latency spike during backup window",
+       "line": "Executive",
+       "src": "native escalation row"
+      },
+      {
+       "shown": "3",
+       "label": "Executive",
+       "src": "native key"
+      },
+      {
+       "shown": "5",
+       "label": "Level 2",
+       "src": "native key"
+      },
+      {
+       "shown": "6",
+       "label": "Level 1",
+       "src": "native key"
+      },
+      {
+       "shown": "0",
+       "label": "axis",
+       "src": "native axis"
+      },
+      {
+       "shown": "100",
+       "label": "axis",
+       "src": "native axis"
+      },
+      {
+       "shown": "200",
+       "label": "axis",
+       "src": "native axis"
+      },
+      {
+       "shown": "300",
+       "label": "axis",
+       "src": "native axis"
+      },
+      {
+       "shown": "400",
+       "label": "axis",
+       "src": "native axis"
+      },
+      {
+       "shown": "500",
+       "label": "axis",
+       "src": "native axis"
+      }
+     ]
+    },
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   },
+   "close": {
+    "kind": "story",
+    "leaves": 28,
+    "chart": null,
+    "canvas": [
+     0,
+     139,
+     1060,
+     596
+    ]
+   }
+  },
+  "bk_identical_to_present_motion": {
+   "1": {
+    "canvas": [
+     1060,
+     596
+    ],
+    "pixels_differing": 0,
+    "text_runs": [
+     88,
+     88
+    ],
+    "text_identical": true,
+    "body_markup_identical": true,
+    "elements": [
+     174,
+     173
+    ],
+    "element_boxes_identical_but_crumb_nav": true
+   },
+   "2": {
+    "canvas": [
+     2120,
+     1192
+    ],
+    "pixels_differing": 0,
+    "text_runs": [
+     88,
+     88
+    ],
+    "text_identical": true,
+    "body_markup_identical": true,
+    "elements": [
+     174,
+     173
+    ],
+    "element_boxes_identical_but_crumb_nav": true
+   }
+  },
+  "rel_content": {
+   "nodes": 5,
+   "markup_identical": true,
+   "boxes": 362,
+   "boxes_identical": true
+  },
+  "drill_comments_alerts": {
+   "cover": {
+    "want": null,
+    "button": false,
+    "parts": 2,
+    "tagged": "Title · Kentworth Biosciences",
+    "pins": 1,
+    "alerts": {
+     "all": 0,
+     "preset": 0
+    },
+    "alerts_by_design_none": true
+   },
+   "ov": {
+    "want": [
+     "company",
+     "Company profile"
+    ],
+    "button": true,
+    "route": {
+     "section": "company",
+     "view": "Company profile",
+     "url": "#a/P-002?s=company&v=Company%20profile"
+    },
+    "reopened_on": "ov",
+    "parts": 24,
+    "tagged": "Tile · Strategic",
+    "pins": 1,
+    "alerts": {
+     "all": 20,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "since": {
+    "want": [
+     "overview",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "overview",
+     "view": null,
+     "url": "#a/P-002"
+    },
+    "reopened_on": "since",
+    "parts": 21,
+    "tagged": "Tile · Escalations open",
+    "pins": 1,
+    "alerts": {
+     "all": 29,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "health": {
+    "want": [
+     "overview",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "overview",
+     "view": null,
+     "url": "#a/P-002"
+    },
+    "reopened_on": "health",
+    "parts": 16,
+    "tagged": "Tile · Financial",
+    "pins": 1,
+    "alerts": {
+     "all": 38,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "ch-fin": {
+    "want": null,
+    "button": false,
+    "parts": 5,
+    "tagged": "Title · Finance",
+    "pins": 1,
+    "alerts": {
+     "all": 5,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "bk": {
+    "want": [
+     "revenue",
+     "Bookings"
+    ],
+    "button": true,
+    "route": {
+     "section": "revenue",
+     "view": "Bookings",
+     "url": "#a/P-002?s=revenue&v=Bookings"
+    },
+    "reopened_on": "bk",
+    "parts": 31,
+    "tagged": "Tile · Won deals",
+    "pins": 1,
+    "alerts": {
+     "all": 39,
+     "preset": 1
+    },
+    "alerts_by_design_none": false
+   },
+   "rn": {
+    "want": [
+     "revenue",
+     "Renewals"
+    ],
+    "button": true,
+    "route": {
+     "section": "revenue",
+     "view": "Renewals",
+     "url": "#a/P-002?s=revenue&v=Renewals"
+    },
+    "reopened_on": "rn",
+    "parts": 25,
+    "tagged": "Tile · Install base under support",
+    "pins": 1,
+    "alerts": {
+     "all": 30,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "ch-deals": {
+    "want": null,
+    "button": false,
+    "parts": 5,
+    "tagged": "Title · Deals",
+    "pins": 1,
+    "alerts": {
+     "all": 6,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "pipe": {
+    "want": [
+     "deals",
+     "Pipeline"
+    ],
+    "button": true,
+    "route": {
+     "section": "deals",
+     "view": "Pipeline",
+     "url": "#a/P-002?s=deals&v=Pipeline"
+    },
+    "reopened_on": "pipe",
+    "parts": 19,
+    "tagged": "Tile · In advanced stages",
+    "pins": 1,
+    "alerts": {
+     "all": 32,
+     "preset": 1
+    },
+    "alerts_by_design_none": false
+   },
+   "pr": {
+    "want": [
+     "deals",
+     "Pricing"
+    ],
+    "button": true,
+    "route": {
+     "section": "deals",
+     "view": "Pricing",
+     "url": "#a/P-002?s=deals&v=Pricing"
+    },
+    "reopened_on": "pr",
+    "parts": 15,
+    "tagged": "Tile · On small deals",
+    "pins": 1,
+    "alerts": {
+     "all": 20,
+     "preset": 2
+    },
+    "alerts_by_design_none": false
+   },
+   "wl": {
+    "want": [
+     "deals",
+     "Win/loss"
+    ],
+    "button": true,
+    "route": {
+     "section": "deals",
+     "view": "Win/loss",
+     "url": "#a/P-002?s=deals&v=Win%2Floss"
+    },
+    "reopened_on": "wl",
+    "parts": 21,
+    "tagged": "Tile · Win rate, growth bids",
+    "pins": 1,
+    "alerts": {
+     "all": 28,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "ch-ib": {
+    "want": null,
+    "button": false,
+    "parts": 6,
+    "tagged": "Title · Install base",
+    "pins": 1,
+    "alerts": {
+     "all": 8,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "fleet": {
+    "want": [
+     "install-base",
+     "Fleet"
+    ],
+    "button": true,
+    "route": {
+     "section": "install-base",
+     "view": "Fleet",
+     "url": "#a/P-002?s=install-base&v=Fleet"
+    },
+    "reopened_on": "fleet",
+    "parts": 20,
+    "tagged": "Tile · Install base health",
+    "pins": 1,
+    "alerts": {
+     "all": 23,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "lc": {
+    "want": [
+     "install-base",
+     "Lifecycle"
+    ],
+    "button": true,
+    "route": {
+     "section": "install-base",
+     "view": "Lifecycle",
+     "url": "#a/P-002?s=install-base&v=Lifecycle"
+    },
+    "reopened_on": "lc",
+    "parts": 21,
+    "tagged": "Tile · Install base health",
+    "pins": 1,
+    "alerts": {
+     "all": 22,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "cp": {
+    "want": [
+     "install-base",
+     "Capacity"
+    ],
+    "button": true,
+    "route": {
+     "section": "install-base",
+     "view": "Capacity",
+     "url": "#a/P-002?s=install-base&v=Capacity"
+    },
+    "reopened_on": "cp",
+    "parts": 18,
+    "tagged": "Tile · Install base health",
+    "pins": 1,
+    "alerts": {
+     "all": 36,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "rel": {
+    "want": [
+     "install-base",
+     "Reliability"
+    ],
+    "button": true,
+    "route": {
+     "section": "install-base",
+     "view": "Reliability",
+     "url": "#a/P-002?s=install-base&v=Reliability"
+    },
+    "reopened_on": "rel",
+    "parts": 19,
+    "tagged": "Figure · Licenses that kept every promise 223",
+    "pins": 1,
+    "alerts": {
+     "all": 17,
+     "preset": 6
+    },
+    "alerts_by_design_none": false
+   },
+   "ch-svc": {
+    "want": null,
+    "button": false,
+    "parts": 3,
+    "tagged": "Title · Service",
+    "pins": 1,
+    "alerts": {
+     "all": 5,
+     "preset": 0
+    },
+    "alerts_by_design_none": false
+   },
+   "svc": {
+    "want": [
+     "service",
+     null
+    ],
+    "button": true,
+    "route": {
+     "section": "service",
+     "view": null,
+     "url": "#a/P-002?s=service"
+    },
+    "reopened_on": "svc",
+    "parts": 23,
+    "tagged": "Tile · Open today",
+    "pins": 1,
+    "alerts": {
+     "all": 28,
+     "preset": 3
+    },
+    "alerts_by_design_none": false
+   },
+   "close": {
+    "want": null,
+    "button": false,
+    "parts": 8,
+    "tagged": "Figure · Registers as of 18 Aug 2026",
+    "pins": 1,
+    "alerts": {
+     "all": 0,
+     "preset": 0
+    },
+    "alerts_by_design_none": true
+   }
+  },
+  "roles": {
+   "locked": {
+    "tech.mgr|bk": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "tech.mgr|pr": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "tech.mgr|wl": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "fin.an|fleet": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "fin.an|lc": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "fin.an|cp": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "fin.an|rel": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    },
+    "fin.an|svc": {
+     "locked": true,
+     "master": false,
+     "native_identical": true
+    }
+   },
+   "folio_locks": {
+    "sales.dm": {
+     "ch-fin": 1,
+     "ch-deals": 0,
+     "ch-ib": 0,
+     "ch-svc": 0
+    },
+    "tech.mgr": {
+     "ch-fin": 2,
+     "ch-deals": 2,
+     "ch-ib": 0,
+     "ch-svc": 0
+    },
+    "fin.an": {
+     "ch-fin": 1,
+     "ch-deals": 0,
+     "ch-ib": 4,
+     "ch-svc": 1
+    }
+   },
+   "clv_locked_sales_dm": true,
+   "bookings_locked_tech_mgr": true,
+   "install_base_locked_fin_an": true
+  },
+  "contrast": {
+   "cover": {
+    "lowest": 4.97,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 307335
+   },
+   "ov": {
+    "lowest": 3.2,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "11 data centres · 56% owned"
+    ],
+    "n_over_mesh": 1,
+    "mesh_pixels": 174387
+   },
+   "since": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174394
+   },
+   "health": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 175376
+   },
+   "ch-fin": {
+    "lowest": 5.02,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 346721
+   },
+   "rn": {
+    "lowest": 5.44,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "· Q3 FY27 to Q2 FY28",
+     "Largest coming up",
+     "$",
+     "389",
+     "K",
+     "FlashArray FA-XL170 · 21 Oct · quote in "
+    ],
+    "n_over_mesh": 6,
+    "mesh_pixels": 174357
+   },
+   "ch-deals": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 346721
+   },
+   "pipe": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174392
+   },
+   "pr": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "off list."
+    ],
+    "n_over_mesh": 1,
+    "mesh_pixels": 174312
+   },
+   "wl": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174316
+   },
+   "ch-ib": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 346721
+   },
+   "fleet": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174390
+   },
+   "lc": {
+    "lowest": 5.0,
+    "fails": [],
+    "runs_over_mesh_cells": [
+     "have already lapsed.",
+     "end of life before the support term"
+    ],
+    "n_over_mesh": 2,
+    "mesh_pixels": 174387
+   },
+   "cp": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174387
+   },
+   "ch-svc": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 346721
+   },
+   "svc": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 174387
+   },
+   "close": {
+    "lowest": 5.59,
+    "fails": [],
+    "runs_over_mesh_cells": [],
+    "n_over_mesh": 0,
+    "mesh_pixels": 196134
+   }
+  },
+  "motion": {
+   "open_replay": {
+    "n": 25,
+    "longest": 1540,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "scale",
+     "translate"
+    ],
+    "frame": 5,
+    "band": 1,
+    "mesh": 0,
+    "cells": 6,
+    "cellDelays": 6,
+    "titleFrom": [
+     "0px 8px"
+    ],
+    "outs": 0,
+    "slides": 1
+   },
+   "open_end": {
+    "slides": 1,
+    "id": "cover",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "walk": {
+    "ov": {
+     "anims": {
+      "n": 30,
+      "longest": 1160,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 10,
+      "cellDelays": 10,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ov",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "since": {
+     "anims": {
+      "n": 16,
+      "longest": 770,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "since",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "health": {
+     "anims": {
+      "n": 19,
+      "longest": 800,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "health",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-fin": {
+     "anims": {
+      "n": 16,
+      "longest": 890,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-fin",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "bk": {
+     "anims": {
+      "n": 20,
+      "longest": 920,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "bk",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "rn": {
+     "anims": {
+      "n": 17,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "rn",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-deals": {
+     "anims": {
+      "n": 16,
+      "longest": 890,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-deals",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "pipe": {
+     "anims": {
+      "n": 16,
+      "longest": 920,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "pipe",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "pr": {
+     "anims": {
+      "n": 15,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "pr",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "wl": {
+     "anims": {
+      "n": 16,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "wl",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-ib": {
+     "anims": {
+      "n": 17,
+      "longest": 920,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-ib",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "fleet": {
+     "anims": {
+      "n": 17,
+      "longest": 920,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "fleet",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "lc": {
+     "anims": {
+      "n": 16,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "lc",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "cp": {
+     "anims": {
+      "n": 16,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "cp",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "rel": {
+     "anims": {
+      "n": 8,
+      "longest": 680,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "rel",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "ch-svc": {
+     "anims": {
+      "n": 14,
+      "longest": 830,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "ch-svc",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "svc": {
+     "anims": {
+      "n": 17,
+      "longest": 920,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "scale",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 1,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "0px 18px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "svc",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    },
+    "close": {
+     "anims": {
+      "n": 12,
+      "longest": 740,
+      "infinite": 0,
+      "props": [
+       "opacity",
+       "translate"
+      ],
+      "frame": 0,
+      "band": 0,
+      "mesh": 1,
+      "cells": 0,
+      "cellDelays": 0,
+      "titleFrom": [
+       "22px"
+      ],
+      "outs": 1,
+      "slides": 2
+     },
+     "end": {
+      "slides": 1,
+      "id": "close",
+      "running": 0,
+      "jobs": 0,
+      "outs": 0
+     }
+    }
+   },
+   "walk_longtasks_over_50ms": [],
+   "back": {
+    "n": 16,
+    "longest": 740,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "translate"
+    ],
+    "frame": 0,
+    "band": 0,
+    "mesh": 1,
+    "cells": 0,
+    "cellDelays": 0,
+    "titleFrom": [
+     "-22px"
+    ],
+    "outs": 1,
+    "slides": 2
+   },
+   "interrupt": {
+    "n": 17,
+    "longest": 740,
+    "infinite": 0,
+    "props": [
+     "opacity",
+     "translate"
+    ],
+    "frame": 0,
+    "band": 0,
+    "mesh": 1,
+    "cells": 0,
+    "cellDelays": 0,
+    "titleFrom": [
+     "22px"
+    ],
+    "outs": 1,
+    "slides": 2
+   },
+   "interrupt_end": {
+    "slides": 1,
+    "id": "pipe",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "rapid_6": {
+    "slides": 1,
+    "id": "cp",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0,
+    "instant": 5
+   },
+   "held_key": {
+    "slides": 1,
+    "id": "rn",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "stress_30": {
+    "slides": 1,
+    "id": "rn",
+    "running": 0,
+    "jobs": 0,
+    "outs": 0
+   },
+   "scan_after_stress": [],
+   "stats": {
+    "changes": 61,
+    "instant": 26,
+    "swap": 34,
+    "band": 17,
+    "plain": 0,
+    "open": 2,
+    "prebuilt": 44,
+    "built": 17
+   },
+   "tiles_normal_vs_reduced": {
+    "ov": {
+     "normal": [
+      "Tier 1 · G2000",
+      "EMEA, APJ, Public Sector",
+      "Yuki Novak",
+      "55 / 100"
+     ],
+     "reduced": [
+      "Tier 1 · G2000",
+      "EMEA, APJ, Public Sector",
+      "Yuki Novak",
+      "55 / 100"
+     ],
+     "ok": true
+    },
+    "since": {
+     "normal": [
+      "14",
+      "9",
+      "176",
+      "3",
+      "5"
+     ],
+     "reduced": [
+      "14",
+      "9",
+      "176",
+      "3",
+      "5"
+     ],
+     "ok": true
+    },
+    "health": {
+     "normal": [
+      "100",
+      "75",
+      "25",
+      "25",
+      "33",
+      "75"
+     ],
+     "reduced": [
+      "100",
+      "75",
+      "25",
+      "25",
+      "33",
+      "75"
+     ],
+     "ok": true
+    },
+    "bk": {
+     "normal": [
+      "334",
+      "$339K",
+      "20%",
+      "135 days"
+     ],
+     "reduced": [
+      "334",
+      "$339K",
+      "20%",
+      "135 days"
+     ],
+     "ok": true
+    },
+    "rn": {
+     "normal": [
+      "92%",
+      "83%",
+      "86%",
+      "$2.3M"
+     ],
+     "reduced": [
+      "92%",
+      "83%",
+      "86%",
+      "$2.3M"
+     ],
+     "ok": true
+    },
+    "pipe": {
+     "normal": [
+      "48%",
+      "45%",
+      "26%",
+      "28%"
+     ],
+     "reduced": [
+      "48%",
+      "45%",
+      "26%",
+      "28%"
+     ],
+     "ok": true
+    },
+    "pr": {
+     "normal": [
+      "47.0%",
+      "31.5%",
+      "$342K"
+     ],
+     "reduced": [
+      "47.0%",
+      "31.5%",
+      "$342K"
+     ],
+     "ok": true
+    },
+    "wl": {
+     "normal": [
+      "50%",
+      "145 won · days242 lost · days",
+      "100%"
+     ],
+     "reduced": [
+      "50%",
+      "145 won · days242 lost · days",
+      "100%"
+     ],
+     "ok": true
+    },
+    "fleet": {
+     "normal": [
+      "70 of 100",
+      "1190 PB",
+      "3.8 yrs",
+      "28"
+     ],
+     "reduced": [
+      "70 of 100",
+      "1190 PB",
+      "3.8 yrs",
+      "28"
+     ],
+     "ok": true
+    },
+    "lc": {
+     "normal": [
+      "70 of 100",
+      "1,259 of 1,780",
+      "122",
+      "100%"
+     ],
+     "reduced": [
+      "70 of 100",
+      "1,259 of 1,780",
+      "122",
+      "100%"
+     ],
+     "ok": true
+    },
+    "cp": {
+     "normal": [
+      "70 of 100",
+      "70 arrays",
+      "9%",
+      "515 PB"
+     ],
+     "reduced": [
+      "70 of 100",
+      "70 arrays",
+      "9%",
+      "515 PB"
+     ],
+     "ok": true
+    },
+    "svc": {
+     "normal": [
+      "530",
+      "236",
+      "14%",
+      "14.7 days"
+     ],
+     "reduced": [
+      "530",
+      "236",
+      "14%",
+      "14.7 days"
+     ],
+     "ok": true
+    }
+   }
+  },
+  "reduced": {
+   "ov": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "ch-fin": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "bk": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "rn": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "rel": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "close": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "cover": {
+    "anims": 0,
+    "outs": 0,
+    "slides": 1
+   },
+   "replay": 0
+  },
+  "narrow_390": {
+   "cover": {
+    "docW": 390,
+    "vw": 390,
+    "canvas": [
+     0,
+     390,
+     390
+    ],
+    "master": true,
+    "op": "none",
+    "mode": "narrow",
+    "scan": []
+   },
+   "bk": {
+    "docW": 390,
+    "vw": 390,
+    "canvas": [
+     0,
+     390,
+     390
+    ],
+    "master": true,
+    "op": "none",
+    "mode": "narrow",
+    "scan": []
+   },
+   "fleet": {
+    "docW": 390,
+    "vw": 390,
+    "canvas": [
+     0,
+     390,
+     390
+    ],
+    "master": true,
+    "op": "none",
+    "mode": "narrow",
+    "scan": []
+   }
+  },
+  "thin_accounts": {
+   "P-010": {
+    "deck": [
+     "cover",
+     "ov",
+     "since",
+     "health",
+     "ch-fin",
+     "bk",
+     "rn",
+     "ch-deals",
+     "pipe",
+     "pr",
+     "wl",
+     "ch-ib",
+     "fleet",
+     "lc",
+     "cp",
+     "rel",
+     "ch-svc",
+     "close"
+    ],
+    "slides": {
+     "cover": {
+      "kind": "cover",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ov": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "since": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 3,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "health": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 6,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-fin": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "bk": {
+      "kind": "adopt",
+      "chart": null,
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "rn": {
+      "kind": "metric",
+      "chart": "status-bands",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-deals": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "pipe": {
+      "kind": "metric",
+      "chart": "cuts-ledger",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "pr": {
+      "kind": "metric",
+      "chart": "discount-tracks",
+      "tiles": 2,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "wl": {
+      "kind": "metric",
+      "chart": "bid-register",
+      "tiles": 3,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-ib": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "fleet": {
+      "kind": "metric",
+      "chart": "array-field",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "lc": {
+      "kind": "metric",
+      "chart": "runway",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "cp": {
+      "kind": "metric",
+      "chart": "capacity-band",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "rel": {
+      "kind": "frame",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-svc": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "close": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     }
+    }
+   },
+   "P-008": {
+    "deck": [
+     "cover",
+     "ov",
+     "since",
+     "health",
+     "ch-fin",
+     "bk",
+     "rn",
+     "ch-deals",
+     "pipe",
+     "pr",
+     "wl",
+     "ch-ib",
+     "fleet",
+     "lc",
+     "cp",
+     "rel",
+     "ch-svc",
+     "close"
+    ],
+    "slides": {
+     "cover": {
+      "kind": "cover",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ov": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "since": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 2,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "health": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 6,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-fin": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "bk": {
+      "kind": "adopt",
+      "chart": null,
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "rn": {
+      "kind": "metric",
+      "chart": "status-bands",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-deals": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "pipe": {
+      "kind": "metric",
+      "chart": "cuts-ledger",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "pr": {
+      "kind": "metric",
+      "chart": "discount-tracks",
+      "tiles": 3,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "wl": {
+      "kind": "metric",
+      "chart": "bid-register",
+      "tiles": 2,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-ib": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "fleet": {
+      "kind": "metric",
+      "chart": "array-field",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "lc": {
+      "kind": "metric",
+      "chart": "runway",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "cp": {
+      "kind": "metric",
+      "chart": "capacity-band",
+      "tiles": 4,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "rel": {
+      "kind": "frame",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "ch-svc": {
+      "kind": "divider",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     },
+     "close": {
+      "kind": "story",
+      "chart": null,
+      "tiles": 0,
+      "bad": [],
+      "overlaps": [],
+      "scan": []
+     }
+    }
+   }
+  }
+ },
+ "figure_trace": {
+  "cover": {
+   "tokens": 21,
+   "not_native": [],
+   "chart": null
+  },
+  "ov": {
+   "tokens": 33,
+   "not_native": [],
+   "chart": null
+  },
+  "since": {
+   "tokens": 45,
+   "not_native": [],
+   "chart": null
+  },
+  "health": {
+   "tokens": 51,
+   "not_native": [],
+   "chart": null
+  },
+  "ch-fin": {
+   "tokens": 16,
+   "not_native": [],
+   "chart": null
+  },
+  "bk": {
+   "tokens": 67,
+   "not_native": [],
+   "chart": null
+  },
+  "rn": {
+   "tokens": 49,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "$3.8M",
+     "label": "Not started",
+     "line": "37 systems",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "$2.9M",
+     "label": "Quote in progress",
+     "line": "27 systems",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "$2.1M",
+     "label": "Quote delivered",
+     "line": "21 systems",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "$327K",
+     "label": "Not available to renew",
+     "line": "7 systems",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "70",
+     "label": "Renewed",
+     "line": "",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "11",
+     "label": "Overdue",
+     "line": "",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "1",
+     "label": "Lost",
+     "line": "",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "1",
+     "label": "End of life",
+     "line": "",
+     "src": "native band part (title)"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "ch-deals": {
+   "tokens": 15,
+   "not_native": [],
+   "chart": null
+  },
+  "pipe": {
+   "tokens": 49,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "$12.0M",
+     "label": "Growth",
+     "line": "72%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$4.6M",
+     "label": "Renewal",
+     "line": "28%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$7.9M",
+     "label": "Advanced, negotiating on",
+     "line": "48%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$8.7M",
+     "label": "Earlier stages",
+     "line": "52%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$7.4M",
+     "label": "No warning flag",
+     "line": "45%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$9.2M",
+     "label": "Flagged",
+     "line": "55%",
+     "src": "native cut band part (title)"
+    },
+    {
+     "shown": "$3.3M",
+     "label": "FA-XL170 refresh",
+     "line": "11 Nov 2026",
+     "src": "native ledger row"
+    },
+    {
+     "shown": "$3.3M",
+     "label": "FA-XL170 refresh",
+     "line": "30 Jan 2027",
+     "src": "native ledger row"
+    },
+    {
+     "shown": "$2.5M",
+     "label": "FA-XL170 expansion",
+     "line": "23 Dec 2026",
+     "src": "native ledger row"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "pr": {
+   "tokens": 32,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "47.0%",
+     "label": "Small deals, under $250K",
+     "src": "native track row"
+    },
+    {
+     "shown": "41.9%",
+     "label": "Every booking",
+     "src": "native track row"
+    },
+    {
+     "shown": "31.5%",
+     "label": "Large deals, $750K and over",
+     "src": "native track row"
+    },
+    {
+     "shown": "0%",
+     "label": "axis",
+     "src": "native track axis"
+    },
+    {
+     "shown": "35%",
+     "label": "axis",
+     "src": "native track axis"
+    },
+    {
+     "shown": "70%",
+     "label": "axis",
+     "src": "native track axis"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "wl": {
+   "tokens": 64,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "$1.2M",
+     "label": "FA-X70R3 expansion",
+     "line": "Lost · pricing · May 2026",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$284K",
+     "label": "FA-X70R3 refresh",
+     "line": "Won · Feb 2026",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$596K",
+     "label": "FA-X70R3 expansion",
+     "line": "Lost · product / features · Feb 2026",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$1.3M",
+     "label": "FA-X70R3 refresh",
+     "line": "Lost · no immediate need · Oct 2025",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$1.1M",
+     "label": "FA-C70R4 expansion",
+     "line": "Won · Jul 2025",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$1.4M",
+     "label": "FA-C70R4 refresh",
+     "line": "Won · Jun 2025",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$926K",
+     "label": "CBS-V20 expansion",
+     "line": "Won · Dec 2023",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$2.1M",
+     "label": "FB-S200 new workload",
+     "line": "Won · Sep 2023",
+     "src": "native bid row"
+    },
+    {
+     "shown": "$1.1M",
+     "label": "FB-S200 new workload",
+     "line": "Lost · incumbent vendor · Jun 2023",
+     "src": "native bid row"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "ch-ib": {
+   "tokens": 20,
+   "not_native": [],
+   "chart": null
+  },
+  "fleet": {
+   "tokens": 33,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "1,214",
+     "label": "In support",
+     "line": "68%",
+     "marks": 1214,
+     "src": "native key + native records"
+    },
+    {
+     "shown": "444",
+     "label": "End of life by FY28",
+     "line": "25%",
+     "marks": 444,
+     "src": "native key + native records"
+    },
+    {
+     "shown": "122",
+     "label": "Support lapsed",
+     "line": "7%",
+     "marks": 122,
+     "src": "native key + native records"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "lc": {
+   "tokens": 35,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "122",
+     "label": "Lapsed",
+     "marks": 122,
+     "src": "native key + native field group"
+    },
+    {
+     "shown": "228",
+     "label": "Within 6 months",
+     "marks": 228,
+     "src": "native key + native field group"
+    },
+    {
+     "shown": "171",
+     "label": "6 to 12 months",
+     "marks": 171,
+     "src": "native key + native field group"
+    },
+    {
+     "shown": "1,259",
+     "label": "Later",
+     "marks": 1259,
+     "src": "native key + native field group"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "cp": {
+   "tokens": 44,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "1,390",
+     "label": "Under 60%",
+     "line": "79%",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "303",
+     "label": "60 to 79%",
+     "line": "17%",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "51",
+     "label": "80 to 89%",
+     "line": "3%",
+     "src": "native band part (title)"
+    },
+    {
+     "shown": "8",
+     "label": "90% or more",
+     "line": "0%",
+     "src": "native band part (title)"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "rel": {
+   "tokens": 34,
+   "not_native": [],
+   "chart": null
+  },
+  "ch-svc": {
+   "tokens": 13,
+   "not_native": [],
+   "chart": null
+  },
+  "svc": {
+   "tokens": 52,
+   "not_native": [],
+   "chart": [
+    {
+     "shown": "491 d",
+     "label": "ActiveDR promotion did not complete cleanly",
+     "line": "Level 2",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "490 d",
+     "label": "ActiveDR promotion did not complete cleanly",
+     "line": "Level 2",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "484 d",
+     "label": "Upgrade pre-check failing on cluster",
+     "line": "Level 1",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "483 d",
+     "label": "Upgrade pre-check failing on cluster",
+     "line": "Level 2",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "472 d",
+     "label": "Performance degradation following controller failover",
+     "line": "Level 1",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "401 d",
+     "label": "Unexpected latency spike during backup window",
+     "line": "Level 1",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "340 d",
+     "label": "Performance degradation following controller failover",
+     "line": "Executive",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "241 d",
+     "label": "Capacity reporting discrepancy in management console",
+     "line": "Level 2",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "239 d",
+     "label": "Upgrade pre-check failing on cluster",
+     "line": "Level 1",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "229 d",
+     "label": "Performance degradation following controller failover",
+     "line": "Level 2",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "225 d",
+     "label": "Unexpected latency spike during backup window",
+     "line": "Executive",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "186 d",
+     "label": "Unexpected latency spike during backup window",
+     "line": "Executive",
+     "src": "native escalation row"
+    },
+    {
+     "shown": "3",
+     "label": "Executive",
+     "src": "native key"
+    },
+    {
+     "shown": "5",
+     "label": "Level 2",
+     "src": "native key"
+    },
+    {
+     "shown": "6",
+     "label": "Level 1",
+     "src": "native key"
+    },
+    {
+     "shown": "0",
+     "label": "axis",
+     "src": "native axis"
+    },
+    {
+     "shown": "100",
+     "label": "axis",
+     "src": "native axis"
+    },
+    {
+     "shown": "200",
+     "label": "axis",
+     "src": "native axis"
+    },
+    {
+     "shown": "300",
+     "label": "axis",
+     "src": "native axis"
+    },
+    {
+     "shown": "400",
+     "label": "axis",
+     "src": "native axis"
+    },
+    {
+     "shown": "500",
+     "label": "axis",
+     "src": "native axis"
+    }
+   ],
+   "exhibit_and_tiles_equal_present_motion": {
+    "big": true,
+    "sup": true,
+    "series": true,
+    "tiles": true,
+    "tiles_shown": true,
+    "chart_native": true
+   }
+  },
+  "close": {
+   "tokens": 26,
+   "not_native": [],
+   "chart": null
+  }
+ },
+ "media": {
+  "present-full-story-2x.png": "8dbf7d15963d4a52ffbd0ec4182d6ec1",
+  "present-full-metrics-a-2x.png": "0eaaad8e0dac4cd6b9f3c138e1dca3c4",
+  "present-full-metrics-b-2x.png": "9636e86bbc748a743f89f14cbb7408cf",
+  "video": {
+   "path": "out/shots/present-full.webm",
+   "seconds_recorded": 29.0,
+   "md5": "946297c5d3309df9c107ec25a32093fe"
+  }
+ },
+ "hashes": {
+  "out/present-gpt.html": [
+   "eea35ed8aa4fcbc3655b7097324b7b28",
+   true
+  ],
+  "out/studio-hero.html": [
+   "015e99f9e7247e4072d129d6d64ad85e",
+   true
+  ],
+  "source-round5/r5_pm_slides.css": [
+   "2f61ac0f8a4afa4f5b8cb769937b0ec6",
+   true
+  ],
+  "source-round5/r5_pm_slides.js": [
+   "6ceac7095fd00789309900f42749a26c",
+   true
+  ],
+  "source-round5/build.py": [
+   "3df5ae5f23280c0d5957abd7cf023bd7",
+   true
+  ],
+  "out/bookings-ppt.html": [
+   "b89f05cc0c104e2f797ee363a3ecd541",
+   true
+  ],
+  "out/bookings-ppt.css": [
+   "e6023efca6782375b28589a8beef5a62",
+   true
+  ],
+  "out/bookings-ppt.js": [
+   "df0d9957133f67a064debc3a32b627a9",
+   true
+  ],
+  "out/bookings-brand.html": [
+   "d76b4025da5de64ad3ba183941b4b223",
+   true
+  ],
+  "out/bookings-brand.css": [
+   "ae452e8c129dd917a95857f401b1a57a",
+   true
+  ],
+  "out/bookings-brand.js": [
+   "e13f61347e03aafd1d75f75ac80992d6",
+   true
+  ],
+  "out/bookings-master.html": [
+   "656fbabeda1bd52332281660f94498fb",
+   true
+  ],
+  "out/bookings-master.css": [
+   "f36ec0256b2c2986dbf29827badb836a",
+   true
+  ],
+  "out/bookings-master.js": [
+   "5eab7a2ad93ea049eb98d4a965cafe00",
+   true
+  ],
+  "out/bookings-field.html": [
+   "352faa4328a9a6ecfd433795fbe29dc3",
+   true
+  ],
+  "out/bookings-field.css": [
+   "0f642fca448543e01c2e98ef8bccc5e6",
+   true
+  ],
+  "out/bookings-field.js": [
+   "dc5bb2d48e631c41289ba954a3bb87e4",
+   true
+  ],
+  "out/bookings-split.html": [
+   "f86386941cdf6c5022a1ab8f01ea8362",
+   true
+  ],
+  "out/bookings-split.css": [
+   "c52272fbfe0617154bfab5ef64abf4f5",
+   true
+  ],
+  "out/bookings-split.js": [
+   "15bed3218465f3272daae373cfb4b370",
+   true
+  ],
+  "out/bookings-band.html": [
+   "ebc292dc42d0de621dc55e271c661cc6",
+   true
+  ],
+  "out/bookings-band.css": [
+   "9a7cfaa07da5df79cc4b80314cad58b2",
+   true
+  ],
+  "out/bookings-band.js": [
+   "3c619687a73ec1cec88c9894b2315dc1",
+   true
+  ],
+  "out/bookings-tone.html": [
+   "4a6684b69e92048e5c8d05eaf6d92b35",
+   true
+  ],
+  "out/bookings-tone.css": [
+   "4590b2d9b76bdc3744fabdc558c3bd92",
+   true
+  ],
+  "out/bookings-tone.js": [
+   "db194f24f38ccdf51a0542357c9dcb24",
+   true
+  ],
+  "out/bookings-petrol.html": [
+   "7a8cd90082c8b3060c4bca5e09be785f",
+   true
+  ],
+  "out/bookings-petrol.css": [
+   "822d78af0897efbda83084d74755a6bb",
+   true
+  ],
+  "out/bookings-petrol.js": [
+   "8ebebea318be3ea7d0eede94aa4c29e8",
+   true
+  ],
+  "out/bookings-sky.html": [
+   "5a608826f6413798e309a2a98e18fd40",
+   true
+  ],
+  "out/bookings-sky.css": [
+   "7feddfa225076fde326688c28fe71f51",
+   true
+  ],
+  "out/bookings-sky.js": [
+   "7ecf10a60472e461576d514ffccd6832",
+   true
+  ],
+  "out/bookings-hero.html": [
+   "0d4e50ed0d6809085d7a3363e7ff6611",
+   true
+  ],
+  "out/bookings-hero.css": [
+   "f7c7901fcf1ef0ff1eadbe25fab8243a",
+   true
+  ],
+  "out/bookings-hero.js": [
+   "78e654db0c9db910d0e05d9826576bad",
+   true
+  ],
+  "out/bookings-crown.html": [
+   "9120280a3878c7b0f9f9a90298063c8d",
+   true
+  ],
+  "out/bookings-crown.css": [
+   "8b9aaf96779ac6620ff71de8be076c5d",
+   true
+  ],
+  "out/bookings-crown.js": [
+   "cc86e35a0bcf94338849b43913c33376",
+   true
+  ],
+  "out/bookings-tiles.html": [
+   "c910e16c4b523e6478ca886d1964c016",
+   true
+  ],
+  "out/bookings-tiles.css": [
+   "239c77ebb96966e6df9114832c7038a8",
+   true
+  ],
+  "out/bookings-tiles.js": [
+   "b885410fcaa30d67f15995b6ba5adde4",
+   true
+  ],
+  "out/bookings-calm.html": [
+   "bcda16f5bad8e32ed717053726187877",
+   true
+  ],
+  "out/bookings-calm.css": [
+   "93bd87a7a93688a42bd3c50dc0051d54",
+   true
+  ],
+  "out/bookings-calm.js": [
+   "659adaac98da8f066fcac1e538278f76",
+   true
+  ],
+  "out/bookings-crest.html": [
+   "aaad6cf98ebf7bc63c7eddcc4782c4c8",
+   true
+  ],
+  "out/bookings-crest.css": [
+   "26ac8a495358adabce43fe5f7007f151",
+   true
+  ],
+  "out/bookings-crest.js": [
+   "920bf5e9442c5b4e9460b451043aae21",
+   true
+  ],
+  "out/brand-template/mesh-cover.svg": [
+   "2a46a3cb2ee3f5900e86aee4dd477697",
+   true
+  ],
+  "out/bookings-mesh.html": [
+   "c10c3d0669258a855353a50a921e0ee0",
+   true
+  ],
+  "out/bookings-mesh.css": [
+   "175293c108a24d052410de1941afdc4b",
+   true
+  ],
+  "out/bookings-mesh.js": [
+   "5690fc80110947e69d926ddddd858354",
+   true
+  ],
+  "out/bookings-mesh2.html": [
+   "7a7fe15a86bebeb62434860785eda8f7",
+   true
+  ],
+  "out/bookings-mesh2.css": [
+   "6f9c0ab9d421e099405ae65b9c2f61dd",
+   true
+  ],
+  "out/bookings-mesh2.js": [
+   "adae9fea9a177edcb0afdc851a440139",
+   true
+  ],
+  "out/present-collab.html": [
+   "d784f0699cc6f906fc69416a2c93cce3",
+   true
+  ],
+  "out/present-collab.css": [
+   "130ca8d09f88409e24ee99c6ed2bb80f",
+   true
+  ],
+  "out/present-collab.js": [
+   "9d5205d074ff451973b2ff54d857aee7",
+   true
+  ],
+  "out/present-deck.html": [
+   "f2d95033db08ff1be3eb7da5d7ed756d",
+   true
+  ],
+  "out/present-deck.css": [
+   "bce33b03cae4b326901555578643fda8",
+   true
+  ],
+  "out/present-deck.js": [
+   "d6890b2357f582b5b65a4a53e1354b49",
+   true
+  ],
+  "out/deck-master.css": [
+   "39f04a64955a9a50c12d6eb09d33c68e",
+   true
+  ],
+  "out/deck-master.js": [
+   "0d5edece9592e92322391c9ac4d5a50b",
+   true
+  ],
+  "out/deck-adapters.js": [
+   "87b5c03b0319d81bdc7a4aee73944c3e",
+   true
+  ],
+  "out/present-motion.html": [
+   "78632ffedb63471a234bbb0325326aeb",
+   true
+  ],
+  "out/present-motion.css": [
+   "55f53f97332b7bb1800657bd24fdb9f4",
+   true
+  ],
+  "out/present-motion.js": [
+   "88186b8c4033e0306f5d8eee8b953ed4",
+   true
+  ],
+  "out/present-full.html": "043e225ff9a9a68c06792ffd4dc547df",
+  "out/present-full.css": "fa112fa4e9977a6ffe60e23232676cd1",
+  "out/present-full.js": "212dc248ea457e8788030a205a512101",
+  "out/deck2-master.css": "b82e857511421cb38785b48d7b26b444",
+  "out/deck2-master.js": "9765ba376f9e7ffd7f1286dd20042595",
+  "out/deck2-adapters.js": "3a92798ec4d92ba0a1ca2b6dfc4a08d2",
+  "out/deck2-story.js": "e8fb121a432e5f66594dcf5acff09ab9"
+ },
+ "saved_unchanged": true
+}

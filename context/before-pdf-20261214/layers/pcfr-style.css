@@ -1,0 +1,71 @@
+/* Present · one setup window, refined (pcfr-). Overrides on present-config (pcfg-), only while .prs carries .pcfr (Scope, Depth,
+   Metrics). Three changes: a calmer header (question first, the note second, a quieter rail whose progress line grows into the
+   step reached), a deck strip in the footer's empty middle (the slides that will play, grouped as they will play, in the depth
+   card's own legend colours), and press/hover/focus states on the choice cards. Window, rail, footer and primary edge do not move. */
+.prs.pcfr { --pcfr-ink:#121317; --pcfr-copy:#3C3F47; --pcfr-note:#4A5561; --pcfr-muted:#596670; --pcfr-petrol:#005A6C;
+  --pcfr-sum:#006BA2; --pcfr-edge:#D3CCBF; --pcfr-frame:#E7E2D9; --pcfr-out:cubic-bezier(.23,1,.32,1); }
+
+/* ── header: the question leads, the note follows at the right edge, quieter ── */
+.prs.pcfr .pcfg-q .prs-wz-sh h2 { font-size:32px; line-height:1.1; letter-spacing:-.025em; font-weight:500; }
+.prs.pcfr .pcfg-q .prs-wz-sh > p:last-child:not(.prs-eb) { justify-self:end; max-width:500px; font-size:14px; line-height:1.5;
+  letter-spacing:0; color:var(--pcfr-note); }   /* the inherited .96px tracking read as a caption, not a note */
+
+/* ── rail: a thinner track; the progress line grows to the step reached ── */
+.prs.pcfr .pcfg-st::before, .prs.pcfr .pcfg-st.is-done::before, .prs.pcfr .pcfg-st.is-now::before { height:2px; background:rgba(0,90,108,.13); }
+.prs.pcfr .pcfg-st::after { content:""; position:absolute; left:0; right:0; top:0; height:2px; border-radius:2px; background:var(--pcfr-petrol);
+  transform:scaleX(0); transform-origin:left center; transition:transform 220ms var(--pcfr-out), opacity 200ms ease; pointer-events:none; }
+.prs.pcfr .pcfg-st.is-done::after { transform:scaleX(1); opacity:.5; }
+.prs.pcfr .pcfg-st.is-now::after { transform:scaleX(1); opacity:1; }
+.prs.pcfr .pcfg-st > i { width:24px; height:24px; font-size:10.5px; letter-spacing:.02em;
+  transition:background 200ms ease, border-color 200ms ease, color 200ms ease, transform 140ms var(--pcfr-out); }
+.prs.pcfr .pcfg-st:not(.is-now):not(:disabled):active > i { transform:scale(.92); }
+.prs.pcfr .pcfg-st > span { font-size:12px; }
+.prs.pcfr .pcfg-st.is-done > span { color:var(--pcfr-copy); }
+
+/* ── choice cards (Scope, Depth): hover, press, focus; the chosen one carries a second hairline of the selection colour ── */
+.prs.pcfr .pcfg-win :is(.prs-wz-opt, .prs-wz-dp) { transition:border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease, transform 160ms var(--pcfr-out); }
+.prs.pcfr .pcfg-win :is(.prs-wz-opt, .prs-wz-dp).on { box-shadow:0 0 0 1px var(--prs-brand), 0 12px 26px -20px rgba(0,82,125,.38); }
+@media (hover:hover) and (pointer:fine) {
+  .prs.pcfr .pcfg-win :is(.prs-wz-opt, .prs-wz-dp):not(.on):not(:disabled):hover { border-color:#B9C4CA; box-shadow:0 10px 22px -20px rgba(0,82,125,.34); }
+}
+.prs.pcfr .pcfg-win :is(.prs-wz-opt, .prs-wz-dp):not(:disabled):active { transform:scale(.992); }
+.prs.pcfr .pcfg-win :is(.prs-wz-opt, .prs-wz-dp):focus-visible { outline:2px solid var(--pcfr-petrol); outline-offset:3px; }
+
+/* ── footer: the native bar with the deck strip in its empty middle; the summary's second line in the page face ── */
+.prs.pcfr .pcfg-win .prs-wz-dock.prs-bb { grid-template-columns:auto minmax(0,1fr) auto; column-gap:28px; }
+.prs.pcfr .pcfg-win .prs-bb-sum > b { letter-spacing:-.005em; }
+.prs.pcfr .pcfg-win .prs-bb-sum > span { font:400 12.5px/1.3 var(--prs-sans); font-variant-numeric:tabular-nums; letter-spacing:0; color:var(--pcfr-muted); }
+.pcfr-deck { container:pcfr / inline-size; min-width:0; margin:0; padding-left:24px; height:44px; display:flex; align-items:center; gap:18px;
+  border-left:1px solid #ECE8E1; overflow:hidden; }
+.pcfr-deck[hidden] { display:none; }
+.pcfr-deck-t { flex:0 1 auto; min-width:0; max-width:200px; font:600 13px/1.25 var(--prs-sans); letter-spacing:-.005em; color:var(--pcfr-ink);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.pcfr-deck-g { flex:0 0 auto; display:flex; align-items:flex-end; gap:14px; }
+.pcfr-g { display:grid; gap:6px; justify-items:start; }
+.pcfr-g > b { font:500 11px/1 var(--prs-sans); letter-spacing:.005em; color:var(--pcfr-muted); white-space:nowrap; }
+.pcfr-g-t { display:flex; gap:3px; }
+.pcfr-tl { display:block; box-sizing:border-box; width:var(--pcfr-tw, 12px); height:10px; border-radius:2px; border:1px solid var(--pcfr-edge); background:#FFFFFF; }
+.pcfr-tl[data-k="sum"] { background:var(--pcfr-sum); border-color:var(--pcfr-sum); }
+.pcfr-tl[data-k="frame"] { background:var(--pcfr-frame); }
+/* the title shows where it fits on every step (so the tiles never shift between steps); the container rule is the fallback */
+@media (max-width:1359px) { .pcfr-deck-t { display:none; } }
+@container pcfr (max-width:520px) { .pcfr-deck-t { display:none; } }
+@container pcfr (max-width:380px) { .pcfr-g > b { display:none; } .pcfr-deck-g { gap:8px; } }
+
+/* ── keyboard and reduced motion: every change at once ── */
+.prs.pcfr[data-pcfr-input="key"] .pcfg-win *, .prs.pcfr[data-pcfr-input="key"] .pcfg-win *::before, .prs.pcfr[data-pcfr-input="key"] .pcfg-win *::after { transition:none !important; }
+@media (prefers-reduced-motion:reduce) { .prs.pcfr .pcfg-win *::after { transition:none !important; } }
+
+@media (max-width:1000px) { .pcfr-deck { padding-left:16px; } }
+@media (max-width:760px) {
+  .prs.pcfr .pcfg-q .prs-wz-sh h2 { font-size:26px; }
+  .prs.pcfr .pcfg-q .prs-wz-sh > p:last-child:not(.prs-eb) { justify-self:start; max-width:none; font-size:13.5px; }
+  .pcfr-deck { display:none; }
+}
+@media (max-width:640px) { .prs.pcfr .pcfg-win .prs-wz-dock.prs-bb { column-gap:10px; } }
+
+/* ── header surface only (approved 2026-12-07, after the masthead/ledger/art rounds were set aside): the original header's
+   geometry, type, spacing and open horizontal rail are unchanged; only its fill becomes a soft near-white to pale-cyan wash and
+   its foot a fine blue-grey hairline (slate #758D99). ── */
+.prs.pcfr .pcfg-head { background:linear-gradient(180deg, #FBFEFF 0%, #EEF9FE 52%, #E1F5FD 100%);
+  box-shadow:inset 0 -1px 0 rgba(117,141,153,.34); }

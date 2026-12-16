@@ -1,0 +1,73 @@
+{
+  "errors": [],
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "full",
+      "n": 19,
+      "health": true,
+      "since": false,
+      "role": "sales.ld"
+    },
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "n": 8,
+      "health": true,
+      "since": false,
+      "role": "sales.ld"
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "n": 20,
+      "health": false,
+      "since": false,
+      "role": "sales.ld"
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "n": 9,
+      "health": false,
+      "since": false,
+      "role": "sales.ld"
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "n": 19,
+      "health": false,
+      "since": false,
+      "role": "sales.ld"
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "n": 9,
+      "health": false,
+      "since": false,
+      "role": "sales.ld"
+    }
+  ],
+  "default": {
+    "name": "Ankur Pansara",
+    "userpk": "sales.ld",
+    "role": "sales.ld",
+    "depth": "brief",
+    "extra": [
+      "health"
+    ],
+    "aud": "internal"
+  },
+  "manual_deselection_preserved": true,
+  "saved_choice_preserved": true,
+  "customer_health_excluded": true,
+  "manual_role_persisted": true,
+  "storage_blocked_default": true,
+  "page": {
+    "md5": "89e6284cdc2361055de9ae649decb2f9",
+    "sha256": "9654edeb0af00353baabf7d3315e1dddbdd9a2cb8a0512d2245eab40897107e2",
+    "bytes": 15095953
+  }
+}

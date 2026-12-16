@@ -1,0 +1,2808 @@
+{
+  "dev": {
+    "md5": "5deaf73bf9a8384eaae693722f4d1469",
+    "sha256": "4a22bfbb357e050b5d49b0decdb7d178c66689e310bacd0cbbff41f4f6869ce7",
+    "bytes": 15267239
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "marks": [
+    {
+      "id": "bk",
+      "stats": {
+        "slide": "bk",
+        "marks": 44,
+        "bars": 16,
+        "dots": 0,
+        "lines": 0,
+        "fields": 28,
+        "end": 1075
+      },
+      "jobs": 76,
+      "outs": 1,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.803697902134589,
+          "transform": "matrix(1, 0, 0, 0.810568, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.6932156460383432,
+          "transform": "matrix(1, 0, 0, 0.703953, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.5326578953263023,
+          "transform": "matrix(1, 0, 0, 0.549015, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.3186137412920793,
+          "transform": "matrix(1, 0, 0, 0.342462, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.06206398895310416,
+          "transform": "matrix(1, 0, 0, 0.0948917, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        }
+      ],
+      "planes": 0,
+      "quantFills": 0,
+      "ex3Low": 37,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nBookings\nEvery quarter on record, with what they buy and how big a booking is below.\n\nWhat do they buy?\n\nNet bookings by product family \u00b7 the last 12 months against the 12 before\n\nLast 12 months\n12 months before\nChange\nFlashArray//X\n$24.1M\n$11.5M\n+$12.6M\nFlashBlade//S\n$18.3M\n$969K\n+$17.3M\nFlashArray//XL\n$7.5M\n$11.9M\n\u2212$4.4M\nFlashBlade//E\n$4.3M\n$518K\n+$3.8M\nCloud Block Store\n$973K\nNone\n+$973K\n\nHow big is a booking?\n\nEach of the 334 bookings in the last 36 months \u00b7 net value, log scale\n\nExpansion\n276\nRenewal\n57\nNew to product\n1\n$50K\n$100K\n$250K\n$500K\n$1M\n\nBookings on record \u00b7 since May 2023\n\n$138.1M\n\n410 bookings \u00b7 customer since Jul 2018\n\nBy fiscal quarter \u00b7 every booking on record\n\nNo bookings \u00b7 5 quarters\nNone\n$20.3M\nQ2\nFY24\n$20.0M\nQ3\n$17.9M\nQ4\nQ1\nFY25\nQ2\nQ3\nQ4\nQ1\nFY26\n$21.3M\nQ2\n$19.6M\nQ3\nQ4\n$17.5M\nQ1\nFY27\n$21.6M\nQ2\nQ3\nto date\nToday\n\nLast 8 quarters \u00b7 FY25 Q3 to FY27 Q2\n\n$80.1M\n\nLast quarter \u00b7 FY27 Q2\n\n$21.6M\n\nagainst $17.5M in FY27 Q1\n\nBookings KPIs \u00b7 last 36 months\n\nBooked\n\n$113M\n\n$55M in the last 12 months\n\nWon deals\n\n334\n\nabout 111 a year\n\nAverage booking\n\n$339K\n\nfrom $49K to $1.2M\n\nPartner sourced bookings %\n\n20%\n\n68 of 334 bookings\n\nTo close a booking\n\n135 days\n\nthe median of 14 bookings\n\nEverpure\nPowered by D&A\nSource \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings tab shows it\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a Bookings for Kentworth Biosciences\n06 / 19",
+      "sampledAt": 600,
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "rn",
+      "stats": {
+        "slide": "rn",
+        "marks": 12,
+        "bars": 12,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 975
+      },
+      "jobs": 33,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "path",
+          "progress": 0.8506610123238062,
+          "transform": "matrix(1, 0, 0, 0.855888, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "path",
+          "progress": 0.7644126534448842,
+          "transform": "matrix(1, 0, 0, 0.772658, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "path",
+          "progress": 0.6349114398888837,
+          "transform": "matrix(1, 0, 0, 0.64769, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "path",
+          "progress": 0.45235523314015164,
+          "transform": "matrix(1, 0, 0, 0.471523, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.049364670791352004,
+          "transform": "matrix(0.0826369, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "planes": 8,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nRenewals\nRenewal events due ahead, with their status and recent outcomes.\n\nRenewal events due \u00b7 next 12 months\n\n$9.1M\n\nEvent register \u00b7 not forecast revenue\n\nDue by quarter \u00b7 Q3 FY27 to Q2 FY28\n\n$4.5M\nQ3\nFY27\n$1.1M\nQ4\n$3.4M\nQ1\nFY28\n0\nQ2\n\nRenewal events due\n\n92\n\nWithin the next 12 months\n\nLargest coming up\n\n$389K\n\nFlashArray FA-XL170 \u00b7 21 Oct \u00b7 quote in progress\n\nKPIs \u00b7 native support-system coverage and renewal metrics\n\nInstall base under support\n\n92%\n\n309 of 335 systems\n\nRenewal rate\n\n83%\n\n126 of 152 kept\n\nOn-time renewal rate\n\n86%\n\n204 of 238\n\nSystems up for renewal\n\n$8M\n\n84 systems \u00b7 43.8 PB \u00b7 next in 0 days\n\nAlready lapsed\n\n$2.3M\n\n26 systems \u00b7 $1.6M on kit still in life\n\nRenewals by status\n\nNext 12 months \u00b7 by value\n\n$3.8M\nNot started \u00b7 37 systems\n$2.9M\nQuote in progress \u00b7 27 systems\n$2.1M\nQuote delivered \u00b7 21 systems\nNot available to renew\n$327K \u00b7 7 systems\n\nLast 12 months \u00b7 by count\n\n70\nRenewed\n11\nOverdue\nLost\n1\nEnd of life\n1\nEverpure\nPowered by D&A\nSource \u00b7 Financials \u203a Renewals\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a Renewals for Kentworth Biosciences\n07 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "ltv",
+      "stats": {
+        "slide": "ltv",
+        "marks": 14,
+        "bars": 9,
+        "dots": 0,
+        "lines": 5,
+        "fields": 0,
+        "end": 975
+      },
+      "jobs": 34,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.7435648065101622,
+          "transform": "matrix(0.75254, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.6044986646746787,
+          "transform": "matrix(0.618341, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.4116690756335691,
+          "transform": "matrix(0.432261, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "lines",
+          "target": "I",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "I",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "I",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "I",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "I",
+          "progress": 0,
+          "transform": "none"
+        }
+      ],
+      "planes": 9,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nFinance\nLifetime value\nModelled lifetime value, with revenue composition and the costs beneath it.\n\nModelled lifetime value \u00b7 net of cost\n\n$550.5M\n\nCosts are modelled, not booked\n\nModel revenue composition\n\n$614.3M\n$342.3M\n$266.7M\nRealised\nContracted\nExpected\n\nModel revenue\n\n$1.22B\n\nRealised, contracted and expected\n\nAccount rank\n\n1 of 49\n\nNative model \u00b7 operating accounts\n\nPaid back\n\nFY19\n\nthe year cumulative net turned positive\n\nRenewal rate, modelled\n\n93%\n\nModelled support retention\n\nWin rate\n\n52%\n\n27 decided deals\n\nNet share\n\n45%\n\nOf modelled lifetime revenue\n\nModel gross margin\n\n68%\n\nModel input \u00b7 not booked margin\n\nRevenue less modelled costs \u00b7 one $ scale\n\n$1.22B\n\nModel revenue\n\n$391.5M\n\nCost to deliver\n32%\n\n$9.1M\n\nCost to win\n<1%\n\n$174.3M\n\nCost to keep\n14%\n\n$97.9M\n\nOverhead\n8%\n\n$550.5M\n\nNet\n\nModel inputs \u00b7 acquisition 30% \u00b7 retention 2.5%\nModel periods \u00b7 contract terms and remaining useful life; retention cost through FY31\n\nEverpure\nPowered by D&A\nSource \u00b7 Overview lifetime value, a model: rates are inputs, not register data\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Financials \u203a CLV for Kentworth Biosciences\n05 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "pipe",
+      "stats": {
+        "slide": "pipe",
+        "marks": 3,
+        "bars": 3,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 761
+      },
+      "jobs": 22,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.8506659439624763,
+          "transform": "matrix(1, 0, 0, 0.855893, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.7644202025948554,
+          "transform": "matrix(1, 0, 0, 0.772666, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.6349225210042898,
+          "transform": "matrix(1, 0, 0, 0.6477, 0, 0)"
+        }
+      ],
+      "planes": 0,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nOpen pipeline\nOpen deals by close quarter, with slipping deals and recorded stage losses below.\n\nOpen pipeline\n\n$16.6M\n\nOpen pipeline by close quarter \u00b7 one $ scale\n\nno deals\nFY27 Q3 \u00b7 now\n$13.1M\nFY27 Q4\n$3.5M\nFY28 Q1\nno deals\nFY28 Q2\nAdvanced \u00b7 negotiating on\nEarlier stages\n\nOpen deals\n\n9\n\nCurrent opportunity register\n\nStart of FY27\n\n$3.1M\n\nOpen pipeline when the year began\n\nIn advanced stages\n\n48%\n\n$7.9M \u00b7 4 deals\n\nQuality pipeline\n\n45%\n\n$7.4M \u00b7 4 deals\n\nPipeline to booking conversion\n\n26%\n\n5 of 19 deals won \u00b7 $5.9M\n\nRenewal share\n\n28%\n\n$4.6M \u00b7 next 11 Nov\n\nSlipping deals \u00b7 the top 3 of 5, largest first\n\n$9.2M across 5 deals of 9 \u00b7 pushed twice or more: 3 \u00b7 stalled in stage: 4\n\nFA-XL170 refresh\nGroup \u00b7 Renewal \u00b7 Commit\nPushed \u00d73\nStalled\nRival \u00b7 HPE\nAwaiting PO\n56 days \u00b7 usually 24\n11 Nov 2026\nclose date, in 85 days\n$3.3M\nFA-XL170 refresh\nGroup \u00b7 New business \u00b7 Commit\nStalled\nNegotiating\n104 days \u00b7 usually 35\n30 Jan 2027\nclose date, in 165 days\n$3.3M\nFB-S500 expansion\nDigital \u00b7 Renewal \u00b7 Best case\nPushed \u00d72\nProposing\n53 days \u00b7 usually 39\n20 Mar 2027\nclose date, in 214 days\n$1.3M\n\nLost by stage \u00b7 the last 3 years\n\n$4.1M lost \u00b7 most at Negotiating\n\n$596K\n1 deal\n\nQualifying\n\nValidating\n\n$1.3M\n1 deal\n\nProposing\n\n$2.2M\n2 deals\n\nNegotiating\n\nFinalising\n\nAwaiting PO\n\nEverpure\nPowered by D&A\nSource \u00b7 Opportunities register, the Deals tab\u2019s own model\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Pipeline for Kentworth Biosciences\n09 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "pr",
+      "stats": {
+        "slide": "pr",
+        "marks": 18,
+        "bars": 6,
+        "dots": 6,
+        "lines": 6,
+        "fields": 0,
+        "end": 895
+      },
+      "jobs": 39,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.8038572504127212,
+          "transform": "matrix(1, 0, 0, 0.810722, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.6934546323300763,
+          "transform": "matrix(1, 0, 0, 0.704184, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.5329934233954976,
+          "transform": "matrix(1, 0, 0, 0.549339, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.31903894591445936,
+          "transform": "matrix(1, 0, 0, 0.342873, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.06254915600658438,
+          "transform": "matrix(1, 0, 0, 0.0953599, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "lines",
+          "target": "line",
+          "progress": 0,
+          "transform": "none"
+        }
+      ],
+      "planes": 0,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nPricing\nDiscount distribution, with product-family and business-type comparisons below.\n\nDiscount off list \u00b7 last 4 quarters\n\n41.6%\n\nWeighted off the window\u2019s recorded list value\n\nBookings by discount off list \u00b7 last 4 quarters\n\n3\n0\u201320%\n41\n20\u201330%\n64\n30\u201340%\n61\n40\u201350%\n43\n50\u201360%\n22\n60\u201370%\n\nBookings in window\n\n234\n\nlast 4 quarters\n\nChange vs prior window\n\n\u22120.4 pts\n\nthe 4 quarters before\n\nAll-record KPIs \u00b7 independent of the four-quarter charts\n\nNet $ per TiB\n\n$564\n\n21% under the book median ($714)\n\nDiscount off list\n\n41.9%\n\n$442.9M off $1.06B at list\n\nOn large deals\n\n31.5%\n\n140 bookings, $750K and over\n\nOn small deals\n\n47.0%\n\n833 bookings, under $250K\n\nAverage deal size\n\n$342K\n\n1,794 bookings \u00b7 $614.3M net\n\nProduct family \u00b7 3.1 pts apart \u00b7 last 4 quarters\n\nCloud Block Store\n34 bookings\n\n43.6%\n\u25b22.0\n\n$137K more\noff list \u00b7 +2.1 pts\n\nFlashBlade\n52 bookings\n\n43.4%\n\u25bc0.2\n\n$794K more\noff list \u00b7 +1.8 pts\n\nFlashArray\n147 bookings\n\n40.5%\n\u25bc0.6\n\n$852K less\noff list \u00b7 \u22121.0 pts\n\n35%\n40%\n45%\n50%\nKentworth\n\nBusiness type \u00b7 4.2 pts apart \u00b7 last 4 quarters\n\nRenewal\n37 bookings\n\n45.2%\n\u25b25.4\n\n$711K more\noff list \u00b7 +3.6 pts\n\nExisting\n145 bookings\n\n41.1%\n\u25bc2.2\n\n$390K less\noff list \u00b7 \u22120.5 pts\n\nNew to product\n49 bookings\n\n41.0%\n\u25b22.2\n\n$146K less\noff list \u00b7 \u22120.6 pts\n\n35%\n40%\n45%\n50%\nKentworth\nEverpure\nPowered by D&A\nSource \u00b7 Deals \u203a Pricing\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Pricing for Kentworth Biosciences\n10 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "wl",
+      "stats": {
+        "slide": "wl",
+        "marks": 14,
+        "bars": 14,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 975
+      },
+      "jobs": 35,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.8507596159100527,
+          "transform": "matrix(1, 0, 0, 0.855983, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.7645635943244775,
+          "transform": "matrix(1, 0, 0, 0.772804, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.6351330096491359,
+          "transform": "matrix(1, 0, 0, 0.647903, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.45265461420770214,
+          "transform": "matrix(1, 0, 0, 0.471812, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.2195010757331465,
+          "transform": "matrix(1, 0, 0, 0.246819, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.04975437974476217,
+          "transform": "matrix(0.083013, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "planes": 6,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nDeals\nWin/loss\nDecided bids by quarter, with product models and recorded losses below.\n\nWin rate \u00b7 all decided bids on record\n\n56%\n\nDecided bids by quarter closed \u00b7 $ won above, lost below\n\nFY24\n$1.1M\n$2.1M\n$926K\nFY25\nFY26\n$2.5M\n$1.3M\n$284K\n$596K\nFY27\n$1.2M\nWon\nLost\n\nDecided bids\n\n9\n\nsince FY24\n\nDecided bid value\n\n$10.1M\n\nWon and lost \u00b7 same record window\n\nAll history \u00b7 9 decided bids \u00b7 FY24\u2013FY27\n\nWin rate, growth bids\n\n50%\n\n4 of 8 won \u00b7 new business 1 of 4\n\nWon value\n\n$5.9M\n\n58% of the $10.1M decided\n\nLost value\n\n$4.3M\n\n4 bids \u00b7 no one reason leads\n\nMedian days to close\n\n145\nwon \u00b7 days\n242\nlost \u00b7 days\n\nsimilar 128 won \u00b7 171 lost\n\nRenewal win rate\n\n100%\n\n1 of 1 renewal won\n\nBy product model \u00b7 decided bids \u00b7 lost and won, $ and bids\n\nLost\nWon\n\nFA-X70R3\n$3.2M\n3 bids\n$284K\n1 bid\nFB-S200\n$1.1M\n1 bid\n$2.1M\n1 bid\nFA-C70R4\n$2.5M\n2 bids\nCBS-V20\n$926K\n1 bid\n\nThe 4 bids lost \u00b7 newest first \u00b7 the reason as recorded\n\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 May 2026\n\u201cpricing\u201d\n$1.2M\nFA-X70R3 expansion\nFA-X70R3 \u00b7 vs Cloud native \u00b7 Feb 2026\n\u201cproduct / features\u201d\n$596K\nFA-X70R3 refresh\nFA-X70R3 \u00b7 vs Hitachi \u00b7 Oct 2025\n\u201cno immediate need\u201d\n$1.3M\nFB-S200 new workload\nFB-S200 \u00b7 vs HPE \u00b7 Jun 2023\n\u201cincumbent vendor\u201d\n$1.1M\nEverpure\nPowered by D&A\nSource \u00b7 Deals \u203a Win/loss\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Deals \u203a Win/loss for Kentworth Biosciences\n11 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "fleet",
+      "stats": {
+        "slide": "fleet",
+        "marks": 8,
+        "bars": 8,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 947
+      },
+      "jobs": 31,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.8506708754462763,
+          "transform": "matrix(0.855897, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.7644277515212357,
+          "transform": "matrix(0.772673, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.6349336018403585,
+          "transform": "matrix(0.647711, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0.04940364381012434,
+          "transform": "matrix(0.0826745, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "planes": 8,
+      "quantFills": 5,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nInstalled base\nThe installed footprint, with product and software context below.\n\nArrays installed\n\n1,780\n\nSystems register \u00b7 installed today\n\nSupport status \u00b7 one native whole\n\n1,214\n444\nIn support\nEnd of life by FY28\nSupport lapsed\n122\n\nProduct families\n\n5\n\nNative systems-in-service KPI\n\nModels\n\n15\n\nNative systems-in-service KPI\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nraw capacity\n\n1190 PB\n\n899 PB usable on the reporting\n\nmedian age\n\n3.8 yrs\n\n634 past five years \u00b7 maturing\n\nnot reporting\n\n28\n\n2% of the fleet \u00b7 out of sight\n\nInstalled arrays by family \u00b7 arrays \u00b7 one count scale\n\nFA-X\n717\nFA-C\n365\nFB\n334\nCBS\n226\nFA-XL\n138\n\nEvery installed model \u00b7 arrays \u00b7 raw capacity\n\nFA-XL170\n138207 PB\nFA-C70R4\n134118 PB\nFA-X70R4\n12846.8 PB\nFA-C40R2\n12823.4 PB\nFA-X50R2\n12623.1 PB\nCBS-V20\n12512.5 PB\nFA-X50R3\n12222.3 PB\nFB-S500\n11890.6 PB\nFB-S200\n11845.3 PB\nFA-X70R3\n11843.2 PB\nFA-X90R4\n11298.3 PB\nFA-X20R3\n11110.1 PB\nFA-C60R3\n10337.7 PB\nCBS-V40\n10120.2 PB\nFB-E\n98392 PB\nEverpure\nPowered by D&A\nSource \u00b7 Systems register, the Fleet tab\u2019s own status for each array\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Fleet for Kentworth Biosciences\n13 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "lc",
+      "stats": {
+        "slide": "lc",
+        "marks": 34,
+        "bars": 16,
+        "dots": 7,
+        "lines": 2,
+        "fields": 9,
+        "end": 895
+      },
+      "jobs": 56,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.4576237108800468,
+          "transform": "matrix(1, 0, 0, 0.476607, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.22553240441700528,
+          "transform": "matrix(1, 0, 0, 0.252639, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "fields",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 1, 0, 6)"
+        },
+        {
+          "kind": "lines",
+          "target": "path",
+          "progress": 0,
+          "transform": "none"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "dots",
+          "target": "circle",
+          "progress": 0,
+          "transform": "matrix(0.75, 0, 0, 0.75, 0, 0)"
+        },
+        {
+          "kind": "lines",
+          "target": "path",
+          "progress": 0,
+          "transform": "none"
+        }
+      ],
+      "planes": 0,
+      "quantFills": 0,
+      "ex3Low": 18,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nLifecycle\nWhen support ends across the estate, with its age and hardware end of life below.\n\nArrays ending support \u00b7 next 12 months\n\n399\n\nNon-lapsed contracts \u00b7 from today\n\nWhen support ends \u00b7 every array, by fiscal quarter\n\nSupport ends first\nHardware ends first\nLapsed\nNext 12 months\n122\nLapsed\nbefore today\n176\nQ3\nFY27\n52\nQ4\n171\nQ1\nFY28\nQ2\nNone\n285\nQ3\n46\nQ4\n154\nQ1\nFY29\nQ2\n234\nQ3\n44\nQ4\n100\nQ1\nFY30\nQ2\n123\nQ3\n14\nQ4\n58\nQ1\nFY31\nQ2\n80\nQ3\n11\nQ4\n110\nLater\nFY32+\nToday\n\nSupport ARR due\n\n$29.6M\n\nOn the 399 arrays ending support \u00b7 next 12 months\n\nHardware ends first\n\n650\n\nOf 1,658 under support \u00b7 the amber marks\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nSupport coverage\n\n1,259 of 1,780\n\nWatch \u00b7 covered\n\nSystems already lapsed\n\n122\n\n$8.7M support ARR on record \u00b7 to win back\n\nOn Evergreen\n\n100%\n\n1,780 of 1,780 systems with a tier\n\nHow old is the estate?\n\nEvery array by the year it was installed \u00b7 one square an array\n\nSupport ends first\nHardware ends first\nLapsed\n91\n2018\n211\n2019\n172\n2020\n233\n2021\n234\n2022\n340\n2023\n72\n2024\n255\n2025\n172\n2026\n\nWhen does the hardware reach end of life?\n\nRunning total of the 1,658 arrays under support, by the fiscal year their model ends\n\n500\n1,000\n1,500\nToday\nFY26\n119\nFY27\n238\nFY28\n444 \u00b7 27%\nFY29\nFY30\n881\nFY31\n1,439\nFY32\n1,658\nEverpure\nPowered by D&A\nSource \u00b7 Install base \u203a Lifecycle\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Lifecycle for Kentworth Biosciences\n14 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "cp",
+      "stats": {
+        "slide": "cp",
+        "marks": 51,
+        "bars": 51,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 975
+      },
+      "jobs": 74,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.32485881171093506,
+          "transform": "matrix(1, 0, 0, 0.348489, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0.06919787728998118,
+          "transform": "matrix(1, 0, 0, 0.101776, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "g",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "I",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        }
+      ],
+      "planes": 6,
+      "quantFills": 0,
+      "ex3Low": 12,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nInstall base\nCapacity\nHow full every reporting array is, with where the capacity sits and the fullest arrays below.\n\nCapacity in use \u00b7 raw-capacity weighted\n\n43%\n\nAcross the 1,752 of 1,780 arrays that report fill\n\nArrays by how full they are \u00b7 1,752 reporting arrays \u00b7 2.5-point steps\n\nPast 85%\n0%\n25%\n50%\n75%\n85%\n100%\nIn use 43%\n\nPast 85% full\n\n26 arrays\n\nat 20 of 56 sites\n\nUsable capacity\n\n899 PB\n\nraw 1,169 PB on the same arrays\n\nInstall base health\n\n70 of 100\n\nWatch \u00b7 3 of 5 measures on track\n\nRun-out, 12 months\n\n70 arrays\n\nModelled projection \u00b7 next 12 months\n\nArray load\n\n9%\n\nController peak above 90%\n\nUsable capacity free\n\n515 PB\n\nOn reporting arrays\n\nFilling up\n\n1,278\n\narrays more used than 30 days ago\n\nWhere does the capacity sit?\n\nUsable capacity by product line, used and free \u00b7 data reduction is the mean recorded ratio\n\nUsed\nFree\nUsable capacity\nData reduction\nFlashBlade//E\n96 arrays\n295 PB\n43% used\n3.5\u00d7\nFlashArray//X\n706 arrays\n185 PB\n42% used\n3.4\u00d7\nFlashArray//XL\n135 arrays\n156 PB\n41% used\n3.6\u00d7\nFlashArray//C\n359 arrays\n136 PB\n44% used\n3.5\u00d7\nFlashBlade//S\n231 arrays\n103 PB\n44% used\n3.5\u00d7\nCloud Block Store\n225 arrays\n25 PB\n44% used\n3.6\u00d7\n\nWhich arrays are closest to full?\n\nThe six fullest of the 1,752 reporting arrays, from the register\n\nArray\nHow full\nLast 30 days\nUsable free\nkentwo-s6-913\nFA-C40R2 \u00b7 Secondary DC\n97%\n+0.8 pts\n5.1 TB\nkentwo-s19-470\nFB-E \u00b7 Secondary DC 3\n95%\n+0.7 pts\n168 TB\nkentwo-s20-536\nFA-X70R3 \u00b7 Primary DC 3\n94%\n+6.8 pts\n16.4 TB\nkentwo-s16-347\nFA-XL170 \u00b7 Old Mill 3\n93%\n+0.6 pts\n83.3 TB\nkentwo-s8-506\nFA-C40R2 \u00b7 Old Mill\n93%\n\u22120.2 pts\n10.3 TB\nkentwo-s2-576\nFA-X70R4 \u00b7 Secondary DC\n92%\n0.0 pts\n21.1 TB\nEverpure\nPowered by D&A\nSource \u00b7 Install base \u203a Capacity\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Install base \u203a Capacity for Kentworth Biosciences\n15 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    },
+    {
+      "id": "svc",
+      "stats": {
+        "slide": "svc",
+        "marks": 22,
+        "bars": 22,
+        "dots": 0,
+        "lines": 0,
+        "fields": 0,
+        "end": 975
+      },
+      "jobs": 51,
+      "outs": 0,
+      "builds": [
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.6669016113207069,
+          "transform": "matrix(0.67856, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.49603374556128027,
+          "transform": "matrix(0.513673, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.2726948452086652,
+          "transform": "matrix(0.298151, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0.010124740608979473,
+          "transform": "matrix(0.0447704, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(0.035, 0, 0, 1, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        },
+        {
+          "kind": "bars",
+          "target": "rect",
+          "progress": 0,
+          "transform": "matrix(1, 0, 0, 0.035, 0, 0)"
+        }
+      ],
+      "planes": 0,
+      "quantFills": 0,
+      "ex3Low": 0,
+      "text": "Sentinel\nKentworth Biosciences\nP-002\nService\nService\nThe current service queue, with its category and case context below.\n\nCases open now\n\n530\n\nCurrent workbook \u00b7 as of 2026-08-18\n\nOpen cases \u00b7 severity and origin\n\n72\n192\n261\nSev 1\n5\nSev 2\nSev 3\nSev 4\n\nSolid: customer \u00b7 pale: systems\n\nCases on record\n\n5,682\n\nAll severities \u00b7 current workbook\n\nRaised by customer\n\n78\n\nOf the open cases \u00b7 Reactive origin\n\nQuarterly KPIs: FY27 Q2 (last full quarter). Open cases and escalations: as of 2026-08-18.\n\nCases opened\n\n715\n\nFY27 Q2 \u00b7 last full quarter\n\nCases per array\n\n0.40\n\nFY27 Q2 \u00b7 1,780 installed arrays\n\nFirst response in SLA\n\n84%\n\nFY27 Q2 \u00b7 Customer cases \u00b7 n=99\n\nMedian time to close\n\n15.6 days\n\nFY27 Q2 \u00b7 Customer closed cases \u00b7 n=84\n\nEscalations open\n\n14\n\n55 in the current register\n\nCases by category \u00b7 open now and last four full quarters\n\nCategory\tOpen now\tMedian age\tOpened\tP1 cases\nHW\t402\t324 d\t2,105\t0\nNetworking\t66\t312 d\t357\t4\nSW\t35\t354 d\t205\t17\nRest\t20\t337 d\t95\t7\nSW Upgrade\t7\t137 d\t48\t2\nHW Upgrade\t0\t\u2014\t0\t0\n\nOpened / P1 columns: FY26 Q3\u2013FY27 Q2. Category inferred from subject.\n\nCases opened by quarter \u00b7 current quarter is partial\n\nQ4\nFY25\nQ1\nFY26\n756\nQ2\nQ3\nQ4\nQ1\nFY27\nQ2\n140\nQ3\nSo far\nStill open\nClosed\nEverpure\nPowered by D&A\nSource \u00b7 Escalations and cases registers\n\nAs of 18 Aug 2026\nInternal \u00b7 Confidential\n\nView drill-down\nOpens Service for Kentworth Biosciences\n18 / 19",
+      "end": {
+        "planes": 0,
+        "jobs": 0,
+        "outs": 0
+      }
+    }
+  ],
+  "modes": [
+    {
+      "scope": "acct",
+      "depth": "full",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "health",
+          "stats": {
+            "slide": "health",
+            "marks": 48,
+            "bars": 0,
+            "dots": 48,
+            "lines": 0,
+            "fields": 0,
+            "end": 1390
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ltv",
+          "stats": {
+            "slide": "ltv",
+            "marks": 14,
+            "bars": 9,
+            "dots": 0,
+            "lines": 5,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "bk",
+          "stats": {
+            "slide": "bk",
+            "marks": 44,
+            "bars": 16,
+            "dots": 0,
+            "lines": 0,
+            "fields": 28,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rn",
+          "stats": {
+            "slide": "rn",
+            "marks": 12,
+            "bars": 12,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pipe",
+          "stats": {
+            "slide": "pipe",
+            "marks": 3,
+            "bars": 3,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1286
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pr",
+          "stats": {
+            "slide": "pr",
+            "marks": 18,
+            "bars": 6,
+            "dots": 6,
+            "lines": 6,
+            "fields": 0,
+            "end": 1470
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "wl",
+          "stats": {
+            "slide": "wl",
+            "marks": 14,
+            "bars": 14,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "fleet",
+          "stats": {
+            "slide": "fleet",
+            "marks": 8,
+            "bars": 8,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1522
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "lc",
+          "stats": {
+            "slide": "lc",
+            "marks": 34,
+            "bars": 16,
+            "dots": 7,
+            "lines": 2,
+            "fields": 9,
+            "end": 1470
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "cp",
+          "stats": {
+            "slide": "cp",
+            "marks": 51,
+            "bars": 51,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rel",
+          "stats": {
+            "slide": "rel",
+            "marks": 4,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 4,
+            "end": 1194
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "svc",
+          "stats": {
+            "slide": "svc",
+            "marks": 22,
+            "bars": 22,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    },
+    {
+      "scope": "acct",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "health",
+          "stats": {
+            "slide": "health",
+            "marks": 48,
+            "bars": 0,
+            "dots": 48,
+            "lines": 0,
+            "fields": 0,
+            "end": 1390
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 3,
+            "bars": 3,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1286
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 3,
+            "bars": 2,
+            "dots": 1,
+            "lines": 0,
+            "fields": 0,
+            "end": 1258
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 7,
+            "bars": 3,
+            "dots": 0,
+            "lines": 0,
+            "fields": 4,
+            "end": 1374
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 14,
+            "bars": 0,
+            "dots": 14,
+            "lines": 0,
+            "fields": 0,
+            "end": 1210
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "full",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 5,
+            "bars": 3,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-book",
+          "stats": {
+            "slide": "p-book",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-look",
+          "stats": {
+            "slide": "p-look",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ltv",
+          "stats": {
+            "slide": "ltv",
+            "marks": 9,
+            "bars": 9,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "bk",
+          "stats": {
+            "slide": "bk",
+            "marks": 12,
+            "bars": 12,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rn",
+          "stats": {
+            "slide": "rn",
+            "marks": 11,
+            "bars": 11,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pipe",
+          "stats": {
+            "slide": "pipe",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1494
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pr",
+          "stats": {
+            "slide": "pr",
+            "marks": 4,
+            "bars": 2,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "wl",
+          "stats": {
+            "slide": "wl",
+            "marks": 2,
+            "bars": 2,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1258
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "fleet",
+          "stats": {
+            "slide": "fleet",
+            "marks": 9,
+            "bars": 9,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "lc",
+          "stats": {
+            "slide": "lc",
+            "marks": 12,
+            "bars": 12,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "cp",
+          "stats": {
+            "slide": "cp",
+            "marks": 11,
+            "bars": 11,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rel",
+          "stats": {
+            "slide": "rel",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "svc",
+          "stats": {
+            "slide": "svc",
+            "marks": 14,
+            "bars": 0,
+            "dots": 14,
+            "lines": 0,
+            "fields": 0,
+            "end": 1210
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    },
+    {
+      "scope": "multi",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 5,
+            "bars": 3,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-book",
+          "stats": {
+            "slide": "p-book",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-look",
+          "stats": {
+            "slide": "p-look",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1494
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 2,
+            "bars": 2,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1258
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 4,
+            "bars": 4,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 3,
+            "bars": 3,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "full",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 5,
+            "bars": 3,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-book",
+          "stats": {
+            "slide": "p-book",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-look",
+          "stats": {
+            "slide": "p-look",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ltv",
+          "stats": {
+            "slide": "ltv",
+            "marks": 9,
+            "bars": 9,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "bk",
+          "stats": {
+            "slide": "bk",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rn",
+          "stats": {
+            "slide": "rn",
+            "marks": 5,
+            "bars": 5,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pipe",
+          "stats": {
+            "slide": "pipe",
+            "marks": 3,
+            "bars": 3,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "pr",
+          "stats": {
+            "slide": "pr",
+            "marks": 4,
+            "bars": 2,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "fleet",
+          "stats": {
+            "slide": "fleet",
+            "marks": 8,
+            "bars": 8,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1522
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "lc",
+          "stats": {
+            "slide": "lc",
+            "marks": 10,
+            "bars": 10,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "cp",
+          "stats": {
+            "slide": "cp",
+            "marks": 9,
+            "bars": 9,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "rel",
+          "stats": {
+            "slide": "rel",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "svc",
+          "stats": {
+            "slide": "svc",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    },
+    {
+      "scope": "terr",
+      "depth": "brief",
+      "slides": [
+        {
+          "id": "cover",
+          "stats": {
+            "slide": "cover",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ov",
+          "stats": {
+            "slide": "ov",
+            "marks": 5,
+            "bars": 3,
+            "dots": 2,
+            "lines": 0,
+            "fields": 0,
+            "end": 1466
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-book",
+          "stats": {
+            "slide": "p-book",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1550
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "p-look",
+          "stats": {
+            "slide": "p-look",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-fin",
+          "stats": {
+            "slide": "ch-fin",
+            "marks": 6,
+            "bars": 6,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1494
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-deals",
+          "stats": {
+            "slide": "ch-deals",
+            "marks": 2,
+            "bars": 2,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1258
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-ib",
+          "stats": {
+            "slide": "ch-ib",
+            "marks": 4,
+            "bars": 4,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "ch-svc",
+          "stats": {
+            "slide": "ch-svc",
+            "marks": 2,
+            "bars": 2,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 1438
+          },
+          "jobs": 0,
+          "planes": 0
+        },
+        {
+          "id": "close",
+          "stats": {
+            "slide": "close",
+            "marks": 0,
+            "bars": 0,
+            "dots": 0,
+            "lines": 0,
+            "fields": 0,
+            "end": 0
+          },
+          "jobs": 0,
+          "planes": 0
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "findings": [],
+  "skipped": [
+    "70-account sweep",
+    "full-role matrix",
+    "real-device/FPS certification",
+    "Reliability content edits"
+  ],
+  "instances": 84
+}

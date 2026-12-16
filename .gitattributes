@@ -1,0 +1,3 @@
+# Keep every file byte-identical on checkout, Windows included:
+# the project's checks compare md5 hashes, so no line-ending conversion.
+* -text

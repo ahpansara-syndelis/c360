@@ -1,0 +1,7 @@
+acct-one {"pages": 1, "sec": 3.7, "over": [], "tight": [], "title": "Kentworth Biosciences · Account briefing · 18 Aug 2026"}
+acct-brief {"pages": 5, "sec": 3.5, "over": [], "tight": [], "title": "Kentworth Biosciences · Account briefing · 18 Aug 2026"}
+acct-full {"pages": 13, "sec": 3.5, "over": [], "tight": [], "title": "Kentworth Biosciences · Account briefing · 18 Aug 2026"}
+multi3 {"pages": 8, "sec": 5.5, "over": [], "tight": [], "title": "3 accounts · Accounts briefing · 18 Aug 2026"}
+apj {"pages": 17, "sec": 7.7, "over": [], "tight": ["territory:fit1", "summary:fit1"], "title": "APJ · Territory briefing · 18 Aug 2026"}
+stage mode after: flow
+ERRORS []

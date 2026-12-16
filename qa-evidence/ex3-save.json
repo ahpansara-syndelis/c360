@@ -1,0 +1,43 @@
+{
+  "dev": {
+    "md5": "422a1124ca00412cbb55d5c8d14be95e",
+    "sha256": "f319172de44ca739bf68f2bb749d13aef50890eaea35ced68464d8a07e69f0dc",
+    "bytes": 15532423
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "checks": {
+    "deck": 19,
+    "saved": {
+      "id": "prmxlzl0w02b",
+      "mine": [
+        {
+          "id": "prmxlzl0w02b",
+          "name": "EX3 pilot save check",
+          "n": 19
+        }
+      ]
+    },
+    "reopened": 19,
+    "bk": {
+      "lead": true,
+      "panels": 2,
+      "title": "EX3 pilot save check"
+    },
+    "lc": {
+      "lead": true,
+      "panels": 2,
+      "title": "EX3 pilot save check"
+    },
+    "cp": {
+      "lead": true,
+      "panels": 2,
+      "title": "EX3 pilot save check"
+    }
+  },
+  "findings": [],
+  "errors": []
+}

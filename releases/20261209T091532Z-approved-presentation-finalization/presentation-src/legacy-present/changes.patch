@@ -1,0 +1,1080 @@
+--- base/source-round5/build.py
++++ source-round5/build.py
+@@ -74,14 +74,14 @@
+         sys.exit(f"ay5_ib.json: '{_h['what'][:60]}' found {len(_at)} times, expected 1")
+     _ln[_at[0]:_at[0] + _k] = _h['new']
+ html = '\n'.join(_ln)
+-css = '\n'.join((HERE / f).read_text(encoding='utf-8') for f in ('ep_theme.css', 'pl2.css', 'ep_head.css', 'pr2.css', 'wl2.css', 'ep_welcome.css', 'ib3.css', 'ib4.css', 'ib5.css', 'ib5_atlas.css', 'ib5_brief.css', 'fl1.css', 'lf3.css', 'cp1.css', 'rl2.css', 'rn5.css', 'cs1.css', 'rd1.css', 'pl4.css', 'pr4.css', 'wl4.css', 'r3.css', 'r3_fl.css', 'r3_lc.css', 'r3_cp.css', 'r3_rl.css', 'r5_pm.css', 'r5_pm_fl.css', 'r5_pm_ch.css', 'r5_pm_wz.css', 'r5_pm_sv.css', 'r5_pm_nv.css', 'r5_pm_wc.css', 'r5_pm_pt.css', 'r5_pm_al.css'))
++css = '\n'.join((HERE / f).read_text(encoding='utf-8') for f in ('ep_theme.css', 'pl2.css', 'ep_head.css', 'pr2.css', 'wl2.css', 'ep_welcome.css', 'ib3.css', 'ib4.css', 'ib5.css', 'ib5_atlas.css', 'ib5_brief.css', 'fl1.css', 'lf3.css', 'cp1.css', 'rl2.css', 'rn5.css', 'cs1.css', 'rd1.css', 'pl4.css', 'pr4.css', 'wl4.css', 'r3.css', 'r3_fl.css', 'r3_lc.css', 'r3_cp.css', 'r3_rl.css', 'r5_pm.css', 'r5_pm_fl.css', 'r5_pm_ch.css', 'r5_pm_wz.css', 'r5_pm_sv.css', 'r5_pm_nv.css', 'r5_pm_wc.css', 'r5_pm_pt.css', 'r5_pm_al.css', 'r5_pm_morph.css', 'r5_pm_access.css', 'r5_pm_scope.css', 'r5_pm_depth.css', 'r5_pm_metrics.css', 'r5_pm_slides.css'))
+ js = '\n'.join((HERE / f).read_text(encoding='utf-8') for f in ('pl2_model.js', 'ep_head.js', 'pl2_view.js', 'pl2_wire.js', 'ep_chrome.js',
+                                                                'pr2_model.js', 'pr2_view.js', 'pr2_wire.js',
+                                                                'wl2_model.js', 'wl2_view.js', 'wl2_wire.js',
+                                                                'ib3_sections.js', 'ib5_estate.js', 'ib5_atlas.js', 'ib5_brief.js', 'ib5_page.js', 'fl1.js', 'lf3.js', 'cp1.js', 'rl2.js', 'rn5.js', 'cs1.js', 'rd1.js',
+                                                                'pl4_data.js', 'pl4_model.js', 'pl4_view.js', 'pl4_wire.js', 'pr4.js', 'pr4_hero.js', 'pr4_ln.js', 'pr4_wd.js', 'pr4_pt.js',
+                                                                'wl4_model.js', 'wl4_view.js', 'wl4_wire.js',
+-                                                               'r3_core.js', 'r3_pl.js', 'r3_pr.js', 'r3_wl.js', 'r3_bk.js', 'r3_rn.js', 'r3_clv.js', 'r3_ib.js', 'r3_fl.js', 'r3_lc.js', 'r3_cp.js', 'r3_rl.js', 'r5_pm.js', 'r5_pm_ex.js', 'r5_pm_ch.js', 'r5_pm_pf.js', 'r5_pm_ui.js', 'r5_pm_fl.js', 'r5_pm_st.js', 'r5_pm_wz.js', 'r5_pm_sv.js', 'r5_pm_nv.js', 'r5_pm_wc.js', 'r5_pm_pt.js', 'r5_pm_al.js'))
++                                                               'r3_core.js', 'r3_pl.js', 'r3_pr.js', 'r3_wl.js', 'r3_bk.js', 'r3_rn.js', 'r3_clv.js', 'r3_ib.js', 'r3_fl.js', 'r3_lc.js', 'r3_cp.js', 'r3_rl.js', 'r5_pm.js', 'r5_pm_ex.js', 'r5_pm_ch.js', 'r5_pm_pf.js', 'r5_pm_ui.js', 'r5_pm_fl.js', 'r5_pm_st.js', 'r5_pm_wz.js', 'r5_pm_sv.js', 'r5_pm_nv.js', 'r5_pm_wc.js', 'r5_pm_pt.js', 'r5_pm_al.js', 'r5_pm_morph.js', 'r5_pm_access.js', 'r5_pm_scope.js', 'r5_pm_depth.js', 'r5_pm_metrics.js', 'r5_pm_slides.js'))
+ 
+ def once(hay, needle, what):
+     n = hay.count(needle)
+--- base/source-round5/r5_pm_ui.js
++++ source-round5/r5_pm_ui.js
+@@ -215,12 +215,16 @@
+   const seq = PRS.seq, cv = document.getElementById('prs-canvas'); if (!cv || !seq.length) return;
+   i = Math.max(0, Math.min(seq.length - 1, i));
+   if (i === PRS.idx && !redo) return;
++  const carried = !redo && typeof prsMorphTake === 'function' ? prsMorphTake(seq[i].ex.id) : null;   /* B-18: reverse the live scene */
++  if (!carried && typeof prsMorphFinish === 'function') prsMorphFinish();
+   PRS.idx = i; if (PRS.seen) PRS.seen.add(i);
+-  const d = seq[i], node = prsSlideNode(d, prsX(d, false)), old = [...cv.querySelectorAll('.prs-slide')];
++  const d = seq[i], node = carried || prsSlideNode(d, prsX(d, false)), old = [...cv.querySelectorAll('.prs-slide')];
+   node.dataset.dir = String(dir || 0); node.style.setProperty('--dir', String(dir || 0));
+-  old.forEach(o => { o.classList.add('prs-leave'); o.style.setProperty('--dir', String(dir || 0)); setTimeout(() => o.remove(), prsReduced() ? 0 : 340); });
+-  cv.append(node);
+-  requestAnimationFrame(() => { node.classList.add('prs-enter'); prsCounts(node); });
++  if (!carried && !(typeof prsMorphShow === 'function' && prsMorphShow(cv, old, node))) {
++    old.forEach(o => { o.classList.add('prs-leave'); o.style.setProperty('--dir', String(dir || 0)); setTimeout(() => o.remove(), prsReduced() ? 0 : 340); });
++    cv.append(node);
++    requestAnimationFrame(() => { if (node.isConnected && !node.classList.contains('prs-leave')) { node.classList.add('prs-enter'); prsCounts(node); } });
++  }
+   PRS.cur = node.__res;
+   const pad = v => String(v).padStart(2, '0');
+   prsRailMark();
+--- /dev/null
++++ source-round5/r5_pm_access.css
+@@ -0,0 +1,38 @@
++/* Approved local studio component · What you can present: Role panel (Option 3). */
++.prs-acp { --acp-blue:#006BA2; --acp-ink:#121317; --acp-copy:#3C3F47; --acp-muted:#596670; --acp-line:#D5DEE4; margin-bottom:26px; }
++.prs-acp-head { margin-bottom:24px; }
++.prs-acp-head p { font:400 17px var(--prs-sans); color:var(--acp-copy); }
++.prs-acp-head h2 { margin-top:9px !important; font:500 34px/1.1 var(--prs-sans); letter-spacing:-.025em; color:var(--acp-ink); }
++.prs-acp-panel { display:grid; grid-template-columns:300px minmax(0,1fr); border:1px solid var(--acp-line); border-radius:22px; overflow:hidden; background:#FFFFFF; }
++.prs-acp-lead { display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:28px; background:var(--acp-blue); color:#FFFFFF; }
++.prs-acp-lead svg { width:34px; height:34px; margin-bottom:24px; }
++.prs-acp-lead > span { font:400 13px var(--prs-sans); color:#E8F2F8; }
++.prs-acp-lead h3 { margin-top:12px !important; font:500 31px/1.08 var(--prs-sans); letter-spacing:-.025em; color:#FFFFFF; }
++.prs-acp-lead h3 > span { display:block; }
++.prs-acp-lead small { margin-top:17px; font:400 14px/1.4 var(--prs-sans); color:#FFFFFF; }
++.prs-acp-body { padding:25px 30px; }
++.prs-acp-body > h3 { font:500 18px var(--prs-sans); color:var(--acp-ink); margin-bottom:18px !important; }
++.prs-acp-chips { display:flex; flex-wrap:wrap; gap:10px; }
++.prs-acp-chips > span { display:flex; align-items:center; gap:7px; min-height:38px; padding:0 12px; border-radius:9px; background:#EDF5F9; color:var(--acp-ink); font:400 13px var(--prs-sans); }
++.prs-acp-chips svg { width:14px; height:14px; color:var(--acp-blue); }
++.prs-acp-held { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-top:23px; padding-top:20px; border-top:1px solid var(--acp-line); }
++.prs-acp-held > span { display:flex; align-items:center; gap:10px; font:400 14px var(--prs-sans); color:var(--acp-copy); }
++.prs-acp-held > span svg { width:19px; height:19px; color:var(--acp-muted); }
++.prs-acp-request { display:inline-flex; align-items:center; gap:8px; flex:none; min-height:42px; padding:0 15px; border:1px solid var(--acp-line); border-radius:10px; background:#FFFFFF; color:var(--acp-blue) !important; font:500 14px var(--prs-sans); }
++.prs-acp-request svg { width:16px; height:16px; }
++.prs-acp-request:disabled { color:var(--acp-muted) !important; }
++.prs-acp-foot { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; padding-top:18px; margin-top:22px; border-top:1px solid var(--acp-line); color:var(--acp-copy); font:400 14px var(--prs-sans); }
++.prs-acp-key { display:flex; align-items:center; gap:16px; font-size:12px; color:var(--acp-muted); }
++.prs-acp-key span { display:inline-flex; align-items:center; gap:6px; }
++.prs-acp-key i { width:10px; height:10px; border-radius:3px; border:1px solid #758D99; background:#FFFFFF; }
++.prs-acp-key .open { background:var(--acp-blue); border-color:var(--acp-blue); }
++@media (max-width:1000px) { .prs-acp-panel { grid-template-columns:240px minmax(0,1fr); } }
++@media (max-width:640px) {
++  .prs-acp-head h2 { font-size:28px; }
++  .prs-acp-panel { grid-template-columns:minmax(0,1fr); }
++  .prs-acp-lead { padding:24px; }
++  .prs-acp-lead svg { margin-bottom:12px; }
++  .prs-acp-body { padding:24px; }
++  .prs-acp-held, .prs-acp-foot { align-items:flex-start; flex-direction:column; }
++}
++@media (prefers-reduced-motion:reduce) { .prs-acp * { animation:none !important; transition:none !important; } }
+--- /dev/null
++++ source-round5/r5_pm_access.js
+@@ -0,0 +1,30 @@
++/* Approved Role panel access summary. Local wrapper only; native metric cards/access logic stay intact. */
++(() => {
++  const E = (tag,cls,text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = String(text); return e; };
++  const original = prsWcAccess;
++  prsWcAccess = function (...args) {
++    const section = original.apply(this,args), old = section.querySelector('.prs-wc-ash'); if (!old) return section;
++    const r = prsRole(PRS.role), acc = prsAcc(PRS.role), open = acc.filter(a => a.st === 'yours'), held = acc.filter(a => a.st !== 'yours');
++    const name = a => PRS_TABN[a.ex.id] || a.ex.name;
++    const root = E('div','prs-acp'), head = E('header','prs-acp-head');
++    head.append(E('p',null,'What you can present'),E('h2',null,old.querySelector('h2').textContent));
++    const panel = E('div','prs-acp-panel'), lead = E('div','prs-acp-lead'), title = E('h3'), body = E('div','prs-acp-body'), chips = E('div','prs-acp-chips');
++    title.append(E('span',null,r.tn),E('span',null,r.n));
++    lead.append(prsTeamGlyph(r.team),E('span',null,'Presenting as'),title,E('small',null,open.length + ' of ' + acc.length + ' metrics open'));
++    open.forEach(a => { const chip = E('span'); chip.append(prsCheckSvg(),document.createTextNode(name(a))); chips.append(chip); });
++    body.append(E('h3',null,'Available to your profile'),chips);
++    const requestRow = E('div','prs-acp-held'), message = E('span'), action = E('button','prs-acp-request'); action.type = 'button';
++    message.append(prsLockSvg(),document.createTextNode(held.length ? held.map(name).join(', ') + ' ' + (held.length === 1 ? 'is' : 'are') + ' on request.' : 'Nothing is on request.'));
++    const a = held[0];
++    if (a) {
++      action.append(prsLockSvg(),document.createTextNode(a.st === 'pending' ? name(a) + ': requested' : 'Request ' + name(a)));
++      action.setAttribute('aria-label',a.st === 'pending' ? name(a) + ' access requested' : 'Request access to ' + name(a));
++      action.disabled = a.st === 'pending'; action.addEventListener('click',() => prsAsk(a.ex,action));
++    } else { action.textContent = 'All metrics open'; action.disabled = true; }
++    requestRow.append(message,action); body.append(requestRow); panel.append(lead,body);
++    const foot = E('footer','prs-acp-foot'), key = E('div','prs-acp-key');
++    [['open','Open'],['held','On request']].forEach(([cls,t]) => { const item = E('span'); item.append(E('i',cls),document.createTextNode(t)); key.append(item); });
++    foot.append(E('span',null,old.querySelector('p:last-child').textContent),key); root.append(head,panel,foot); old.replaceWith(root);
++    return section;
++  };
++})();
+--- /dev/null
++++ source-round5/r5_pm_scope.css
+@@ -0,0 +1,24 @@
++/* Approved local Step 1: Focus lens. Native scope buttons and details remain authoritative. */
++.prs .prs-scf .prs-wz-sh { max-width:1000px; }
++.prs .prs-scf .prs-wz-sh h2 { font-size:44px; line-height:1.05; letter-spacing:-.03em; color:#121317; }
++.prs .prs-scf .prs-wz-sh > p:last-child { max-width:960px; font-size:17px; line-height:1.5; color:#3C3F47; }
++.prs .prs-scf .prs-wz-sh > .prs-eb { font-size:12px; letter-spacing:.02em; text-transform:none; color:#596670; }
++.prs .prs-scf[data-scope=acct] .prs-wz-opts { grid-template-columns:1.8fr 1fr 1fr; }
++.prs .prs-scf[data-scope=multi] .prs-wz-opts { grid-template-columns:1fr 1.8fr 1fr; }
++.prs .prs-scf[data-scope=terr] .prs-wz-opts { grid-template-columns:1fr 1fr 1.8fr; }
++.prs .prs-scf .prs-wz-opts { margin-top:26px; }
++.prs .prs-scf .prs-wz-opt { padding:22px; border-width:1px; border-radius:20px; background:#FFFFFF; }
++.prs .prs-scf .prs-wz-opt.on { border-color:var(--prs-brand); background:#EDF5F9; }
++.prs .prs-scf .prs-wz-ov { height:170px; background:none; }
++.prs .prs-scf .prs-wz-opt.on .prs-wz-vz { width:310px; }
++.prs .prs-scf .prs-wz-opt > b { font-size:22px; }
++.prs .prs-scf .prs-wz-opt.on > b { font-size:30px; }
++.prs .prs-scf .prs-wz-os { font-size:14px; color:#3C3F47; }
++.prs .prs-scf .prs-wz-opt.on > .prs-wz-os { font-size:18px; }
++.prs .prs-scf .prs-wz-opt > small { font:400 12px var(--prs-sans); letter-spacing:0; color:#596670; }
++@media (max-width:640px) {
++  .prs .prs-scf .prs-wz-sh h2 { font-size:35px; }
++  .prs .prs-scf .prs-wz-opts { grid-template-columns:minmax(0,1fr) !important; }
++  .prs .prs-scf .prs-wz-opt > small { white-space:normal; }
++}
++@media (prefers-reduced-motion:reduce) { .prs-scf * { animation:none !important; transition:none !important; } }
+--- /dev/null
++++ source-round5/r5_pm_scope.js
+@@ -0,0 +1,9 @@
++/* Approved local Step 1: add Focus lens presentation, without replacing native scope behavior. */
++(() => {
++  const original = prsWzScope;
++  prsWzScope = function (...args) {
++    const node = original.apply(this,args);
++    node.classList.add('prs-scf'); node.dataset.scope = (PRS.scope || {}).kind || 'acct';
++    return node;
++  };
++})();
+--- /dev/null
++++ source-round5/r5_pm_depth.css
+@@ -0,0 +1,23 @@
++/* Approved local Step 2: Focus depth. Native brief/full semantics and controls remain intact. */
++.prs .prs-dpf.prs-wz-step[data-depth=brief] .prs-wz-opts { grid-template-columns:1.55fr 1fr; }
++.prs .prs-dpf.prs-wz-step[data-depth=full] .prs-wz-opts { grid-template-columns:1fr 1.55fr; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh { max-width:1000px; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh h2 { font-size:44px; line-height:1.05; color:#121317; letter-spacing:-.03em; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh > p:last-child { max-width:960px; font-size:17px; line-height:1.5; color:#3C3F47; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh > .prs-eb { font-size:12px; color:#596670; text-transform:none; letter-spacing:.02em; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on { border-color:var(--prs-brand); background:#EDF5F9; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp .prs-wz-ovd { background:none; height:244px; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-ovd { background:none; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp:not(.on) .prs-wz-fc { width:150px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 74px)) rotate(calc(var(--f) * 4deg)); }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:245px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 139px)) rotate(calc(var(--f) * 4deg)); }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on > b { font-size:30px; }
++.prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on > small b { font-size:28px; }
++@media (max-width:1000px) {
++  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:160px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 80px)) rotate(calc(var(--f) * 4deg)); }
++}
++@media (max-width:640px) {
++  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-opts { grid-template-columns:minmax(0,1fr) !important; }
++  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-sh h2 { font-size:35px; }
++  .prs .prs-dpf.prs-wz-step[data-depth] .prs-wz-dp.on .prs-wz-fc { width:150px; transform:translate(-50%,-50%) translateX(calc(var(--f) * 77px)) rotate(calc(var(--f) * 3deg)); }
++}
++@media (prefers-reduced-motion:reduce) { .prs-dpf * { animation:none !important; transition:none !important; } }
+--- /dev/null
++++ source-round5/r5_pm_depth.js
+@@ -0,0 +1,9 @@
++/* Approved local Step 2: Focus depth styling, with original depth builder and controls. */
++(() => {
++  const original = prsWzDepth;
++  prsWzDepth = function (...args) {
++    const node = original.apply(this,args);
++    node.classList.add('prs-dpf'); node.dataset.depth = PRS.depth || 'full';
++    return node;
++  };
++})();
+--- /dev/null
++++ source-round5/r5_pm_metrics.css
+@@ -0,0 +1,54 @@
++/* Approved local Step 3: Chapter folios. Native metric controls and values remain authoritative. */
++.prs .prs-wz-main:has(.prs-mtf.prs-wz-step) { padding:20px 40px 32px; }
++.prs-mtf { --mtf-ink:#121317; --mtf-copy:#3C3F47; --mtf-muted:#68645D; --mtf-blue:#006BA2; --mtf-wash:#EEF5F8; --mtf-line:#D3CCBF; display:grid; gap:20px; }
++.prs .prs-mtf .prs-wz-sh { display:grid; grid-template-columns:1fr 1fr; gap:0 48px; max-width:none; }
++.prs .prs-mtf .prs-wz-sh > .prs-eb { grid-column:1; font:400 10px var(--prs-mono); letter-spacing:.08em; color:var(--mtf-muted); }
++.prs .prs-mtf .prs-wz-sh h2 { grid-column:1; font:500 46px/1.04 var(--prs-sans); letter-spacing:-.035em; color:var(--mtf-ink); margin-top:8px; }
++.prs .prs-mtf .prs-wz-sh > p:last-child:not(.prs-eb) { grid-column:2; grid-row:1 / 3; align-self:center; max-width:650px; margin:0; color:var(--mtf-copy); font:400 15px/1.45 var(--prs-sans); }
++.prs .prs-mtf .prs-wz-open { margin:0; gap:8px; }
++.prs .prs-mtf .prs-wz-open > .prs-eb { font-size:10px; color:var(--mtf-muted); }
++.prs .prs-mtf .prs-wz-op { height:42px; border-radius:9px; padding:0 12px 0 9px; background:#FFFFFF; }
++.prs .prs-mtf .prs-wz-op.on { border-color:var(--prs-brand); background:#FFF5E9; }
++.prs .prs-mtf .prs-wz-op-f { background:transparent; }
++.prs .prs-mtf .prs-wz-op b { font-size:12px; color:var(--mtf-ink); }
++.prs .prs-mtf .prs-wz-op em { font-size:10px; color:var(--mtf-muted); }
++.prs .prs-mtf .prs-wz-cards { margin:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
++.prs .prs-mtf .prs-wz-ac { border:1px solid var(--mtf-line); border-radius:18px; padding:0 18px 16px; background:#FFFFFF; min-width:0; overflow:hidden; }
++.prs .prs-mtf .prs-wz-ac.on { border-color:var(--mtf-line); }
++.prs .prs-mtf .prs-wz-ac > header { position:relative; margin:0 -18px; padding:16px 18px 12px; gap:9px; border-bottom:1px solid var(--mtf-line); background:var(--mtf-wash); display:grid; grid-template-columns:1fr auto; }
++.prs .prs-mtf .prs-wz-ac > header > i { display:none; }
++.prs .prs-mtf .prs-wz-ac > header > b { grid-column:1 / 3; font:500 25px/1.12 var(--prs-sans); color:var(--mtf-ink); margin-top:6px; }
++.prs .prs-mtf .prs-mtf-area-icon { grid-column:1; grid-row:1; width:36px; height:36px; flex:none; color:var(--mtf-blue); stroke-width:1.6px; }
++.prs .prs-mtf .prs-wz-all { grid-column:2; grid-row:1; height:29px; padding:0 9px 0 6px; background:#FFFFFF; border-color:var(--mtf-line); color:var(--mtf-copy); font-size:12px; }
++.prs .prs-mtf .prs-wz-all.on { border-color:var(--prs-brand); }
++.prs .prs-mtf .prs-wz-ml { gap:0; margin-top:6px; }
++.prs .prs-mtf .prs-wz-m { min-height:76px; border:0; border-bottom:1px solid var(--prs-line); border-radius:0; grid-template-columns:18px minmax(0,1fr); gap:4px 10px; padding:9px 2px; background:transparent; }
++.prs .prs-mtf .prs-wz-m.on { border-bottom-color:var(--mtf-line); background:transparent; }
++.prs .prs-mtf .prs-wz-m b { font:500 14px/1.15 var(--prs-sans); color:var(--mtf-ink); }
++.prs .prs-mtf .prs-wz-m em { font:400 11px/1.3 var(--prs-sans); color:var(--mtf-muted); white-space:normal; }
++.prs .prs-mtf .prs-wz-m strong { grid-column:2; font:500 30px/1.06 var(--prs-sans); letter-spacing:-.02em; color:var(--mtf-ink); }
++.prs .prs-mtf .prs-wz-m-lk { border-bottom-style:dashed; }
++.prs .prs-mtf .prs-wz-m-lk b { color:var(--mtf-copy); }
++.prs .prs-mtf .prs-wz-m-lk em { overflow:visible; }
++.prs .prs-mtf .prs-wz-m-na { opacity:1; background:var(--prs-bg); }
++.prs .prs-mtf .prs-wz-tb { grid-column:2; justify-self:start; color:var(--mtf-blue); font:500 12px var(--prs-sans); text-decoration:none; padding:5px 0; }
++.prs .prs-mtf .prs-wz-ac > footer { margin-top:auto; padding-top:14px; font:400 9px/1.5 var(--prs-mono); letter-spacing:0; color:var(--mtf-muted); }
++.prs .prs-mtf .prs-wz-cb { width:18px; height:18px; border-radius:5px; }
++.prs .prs-mtf .prs-wq { animation:none !important; opacity:1 !important; transform:none !important; }
++.prs .prs-mtf .prs-wc-ic * { animation:none !important; stroke-dashoffset:0 !important; }
++.prs .prs-mtf button { box-shadow:none !important; transition:border-color 140ms ease, background 140ms ease; }
++@media (max-width:1100px) { .prs .prs-mtf .prs-wz-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
++@media (max-width:800px) {
++  .prs .prs-wz-main:has(.prs-mtf.prs-wz-step) { padding:20px 16px 32px; }
++  .prs .prs-mtf .prs-wz-sh h2 { font-size:40px; }
++}
++@media (max-width:600px) {
++  .prs .prs-mtf .prs-wz-sh { display:block; }
++  .prs .prs-mtf .prs-wz-sh > p:last-child:not(.prs-eb) { margin-top:14px; font-size:14px; }
++  .prs .prs-mtf .prs-wz-sh h2 { font-size:38px; }
++  .prs .prs-mtf .prs-wz-open { justify-content:start; }
++  .prs .prs-mtf .prs-wz-open > .prs-eb { width:100%; }
++  .prs .prs-mtf .prs-wz-op { flex:1 1 145px; min-width:0; }
++  .prs .prs-mtf .prs-wz-cards { grid-template-columns:minmax(0,1fr); }
++}
++@media (prefers-reduced-motion:reduce) { .prs-mtf *, .prs-mtf *::before, .prs-mtf *::after { animation:none !important; transition:none !important; } }
+--- /dev/null
++++ source-round5/r5_pm_metrics.js
+@@ -0,0 +1,32 @@
++/* Approved local Step 3: Chapter folios. Keep native heading, opening, rows and handlers. */
++(() => {
++  const original = prsWzContent;
++  prsWzContent = function (...args) {
++    const node = original.apply(this,args); node.classList.add('prs-mtf');
++    const board = node.querySelector('.prs-wz-cards'); if (!board) return node;
++    const areas = prsAreas();
++    [...board.children].forEach((card,i) => {
++      const C = areas[i]; if (!C) return;
++      card.dataset.mtfArea = C.k; card.setAttribute('role','group'); card.setAttribute('aria-label',C.n);
++      const h = card.querySelector(':scope > header'); if (h) h.prepend(prsWcIcon(C.k,'prs-mtf-area-icon'));
++      card.querySelectorAll('.prs-wz-m').forEach((row,j) => { if (C.ids[j]) row.dataset.mtfMetric = C.ids[j]; });
++    });
++    return node;
++  };
++  const render = prsFlowRender;
++  const activePage = () => [...(document.getElementById('prs-wz-main')?.children || [])].find(e => !e.classList.contains('prs-wz-out'));
++  prsFlowRender = function (...args) {
++    const f = document.activeElement, metric = f?.closest('[data-mtf-metric]')?.dataset.mtfMetric,
++      all = f?.closest('.prs-wz-all')?.closest('[data-mtf-area]')?.dataset.mtfArea,
++      extra = f?.closest('.prs-wz-op:not(.prs-wz-op-f)')?.querySelector('b')?.textContent;
++    const result = render.apply(this,args);
++    if (args[0] && PRS.step === 'content' && document.activeElement === document.body) {
++      const pg = activePage(); let target = metric ? pg?.querySelector('[data-mtf-metric="' + metric + '"]') :
++        all ? pg?.querySelector('[data-mtf-area="' + all + '"] .prs-wz-all') :
++        extra ? [...(pg?.querySelectorAll('button.prs-wz-op') || [])].find(b => b.querySelector('b')?.textContent === extra) : null;
++      if (target && target.tagName !== 'BUTTON') target = target.querySelector('button');
++      if (target) target.focus({ preventScroll:true });
++    }
++    return result;
++  };
++})();
+--- /dev/null
++++ source-round5/r5_pm_morph.css
+@@ -0,0 +1,10 @@
++/* B-18 · only the shared marks move; surrounding copy quietly changes state. */
++#prs-canvas .prsm-rest { opacity: 1; transition: none; }
++#prs-canvas .prsm-rest *, #prs-canvas .prsm-landed * { animation: none !important; }
++#prs-canvas .prsm-rest .prs-r, #prs-canvas .prsm-landed .prs-r { opacity: 1; transform: none; filter: none; }
++#prs-canvas .prsm-rest .prs-field rect, #prs-canvas .prsm-landed .prs-field rect { opacity: 1; transform: none; }
++.prsm-layer { position: absolute; inset: 0; width: 1920px; height: 1080px; z-index: 3; pointer-events: none; overflow: hidden; }
++.prsm-mark { transform-box: view-box; transform-origin: 0 0; }
++@media (prefers-reduced-motion: reduce) {
++  .prsm-layer { display: none; }
++}
+--- /dev/null
++++ source-round5/r5_pm_morph.js
+@@ -0,0 +1,120 @@
++/* B-18 · estate -> evidence. The same SVG rects travel, then resolve into status.
++   Original fleet record index is identity; fleet.order is its stable status sort.
++   A shared 1040ms timeline is reversible in flight. No slide content is changed. */
++let prsMorphJob = null;
++function prsMorphFinish() {
++  if (prsMorphJob) prsMorphJob.finish();
++}
++function prsMorphTake(id) {
++  if (!prsMorphJob || !prsMorphJob.ids.includes(id)) return null;
++  if (prsMorphJob.canvas !== document.getElementById('prs-canvas')) { prsMorphFinish(); return null; }
++  return prsMorphJob.retarget(id);
++}
++function prsMorphField(slide) {
++  const f = PRS.M && PRS.M.fleet, id = slide.dataset.ex;
++  if (!f || PRS.M.port || !['cover', 'fleet'].includes(id) || !Array.isArray(f.seq) || !Array.isArray(f.order)) return null;
++  const svg = slide.querySelector(id === 'cover' ? '.prs-cv-field .prs-field' : '.prs-fld .prs-field');
++  if (!svg || f.seq.length !== f.n || f.order.length !== f.n || !f.n) return null;
++  const rects = [...svg.querySelectorAll('rect')].sort((a, b) => a.y.baseVal.value - b.y.baseVal.value || a.x.baseVal.value - b.x.baseVal.value);
++  if (rects.length !== f.n) return null;
++  const queues = new Map();
++  f.seq.forEach((k, i) => { if (!queues.has(k)) queues.set(k, []); queues.get(k).push(i); });
++  const offsets = new Map(), keys = id === 'cover' ? f.seq.map((k, i) => i) : f.order.map(k => {
++    const q = queues.get(k), at = offsets.get(k) || 0;
++    offsets.set(k, at + 1); return q && q[at];
++  });
++  if (keys.some(k => !Number.isInteger(k)) || new Set(keys).size !== f.n) return null;
++  return { svg, rects, keys };
++}
++function prsMorphGeometry(field, canvas) {
++  const box = canvas.getBoundingClientRect(), scale = box.width / 1920, matrix = field.svg.getScreenCTM();
++  if (!matrix || !(scale > 0)) return null;
++  const wrap = field.svg.parentElement, masked = getComputedStyle(wrap).maskImage !== 'none', wb = wrap.getBoundingClientRect();
++  return field.rects.map(r => {
++    const x = r.x.baseVal.value, y = r.y.baseVal.value, w = r.width.baseVal.value, h = r.height.baseVal.value;
++    const p = new DOMPoint(x, y).matrixTransform(matrix), q = new DOMPoint(x + w, y + h).matrixTransform(matrix);
++    const g = { x: (p.x - box.left) / scale, y: (p.y - box.top) / scale, w: (q.x - p.x) / scale, h: (q.y - p.y) / scale,
++      fill: r.getAttribute('fill'), alpha: masked ? Math.max(0, Math.min(1, (p.x + (q.x - p.x) / 2 - wb.left) / (wb.width * .36))) : 1 };
++    return Object.values(g).every(v => typeof v !== 'number' || Number.isFinite(v)) && g.w > 0 && g.h > 0 && g.fill ? g : null;
++  });
++}
++function prsMorphBounds(marks) {
++  const x = Math.min(...marks.map(g => g.x)), y = Math.min(...marks.map(g => g.y));
++  return { x, y, w: Math.max(...marks.map(g => g.x + g.w)) - x, h: Math.max(...marks.map(g => g.y + g.h)) - y };
++}
++function prsMorphShow(canvas, old, node) {
++  if (prsReduced()) {
++    old.forEach(s => s.remove()); canvas.append(node); node.classList.add('prs-enter', 'prs-still'); prsCounts(node); return true;
++  }
++  const source = old.find(s => !s.classList.contains('prs-leave'));
++  if (!source || !((source.dataset.ex === 'cover' && node.dataset.ex === 'fleet') || (source.dataset.ex === 'fleet' && node.dataset.ex === 'cover'))) return false;
++  const a = prsMorphField(source), b = prsMorphField(node);
++  if (!a || !b || a.keys.length !== b.keys.length) return false;
++  source.classList.remove('prs-hling', 'prs-still'); source.classList.add('prsm-rest'); node.classList.add('prsm-rest'); canvas.append(node);
++  const ag = prsMorphGeometry(a, canvas), bg = prsMorphGeometry(b, canvas);
++  if (!ag || !bg || ag.some(g => !g) || bg.some(g => !g)) {
++    source.classList.remove('prsm-rest'); node.classList.remove('prsm-rest'); node.remove(); return false;
++  }
++  const forward = source.dataset.ex === 'cover', cover = forward ? ag : bg, fleet = forward ? bg : ag;
++  const cb = prsMorphBounds(cover), fb = prsMorphBounds(fleet), dockScale = Math.min(fb.w / cb.w, fb.h / cb.h);
++  const targets = new Map(b.keys.map((k, i) => [k, i]));
++  const layer = prsSvg('svg', { class: 'prsm-layer', viewBox: '0 0 1920 1080', width: 1920, height: 1080, 'aria-hidden': 'true' });
++  const records = [], animations = [], duration = 1040, ease = 'cubic-bezier(.65,0,.35,1)';
++  const frame = (g, offset) => ({ transform: `translate(${g.x}px, ${g.y}px) scale(${g.w}, ${g.h})`, fill: g.fill, opacity: g.alpha, offset, easing: ease });
++  const reverseFrames = frames => [...frames].reverse().map(f => ({ ...f, offset: 1 - f.offset }));
++  old.filter(s => s !== source).forEach(s => s.remove());
++  source.classList.add('prs-leave'); source.setAttribute('aria-hidden', 'true'); node.classList.add('prs-enter');
++  a.rects.forEach((r, i) => {
++    const j = targets.get(a.keys[i]), target = b.rects[j], cg = forward ? ag[i] : bg[j], fg = forward ? bg[j] : ag[i];
++    // First a rigid, uniformly scaled field; only then a bounded, top-to-bottom weave.
++    const dock = { ...cg, x: fb.x + (cg.x - cb.x) * dockScale, y: fb.y + (fb.h - cb.h * dockScale) / 2 + (cg.y - cb.y) * dockScale,
++      w: cg.w * dockScale, h: cg.h * dockScale, alpha: 1 };
++    const row = cb.h > cg.h ? (cg.y - cb.y) / (cb.h - cg.h) : 0, start = .44 + row * .08;
++    const track = [frame(cg, 0), frame(dock, .40), frame(dock, start), frame(fg, start + .36), frame(fg, 1)];
++    const attrs = el => [...el.attributes].map(v => [v.name, v.value]);
++    const anchor = document.createComment('shared fleet mark'); r.before(anchor);
++    records.push({ r, target, anchor, fromAttrs: attrs(r), toAttrs: attrs(target) });
++    [...r.attributes].forEach(v => r.removeAttribute(v.name));
++    r.setAttribute('class', 'prsm-mark'); r.setAttribute('x', '0'); r.setAttribute('y', '0');
++    r.setAttribute('width', '1'); r.setAttribute('height', '1'); r.setAttribute('rx', '.24'); r.setAttribute('fill', fg.fill);
++    target.style.visibility = 'hidden'; layer.append(r);
++    animations.push(r.animate(forward ? track : reverseFrames(track), { duration, fill: 'both' }));
++  });
++  canvas.append(layer);
++  // The copy shares the mark clock, so reversing the marks also reverses the scene.
++  const coverCopy = [{ opacity: 1, offset: 0 }, { opacity: 0, offset: .16 }, { opacity: 0, offset: 1 }];
++  const fleetCopy = [{ opacity: 0, offset: 0 }, { opacity: 0, offset: .43 }, { opacity: 1, offset: .66 }, { opacity: 1, offset: 1 }];
++  const copy = (el, frames) => animations.push(el.animate(frames, { duration, fill: 'both', easing: 'linear' }));
++  copy(source, forward ? coverCopy : reverseFrames(fleetCopy)); copy(node, forward ? fleetCopy : reverseFrames(coverCopy));
++  let finished = false, goal = node.dataset.ex;
++  const restore = (r, attrs) => { [...r.attributes].forEach(v => r.removeAttribute(v.name)); attrs.forEach(([k, v]) => r.setAttribute(k, v)); };
++  const master = animations[0];
++  const job = { ids: [source.dataset.ex, node.dataset.ex], duration, canvas,
++    retarget(id) {
++      goal = id;
++      const returning = goal === source.dataset.ex, time = Math.max(0, Math.min(duration, master.currentTime || 0));
++      if (prsReduced() || (returning ? time === 0 : time === duration)) { job.finish(); return returning ? source : node; }
++      [source, node].forEach(el => { el.classList.toggle('prs-leave', el.dataset.ex !== goal); if (el.dataset.ex === goal) el.removeAttribute('aria-hidden'); else el.setAttribute('aria-hidden', 'true'); });
++      animations.forEach(anim => { anim.pause(); anim.currentTime = time; anim.updatePlaybackRate(returning ? -1 : 1); anim.play(); });
++      return returning ? source : node;
++    },
++    finish() {
++      if (finished) return; finished = true; master.onfinish = null;
++      animations.forEach(anim => anim.cancel());
++      const returning = goal === source.dataset.ex, landed = returning ? source : node;
++      records.forEach(({ r, target, anchor, fromAttrs, toAttrs }) => {
++        restore(r, returning ? fromAttrs : toAttrs);
++        if (returning) anchor.replaceWith(r); else target.replaceWith(r);
++      });
++      (returning ? node : source).remove(); layer.remove(); landed.classList.remove('prsm-rest', 'prs-leave'); landed.classList.add('prs-enter', 'prsm-landed'); landed.removeAttribute('aria-hidden');
++      if (prsMorphJob === job) prsMorphJob = null;
++      if (landed.isConnected && PRS.alr && PRS.alr.on && typeof prsAlrPlace === 'function') prsAlrPlace();
++    }
++  };
++  prsMorphJob = job;
++  const clock = document.timeline.currentTime;
++  if (clock != null) animations.forEach(anim => { anim.startTime = clock; });
++  master.onfinish = () => job.finish();
++  // Facts keep their final values. No count-up or entrance replay competes with the story.
++  return true;
++}
+--- /dev/null
++++ source-round5/r5_pm_slides.css
+@@ -0,0 +1,392 @@
++/* Approved six-zone Editorial scaffold over native scope/depth outputs. Setup remains untouched. */
++.unfx-slide {
++  --unfx-paper:#FFFFFF; --unfx-desk:#F6F4F1; --unfx-ink:#2D2A27;
++  --unfx-muted:#68645D; --unfx-rule:#E7E2D9; --unfx-blue:#006BA2;
++  background:var(--unfx-paper); color:var(--unfx-ink); opacity:1; transition:none;
++}
++.unfx-slide .prs-r,.unfx-slide .prs-bp,.unfx-slide .prs-field rect {
++  animation:none !important; opacity:1; transform:none; filter:none; clip-path:none;
++}
++.unfx-slide .prs-hd { left:112px; right:112px; top:42px; height:50px; }
++.unfx-slide .prs-hd-l { display:flex; align-items:center; gap:16px; }
++.unfx-icon { width:28px; height:28px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; flex:none; }
++.unfx-slide .prs-hd-l > .unfx-icon { color:var(--unfx-blue); }
++.unfx-slide .prs-tick { display:none; }
++.unfx-slide .prs-eb { font-size:17px; letter-spacing:.045em; }
++.unfx-slide .prs-hd-r { font-size:15px; letter-spacing:.025em; }
++/* All six zones share these exact positions, extents and text scales. */
++.unfx-zone { position:absolute; left:112px; width:1696px; }
++.unfx-title { top:132px; height:62px; font:500 52px/1.1 var(--prs-sans); letter-spacing:-.03em; }
++.unfx-slide .unfx-subtitle { top:211px; height:80px; width:1696px; }
++.unfx-slide .unfx-subtitle h1 { font:400 26px/1.25 var(--prs-sans) !important; letter-spacing:-.012em; text-wrap:nowrap; }
++.unfx-slide .unfx-subtitle .prs-fig { font-weight:500; }
++.unfx-slide .unfx-subtitle p { font:400 22px/1.3 var(--prs-sans); margin-top:12px; max-width:none; color:var(--unfx-muted); }
++.unfx-primary { top:304px; height:204px; }
++.unfx-total { display:block; font:500 136px/1.25 var(--prs-sans); font-style:normal; letter-spacing:-.065em; color:var(--unfx-ink); font-variant-numeric:proportional-nums; }
++.unfx-basis { display:block; font:400 18px/1.2 var(--prs-sans); letter-spacing:.01em; color:var(--unfx-muted); margin-top:12px; }
++.unfx-slide .unfx-support { top:528px; height:126px; right:auto; bottom:auto; width:1696px; }
++.unfx-slide .prs-facts { display:grid; grid-template-columns:repeat(var(--unfx-facts,4),minmax(0,1fr)); gap:32px; }
++.unfx-slide .prs-fact dd { white-space:normal; }
++.unfx-wl .prs-fact:nth-child(3) dd { font-size:32px; }
++.unfx-slide .prs-fact small { overflow-wrap:normal; }
++.unfx-slide .prs-fact { padding:16px 0 0; border-top:1px solid var(--unfx-rule); }
++.unfx-slide .prs-fact dt { font:400 12.5px/1.2 var(--prs-mono); letter-spacing:.035em; white-space:nowrap; }
++.unfx-slide .prs-fact dd { margin-top:10px; font:500 36px/1.05 var(--prs-sans); letter-spacing:-.03em; white-space:nowrap; overflow-wrap:normal; }
++.unfx-slide .prs-fact small { font:400 17.5px/1.25 var(--prs-sans); margin-top:8px; color:var(--unfx-muted); }
++.unfx-slide .unfx-evidence { top:682px; height:318px; width:1696px; }
++.unfx-slide .unfx-evidence .prs-ev-in { position:relative; display:block; height:318px; width:1696px; }
++.unfx-slide .unfx-evidence .prs-ev-in > * { position:relative; }
++.unfx-slide .unfx-evidence .prs-ev-in > .unfx-book-bands,.unfx-slide .unfx-evidence .prs-ev-in > .unfx-book-register,.unfx-slide .unfx-evidence .prs-ev-in > .unfx-pipe-cuts,.unfx-slide .unfx-evidence .prs-ev-in > .unfx-ledger,.unfx-slide .unfx-evidence .prs-ev-in > .unfx-fleet-plate { position:absolute; }
++.unfx-cap { font:400 14px/1.35 var(--prs-mono); letter-spacing:.035em; text-transform:uppercase; color:var(--unfx-muted); }
++.unfx-slide .unfx-footer { top:1020px; bottom:auto; height:40px; right:auto; width:1696px; padding:0; border:0; display:grid; grid-template-columns:168px minmax(0,1fr) 340px; gap:24px; align-items:center; font-size:14px; letter-spacing:0; color:var(--unfx-muted); }
++.unfx-slide .prs-ft-src { font:400 14px/1.25 var(--prs-sans); overflow:visible !important; text-overflow:clip !important; white-space:normal !important; }
++.unfx-qualification { display:block; font:400 11px/1.25 var(--prs-mono); margin-top:3px; }
++.unfx-footer-meta { display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
++.unfx-slide .prs-ft-pg { font:400 13px/1.2 var(--prs-mono); white-space:nowrap; }
++.unfx-slide .prs-tag { font:400 11px/1.2 var(--prs-mono); border:0; padding:0; margin:0; color:var(--unfx-muted); background:transparent; }
++/* Bookings: native period bands on their shared scale, native product-line register. */
++.unfx-book-bands { left:0; top:0; width:1080px; height:318px; }
++.unfx-book-bands > .unfx-cap { margin-bottom:22px; }
++.unfx-book-bands .prs-row { position:absolute; width:1080px; gap:12px; }
++.unfx-book-bands .prs-row:first-of-type { top:42px; }
++.unfx-book-bands .prs-row:last-of-type { top:206px; }
++.unfx-slide .unfx-book-bands .prs-row-k { font-size:15px; letter-spacing:.025em; }
++.unfx-slide .unfx-book-bands .prs-row-k em { font:500 24px/1 var(--prs-sans); letter-spacing:-.025em; }
++.unfx-book-bands .prs-band { height:93px; gap:3px; }
++.unfx-book-bands .prs-row:last-of-type .prs-band { height:68px; }
++.unfx-book-bands .prs-bp { padding:10px 12px; border-radius:3px; }
++.unfx-book-bands .prs-bp b { font-size:25px; }
++.unfx-book-bands .prs-bp i { font-size:14px; }
++.unfx-book-bands .prs-bp em { font-size:12px; }
++.unfx-book-bands .prs-row:last-of-type .prs-bp { padding:8px 10px; }
++.unfx-book-bands .prs-row:last-of-type .prs-bp b { font-size:22px; }
++.unfx-book-bands .prs-row:last-of-type .prs-bp i { font-size:12px; }
++.unfx-book-bands .prs-row:last-of-type .prs-bp em { font-size:11px; }
++.unfx-book-register { left:1144px; top:0; width:552px; height:318px; }
++.unfx-register-context { margin-top:7px; font:400 16px/1.25 var(--prs-sans); color:var(--unfx-muted); }
++.unfx-slide .unfx-product-key { display:flex; flex-direction:column; flex-wrap:nowrap; gap:0; margin-top:15px; }
++.unfx-slide .unfx-product-key li { display:grid; grid-template-columns:12px minmax(0,1fr) auto; gap:12px; padding:12px 0; border-top:1px solid var(--unfx-rule); }
++.unfx-slide .unfx-product-key li > i { width:10px; height:10px; border-radius:2px; }
++.unfx-slide .unfx-product-key li > span { font:400 20px/1.05 var(--prs-sans); color:var(--unfx-ink); }
++.unfx-slide .unfx-product-key li > b { grid-column:3; grid-row:1; font:400 16px/1.2 var(--prs-mono); letter-spacing:-.025em; }
++/* Pipeline: three native views of one pipeline, alongside its original largest-three ledger. */
++.unfx-pipe-cuts { left:0; top:0; width:720px; height:318px; }
++.unfx-slide .unfx-cut { position:absolute; width:720px; height:100px; gap:0; }
++.unfx-cut-0 { top:0; }.unfx-cut-1 { top:108px; }.unfx-cut-2 { top:216px; }
++.unfx-slide .unfx-cut .prs-row-k { font:400 14px/1.25 var(--prs-mono); letter-spacing:.035em; }
++.unfx-cut-labels { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:8px; }
++.unfx-cut-label { display:grid; grid-template-columns:10px minmax(0,1fr); gap:4px 10px; align-items:center; }
++.unfx-swatch { width:10px; height:10px; border-radius:2px; }
++.unfx-cut-label b { font:500 29px/1 var(--prs-sans); color:var(--unfx-ink); letter-spacing:-.035em; }
++.unfx-cut-label i { grid-column:2; font:400 16.5px/1.2 var(--prs-sans); font-style:normal; color:var(--unfx-muted); }
++.unfx-slide .unfx-cut .prs-band { margin-top:8px; height:13px; gap:3px; }
++.unfx-slide .unfx-cut .prs-bp { padding:0; border-radius:3px; }
++.unfx-ledger { left:784px; top:0; width:912px; height:318px; }
++.unfx-slide .unfx-ledger .prs-cap { font:400 14px/1.35 var(--prs-mono); margin-bottom:22px; letter-spacing:.035em; }
++.unfx-slide .unfx-ledger .prs-led-r { grid-template-columns:minmax(0,1fr) 74px 130px 74px 116px 12px; padding:17px 0; gap:12px; font:400 20px/1.18 var(--prs-sans); }
++.unfx-slide .unfx-ledger .prs-led-r b { overflow:visible; white-space:normal; text-overflow:clip; }
++.unfx-slide .unfx-ledger .prs-led-r b i { display:block; margin:5px 0 0; font-size:11px; letter-spacing:.055em; }
++.unfx-slide .unfx-ledger .prs-led-r em { font-size:24px; }
++.unfx-slide .unfx-ledger .prs-led-r > span:last-of-type { font-size:13px; }
++.unfx-ledger .prs-pips { gap:3px; }
++/* Fleet: each of the same 1,780 actual native nodes, in three labelled support-status groups. */
++.unfx-fleet-plate { left:0; top:0; width:1696px; height:318px; }
++.unfx-slide .unfx-fleet-plate .prs-fld { position:absolute; left:0; top:66px; width:1696px; height:244px; }
++.unfx-slide .unfx-fleet-plate .prs-field { width:1696px; height:244px; max-width:none; }
++.unfx-slide .unfx-status-key { position:absolute; inset:0; display:block; pointer-events:none; }
++.unfx-slide .unfx-status-key li { position:absolute; top:0; display:grid; grid-template-columns:12px minmax(0,1fr) 20px; gap:7px 10px; align-items:center; pointer-events:auto; }
++.unfx-status-key li[data-hl=ok] { left:0; width:870px; }
++.unfx-status-key li[data-hl=eol] { left:956px; width:374px; }
++.unfx-status-key li[data-hl=lapsed] { left:1430px; width:266px; }
++.unfx-slide .unfx-status-key li > i { width:10px; height:10px; border-radius:2px; }
++.unfx-slide .unfx-status-key li > span { font:400 18px/1.2 var(--prs-sans); color:var(--unfx-ink); }
++.unfx-slide .unfx-status-key li > b { grid-column:2 / 4; font:500 31px/1.05 var(--prs-sans); letter-spacing:-.035em; }
++.unfx-slide .unfx-status-key li .unfx-icon { grid-column:3; grid-row:1; width:20px; height:20px; color:var(--unfx-muted); }
++/* Native focus and fixed reading order; no mark motion during discussion. */
++.unfx-slide :focus-visible { outline:2px solid var(--prs-brand); outline-offset:5px; }
++.unfx-slide.prs-hling [data-unfx-label] { opacity:.16; }
++.unfx-slide.prs-hling [data-unfx-label].prs-on { opacity:1; }
++.unfx-slide.prs-hling [data-g] { opacity:.16; }
++.unfx-slide.prs-hling [data-g].prs-on { opacity:1; }
++.unfx-slide.prs-leave { opacity:0; }
++.unfx-slide.prs-still *,.prs-quiet .unfx-slide * { animation:none !important; transition:none !important; }
++@media(prefers-reduced-motion:reduce) { .unfx-slide *,.unfx-nav * { animation:none !important; transition:none !important; } }
++@media(forced-colors:active) { .unfx-slide .prs-field rect { stroke:CanvasText; stroke-width:.7; } .unfx-slide .prs-field g[data-g=lapsed] rect { stroke-width:1.6; } }
++/* Production retains the native HUD/rail, outside the fitted audience frame. No pilot navigator. */
++.unfx-stage .prs-canvas { transition:none; }
++.unfx-stage .prs-stage > .prs-hud { bottom:12px; max-width:calc(100% - 24px); }
++@media(max-width:599px) { .unfx-stage .prs-stage > .prs-hud { bottom:10px; flex-wrap:wrap; width:calc(100% - 24px); border-radius:16px; justify-content:center; } }
++/* Extra native evidence types. Preserve every node/scale; only their containers are sized/repacked. */
++.unfx-slide .unfx-native-evidence { display:flex !important; flex-direction:column; justify-content:flex-start; gap:18px; }
++.unfx-slide .unfx-native-evidence .prs-row-k { letter-spacing:.035em; font-size:14px; }
++.unfx-slide .unfx-native-evidence .prs-band { height:90px; gap:3px; }
++.unfx-slide .unfx-native-evidence .prs-bp { padding:10px 12px; border-radius:3px; }
++.unfx-slide .unfx-native-evidence .prs-bp b { font-size:26px; }
++.unfx-slide .unfx-native-evidence .prs-bp i { font-size:15px; }
++.unfx-rn .unfx-native-evidence { display:grid !important; grid-template-columns:1080px 552px; gap:64px; }
++.unfx-renewal-bands { display:flex; flex-direction:column; gap:22px; }
++.unfx-rn .prs-qs { grid-template-columns:1fr 1fr; gap:16px; align-content:start; }
++.unfx-rn .prs-q { min-height:135px; border-radius:3px; background:transparent; padding:14px 16px; }
++.unfx-rn .prs-q b { font-size:36px; }
++.unfx-rn .prs-q span { font-size:13px; letter-spacing:.035em; }
++.unfx-pr .unfx-native-evidence { gap:24px; }
++.unfx-slide .unfx-native-evidence .prs-trow { grid-template-columns:320px 1080px minmax(0,1fr); gap:32px; }
++.unfx-slide .unfx-native-evidence .prs-trow > b { font-size:36px; }
++.unfx-pr .prs-trow { height:62px; }
++.unfx-wl .prs-wl { display:grid; width:1696px; }
++.unfx-wl .unfx-wl-two { grid-template-columns:1fr 1fr; grid-template-rows:repeat(var(--unfx-rows),60px); grid-auto-flow:column; gap:0 64px; }
++.unfx-wl .prs-wl-r { height:auto; min-height:60px; grid-template-columns:14px minmax(0,1fr) 178px 100px 86px; gap:14px; padding:8px 0; }
++.unfx-wl .prs-wl-n b,.unfx-wl .prs-wl-w { font-size:18px; white-space:normal; overflow:visible; }
++.unfx-wl .prs-wl-n em { font-size:14px; white-space:normal; overflow:visible; }
++.unfx-wl .prs-wl-d { font-size:13px; }
++.unfx-wl .prs-wl-v { font-size:22px; }
++.unfx-lc .unfx-native-evidence > .prs-ev-row { height:242px; }
++.unfx-lc .unfx-native-evidence .prs-fld { width:1696px; }
++.unfx-lc .unfx-native-evidence .prs-field { height:242px; width:auto; max-width:100%; }
++.unfx-lc .prs-key { justify-content:space-between; }
++/* Reliability: native field attributes, nodes, labels and owned-fleet band untouched. */
++.unfx-rel .unfx-native-evidence { display:grid !important; grid-template-columns:900px 732px; grid-template-rows:218px 82px; gap:18px 64px; }
++.unfx-rel .unfx-native-evidence > .prs-fld,.unfx-rel .unfx-native-evidence > .prs-ev-row { grid-column:1; grid-row:1; }
++.unfx-rel .unfx-native-evidence .prs-fld { width:900px; }
++.unfx-rel .unfx-native-evidence .prs-field { height:218px; width:auto; max-width:100%; }
++.unfx-rel .unfx-native-evidence > .prs-r:has(> .prs-key) { grid-column:2; grid-row:1; }
++.unfx-rel .unfx-native-evidence .prs-key { flex-direction:column; gap:20px; }
++.unfx-rel .unfx-native-evidence .prs-key li { font-size:20px; }
++.unfx-rel .unfx-native-evidence > .prs-row { grid-column:1 / 3; grid-row:2; gap:8px; }
++.unfx-rel .unfx-native-evidence > .prs-row .prs-band { height:52px; }
++.unfx-rel .unfx-native-evidence > .prs-row .prs-bp { padding:7px 12px; }
++.unfx-rel .prs-fact small { margin-top:4px; }
++.unfx-rel .unfx-native-evidence > .prs-row .prs-bp { padding:6px 12px; }
++.unfx-rel .unfx-native-evidence > .prs-row .prs-bp b { font-size:20px; }
++.unfx-rel .unfx-native-evidence > .prs-row .prs-bp i { font-size:14px; }
++.unfx-cp .unfx-native-evidence { gap:52px; }
++.unfx-cp .prs-row .prs-band { height:112px; }
++.unfx-svc .unfx-native-evidence { gap:12px; }
++.unfx-svc .prs-escs.unfx-esc-two,.unfx-esc-axes { display:grid; grid-template-columns:1fr 1fr; gap:64px; }
++.unfx-svc .prs-esc,.unfx-svc .prs-esc-ax { grid-template-columns:92px 294px minmax(0,1fr); gap:12px; }
++.unfx-svc .prs-esc { height:36px; }
++.unfx-svc .prs-esc-s { white-space:normal; overflow:visible; font-size:16px; line-height:1.12; }
++.unfx-svc .prs-pill { padding:4px 6px; font-size:10px; letter-spacing:.035em; }
++.unfx-svc .prs-esc-t,.unfx-svc .prs-esc-a { margin-right:34px; }
++.unfx-svc .prs-esc-t b { font-size:12px; transform:translate(10px,-50%); }
++.unfx-svc .prs-esc-t b.prs-l { transform:translate(calc(-100% - 10px),-50%); }
++.unfx-svc .prs-cap { letter-spacing:.035em; }
++/* Narrative/multimetric pages: same frame/type family, without a meaningless six-zone KPI. */
++.unfx-family .unfx-family-claim { top:211px; width:1696px; }
++.unfx-family .unfx-family-claim h1 { font:400 26px/1.25 var(--prs-sans) !important; letter-spacing:-.012em; }
++.unfx-family .unfx-family-claim p { margin-top:12px; max-width:none; font:400 22px/1.3 var(--prs-sans); }
++.unfx-family .unfx-family-support { left:112px; right:auto; top:330px; bottom:auto; width:1696px; height:150px; }
++.unfx-family .prs-ev { top:516px; width:1696px; height:480px; }
++.unfx-since .prs-ev-in { flex-direction:row; gap:64px; align-items:center; }
++.unfx-since .prs-ev-in > .prs-key { flex:none; width:300px; flex-direction:column; }
++.unfx-since .prs-days { width:1075px; height:480px; }
++.unfx-health .prs-h-grid { grid-template-columns:760px minmax(0,1fr); gap:64px; }
++.unfx-health .prs-h-l { gap:16px; }
++.unfx-health .prs-h-hero b { font-size:104px; line-height:1; }
++.unfx-health .prs-h-l .prs-svg { max-height:230px; width:560px; }
++.unfx-health .prs-dim { padding-bottom:12px; }
++.unfx-health .prs-dim > :nth-child(1) { font-size:24px; }
++.unfx-close .prs-thin-r span { font-size:24px; }
++.unfx-close .prs-fact dd { font-size:32px; }
++.unfx-ov .prs-co-body { top:352px; bottom:272px; grid-template-columns:minmax(0,1fr) 520px; }
++.unfx-ov .prs-co-t b { font-size:36px; white-space:normal; overflow:visible; display:block; -webkit-line-clamp:unset; }
++.unfx-ov .prs-co-t small,.unfx-ov .prs-co-u b,.unfx-ov .prs-co-u small { display:block; overflow:visible; -webkit-line-clamp:unset; }
++.unfx-ov .prs-co-t { padding-right:20px; }
++.unfx-ov .prs-co-tx b { font-size:28px; }
++.unfx-ov .prs-co-us { bottom:108px; padding-top:18px; }
++.unfx-family .prs-ar { top:132px; bottom:112px; display:block; }
++.unfx-family .prs-ar-l { position:absolute; inset:0; }
++.unfx-family .prs-ar-eb { position:absolute; top:72px; left:0; font-size:15px; letter-spacing:.035em; }
++.unfx-family .prs-ar-t { margin:0 !important; font:500 52px/1.1 var(--prs-sans) !important; letter-spacing:-.03em; }
++.unfx-family .prs-ar-c { position:absolute; top:116px; left:0; width:1696px; margin:0 !important; font:400 26px/1.25 var(--prs-sans); }
++.unfx-family .prs-ar-ix { position:absolute; left:0; top:278px; width:340px; margin:0 !important; }
++.unfx-family .prs-ar-ix li { flex-wrap:wrap; gap:6px; font-size:20px; }
++.unfx-family .prs-ar-r { position:absolute; left:410px; right:0; top:230px; bottom:0; }
++.unfx-family .prs-ar-row { grid-template-columns:290px minmax(0,1fr); gap:40px; padding:22px 0; }
++.unfx-family .prs-ar-n4 .prs-ar-row { padding:14px 0; }
++.unfx-family .prs-ar-fig { font-size:80px !important; }
++.unfx-family .prs-ar-n4 .prs-ar-fig { font-size:64px !important; }
++.unfx-family .prs-ar-cap { font-size:19px; }
++.unfx-family .prs-ar-ch { white-space:normal; border-radius:3px; }
++.unfx-cover .prs-cv2-brand { top:42px; height:50px; }
++.unfx-cover .prs-cv2-brand .prs-mk2-l b { font-size:17px; }
++.unfx-cover .prs-cv2-brand .prs-mk2-l > span { font-size:17px; }
++.unfx-cover .prs-cv2 .prs-cv2-txt { top:132px; bottom:auto; width:1696px; display:block; }
++.unfx-cover .prs-cv2 .prs-cv-h { font:500 52px/1.1 var(--prs-sans); letter-spacing:-.03em; margin:0; }
++.unfx-cover .prs-cv-txt > .prs-eb { position:absolute; top:80px; font-size:17px; }
++.unfx-cover .prs-cv2 .prs-cv-s { margin-top:112px; font-size:26px; }
++.unfx-cover .prs-cv2 .prs-cv-a { margin-top:12px; font-size:17px; }
++.unfx-cover .prs-cv2-ag { margin-top:80px; max-width:910px; }
++.unfx-cover .prs-cv2-ag li { grid-template-columns:44px 190px minmax(0,1fr) 40px; gap:10px; padding:18px 0; }
++.unfx-cover .prs-cv2-ag span { overflow:visible; white-space:normal; }
++.unfx-cover .prs-cv-field { right:112px; top:460px; transform:none; width:670px; max-width:670px; mask-image:none; -webkit-mask-image:none; }
++.unfx-cover .prs-cv-field svg { width:670px; height:auto; }
++/* A quiet finished frame, including detached print: no loops or per-mark entrance jobs. */
++.unfx-slide *,.unfx-slide *::before,.unfx-slide *::after { animation:none !important; }
++.unfx-slide .prs-day circle,.unfx-slide .prs-sw { opacity:1; transform:none; }
++.unfx-slide .prs-bp,.unfx-slide .prs-dim-t,.unfx-slide .prs-esc-t { clip-path:none; }
++/* Native portfolio metrics have raw DOM, not single-account evidence/fact containers.
++   Values, account colors, bar pixel widths and reference coordinates are native and unchanged. */
++.unfx-portfolio .unfx-subtitle h1 { font-size:24px !important; line-height:1.15 !important; text-wrap:wrap; }
++.unfx-portfolio .unfx-subtitle p { font-size:18px; line-height:1; margin-top:6px; }
++.unfx-portfolio .unfx-basis { display:flex; gap:18px; align-items:baseline; }
++.unfx-portfolio .unfx-basis > span,.unfx-portfolio .unfx-basis > small { font:400 18px/1.2 var(--prs-sans); color:var(--unfx-muted); }
++.unfx-port-support { display:grid; grid-template-columns:repeat(var(--unfx-facts,2),minmax(0,1fr)); gap:32px; }
++.unfx-port-support .prs-pt-mf { gap:8px; padding-top:16px; }
++.unfx-port-support .prs-pt-mf > span { font:400 12.5px/1.2 var(--prs-mono); letter-spacing:.035em; }
++.unfx-port-support .prs-pt-mf > b { font:500 36px/1.05 var(--prs-sans); letter-spacing:-.03em; }
++.unfx-port-support .prs-pt-mf > small { font:400 17.5px/1.25 var(--prs-sans); }
++.unfx-portfolio-metric .prs-ev-in { display:grid !important; grid-template-columns:1080px 552px; gap:64px; }
++.unfx-port-chart,.unfx-port-detail { height:318px; overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; }
++.unfx-port-chart > .unfx-cap { margin-bottom:16px; }
++.unfx-port-chart .prs-pt-mc { position:relative; left:0; top:0; width:1150px; zoom:.92; }
++.unfx-port-chart .prs-pt-mref em { top:-16px; }
++.unfx-port-chart .prs-pt-mr { min-height:54px; height:auto !important; padding:8px 0; }
++.unfx-port-chart .prs-pt-mrr { gap:4px; padding:6px 0 10px; }
++.unfx-port-chart .prs-pt-mrr .prs-pt-mn > span { flex-direction:row; align-items:baseline; gap:14px; }
++.unfx-port-chart .prs-pt-mrr .prs-pt-mb > b { line-height:1; }
++.unfx-port-chart .prs-pt-mx .prs-sp-l { margin-top:4px; }
++.unfx-port-chart .prs-pt-mx .prs-sp-l b,.unfx-port-chart .prs-pt-mx .prs-sp-l em { line-height:1; }
++.unfx-port-chart .prs-pt-mn b { font-size:21px; white-space:normal; overflow:visible; text-overflow:clip; }
++.unfx-port-chart .prs-pt-mn small { font-size:15px; white-space:normal; overflow:visible; text-overflow:clip; }
++.unfx-port-chart .prs-pt-mrr .prs-pt-mb > i { height:24px; border-radius:4px; }
++.unfx-port-chart .prs-pt-mrr .prs-pt-mb > b { font-size:26px; }
++.unfx-port-chart .prs-pt-mx { max-width:none; }
++.unfx-port-chart .prs-pt-mx .prs-sp-b { height:12px; }
++.unfx-port-chart .prs-pt-mx .prs-sp-l b { font-size:17px; }
++.unfx-port-chart .prs-pt-mx .prs-sp-l em { font-size:14px; }
++.unfx-port-chart .prs-pt-mx .prs-sp-r { margin-top:5px !important; }
++.unfx-port-chart .prs-pt-mx .prs-sp-r span { font-size:13px; }
++.unfx-port-detail .prs-pt-mf { padding-top:0; border:0; gap:18px; }
++.unfx-port-detail .prs-pt-mf > span { font:400 14px/1.35 var(--prs-mono); letter-spacing:.035em; }
++.unfx-port-detail .prs-pt-mz { width:620px; zoom:.86; margin-top:0; }
++.unfx-port-detail .prs-sp-b { height:26px; }
++.unfx-port-detail .prs-sp-l b { font-size:24px; }
++.unfx-port-detail .prs-sp-l em { font-size:18px; }
++.unfx-port-detail .prs-sp-r { font-size:17px; }
++.unfx-portfolio-metric .prs-sp-l span { overflow:visible; white-space:normal; }
++/* Overview and the portfolio's two contextual stories retain their native truthful multimetric forms. */
++.unfx-portfolio .unfx-family-claim { left:112px; top:211px; width:1696px; }
++.unfx-portfolio .unfx-family-claim h1 { font-size:26px !important; line-height:1.25; }
++.unfx-portfolio .unfx-family-claim p { font-size:20px; line-height:1.25; margin-top:10px; }
++.unfx-portfolio .prs-pt-kg { top:350px; height:410px !important; column-gap:56px; }
++.unfx-portfolio .prs-pt-kl { white-space:normal; overflow:visible; font-size:12.5px; letter-spacing:.035em; }
++.unfx-portfolio .prs-pt-kt > small { white-space:normal; overflow:visible; text-overflow:clip; font-size:17px; }
++.unfx-portfolio .prs-pt-hz { bottom:108px; }
++.unfx-portfolio .prs-pt-bm,.unfx-portfolio .prs-pt-bsd { top:354px; }
++.unfx-portfolio .prs-pt-lg { bottom:82px; border:0; padding:0; font-size:15px; }
++.unfx-portfolio .prs-pt-bh span { letter-spacing:.035em; }
++.unfx-portfolio .prs-pt-bh small { white-space:normal; overflow:visible; text-overflow:clip; }
++.unfx-portfolio .prs-pt-tl > .prs-pt-tn2 { white-space:normal; overflow:visible; text-overflow:clip; }
++.unfx-portfolio .prs-pt-t { top:354px; bottom:108px; }
++.unfx-portfolio .prs-pt-tn b,.unfx-portfolio .prs-pt-c b { white-space:normal; overflow:visible; text-overflow:clip; }
++.unfx-portfolio .prs-pt-th { letter-spacing:.035em; }
++.unfx-portfolio .prs-pt-c { white-space:normal; }
++/* Cover is still the native account-colored estate, with exact account count/date/limits. */
++.unfx-portfolio.unfx-cover .prs-pt-cv { top:454px; bottom:92px; width:670px; gap:14px; justify-content:flex-start; }
++.unfx-portfolio.unfx-cover .prs-pt-cvf { max-height:350px; }
++.unfx-portfolio.unfx-cover .prs-pt-cvf svg { width:auto; max-height:350px; max-width:670px; }
++.unfx-portfolio.unfx-cover .prs-pt-cvc { font-size:12px; letter-spacing:.035em; }
++.unfx-portfolio.unfx-cover .prs-pt-cvk b { white-space:normal; overflow:visible; text-overflow:clip; font-size:16px; }
++.unfx-portfolio.unfx-cover .prs-pt-cvk em { white-space:normal; font-size:13px; }
++/* Brief chapters retain separate selected native metric rows and their account-context strips.
++   No comparable-primary fiction; full-depth chapters keep the same approved look. */
++.unfx-portfolio .prs-ar-f { white-space:normal; }
++.unfx-portfolio .prs-ar-ch { white-space:normal; }
++.unfx-native-state .prs-ev { height:480px; }
++.unfx-slide .prs-pt-mb > i,.unfx-slide .prs-pt-ms i,.unfx-slide .prs-pt-tl,.unfx-slide .prs-pt-hzd { transform:none; opacity:1; clip-path:none; }
++/* Overview only: a source-backed portrait, not an equal-weight firmographic text grid.
++   Existing native facts/claim/source nodes remain; the site/account symbols are explicitly schematic. */
++.unfx-visual-overview .unfx-ov-portrait { position:absolute; left:112px; top:306px; right:auto; bottom:auto; width:1696px; height:368px; display:grid; grid-template-columns:400px 800px 440px; gap:28px; }
++.unfx-visual-overview .unfx-ov-icon { width:36px; height:36px; flex:none; }
++.unfx-visual-overview .unfx-ov-icon .prs-pt-icn { width:36px; height:36px; stroke:var(--unfx-blue); }
++.unfx-visual-overview .unfx-ov-fact { position:relative; display:grid; grid-template-columns:36px minmax(0,1fr); gap:7px 12px; padding:0; border:0; align-content:start; }
++.unfx-visual-overview .unfx-ov-fact > .unfx-ov-icon { grid-column:1; grid-row:1 / 4; }
++.unfx-visual-overview .unfx-ov-fact > span,.unfx-visual-overview .unfx-ov-fact > b,.unfx-visual-overview .unfx-ov-fact > small { grid-column:2; }
++.unfx-visual-overview .unfx-ov-fact > span { font:400 14px/1.2 var(--prs-mono); letter-spacing:.025em; }
++.unfx-visual-overview .unfx-ov-fact > b { font:500 34px/1.08 var(--prs-sans); letter-spacing:-.025em; white-space:normal; }
++.unfx-visual-overview .unfx-ov-fact > small { font:400 18px/1.25 var(--prs-sans); color:var(--unfx-muted); }
++.unfx-visual-overview .unfx-ov-economics { display:flex; flex-direction:column; justify-content:space-between; min-width:0; padding-right:16px; }
++.unfx-visual-overview .unfx-ov-anchor { min-height:224px; align-content:start; }
++.unfx-company-portrait .unfx-ov-anchor { grid-template-columns:36px 1fr; gap:14px 12px; }
++.unfx-company-portrait .unfx-ov-anchor > .unfx-ov-icon { grid-row:1; }
++.unfx-company-portrait .unfx-ov-anchor > b { grid-column:1 / 3; font:500 136px/1.05 var(--prs-sans); letter-spacing:-.065em; }
++.unfx-company-portrait .unfx-ov-anchor > small { grid-column:1 / 3; font-size:24px; }
++.unfx-visual-overview .unfx-ov-estate { display:grid; grid-template-columns:1fr; grid-template-rows:102px 136px 106px; gap:12px; }
++.unfx-visual-overview .unfx-ov-operations,.unfx-visual-overview .unfx-ov-storage { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
++.unfx-visual-overview .unfx-ov-operations .unfx-ov-fact:nth-child(2) > b { font-size:30px; }
++.unfx-visual-overview .unfx-ov-footprint { margin:0; padding:12px 18px; background:var(--unfx-desk); border-radius:4px; }
++.unfx-visual-overview .unfx-ov-site-field { display:flex; align-items:center; gap:12px; margin:8px 0; height:56px; }
++.unfx-visual-overview .unfx-site-unit { flex:0 1 56px; min-width:0; height:56px; }
++.unfx-visual-overview .unfx-site-unit .prs-pt-icn { width:100%; height:56px; stroke:var(--unfx-blue); stroke-width:1.25; }
++.unfx-visual-overview .unfx-ov-diagram-note { font:400 14px/1.25 var(--prs-sans); color:var(--unfx-muted); }
++.unfx-visual-overview .unfx-ov-meter { grid-column:2; height:6px; background:var(--unfx-rule); border-radius:3px; overflow:hidden; }
++.unfx-visual-overview .unfx-ov-meter i { display:block; height:6px; background:var(--unfx-blue); border-radius:3px; }
++.unfx-visual-overview .unfx-ov-posture { display:grid; grid-template-rows:142px 94px 108px; gap:12px; }
++.unfx-visual-overview .unfx-ov-context { display:grid; grid-template-columns:36px minmax(0,1fr); gap:12px; padding:14px; background:var(--unfx-desk); border-radius:4px; align-content:start; }
++.unfx-visual-overview .unfx-ov-context p { margin:0; font:400 18px/1.25 var(--prs-sans); color:var(--unfx-ink); }
++.unfx-visual-overview .unfx-ov-posture .unfx-ov-fact { padding:10px 14px; border-top:1px solid var(--unfx-rule); }
++.unfx-visual-overview .unfx-ov-posture .unfx-ov-fact > b { font-size:28px; }
++.unfx-visual-overview .unfx-ov-agenda { position:absolute; top:704px; left:112px; width:1696px; height:154px; display:grid; grid-template-columns:1060px 600px; gap:36px; }
++.unfx-visual-overview .unfx-ov-agenda .prs-co-b { padding:0; border:0; }
++.unfx-visual-overview .unfx-ov-agenda .prs-eb { font:400 15px/1.2 var(--prs-mono); letter-spacing:.025em; }
++.unfx-visual-overview .prs-co-p { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:12px !important; }
++.unfx-visual-overview .prs-co-p li { grid-template-columns:32px minmax(0,1fr); gap:12px; padding:14px; min-height:124px; background:var(--unfx-desk); border-radius:4px; font:400 20px/1.25 var(--prs-sans); }
++.unfx-visual-overview .prs-co-p li::before { display:none; }
++.unfx-visual-overview .prs-co-p .unfx-ov-icon,.unfx-visual-overview .prs-co-p .prs-pt-icn { width:32px; height:32px; }
++.unfx-visual-overview .prs-co-ch { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
++.unfx-visual-overview .prs-co-ch > span { display:flex; align-items:center; gap:12px; height:56px; padding:10px 12px; border:1px solid var(--unfx-rule); border-radius:4px; font:400 19px/1.2 var(--prs-sans); }
++.unfx-visual-overview .prs-co-ch .unfx-ov-icon,.unfx-visual-overview .prs-co-ch .prs-pt-icn { width:26px; height:26px; }
++.unfx-visual-overview .prs-co-ch .prs-pt-icn { stroke:var(--unfx-muted); }
++.unfx-visual-overview .unfx-ov-relationship { top:882px; bottom:auto; height:118px; gap:18px; padding-top:12px; border-top:1px solid var(--unfx-rule); }
++.unfx-visual-overview .unfx-ov-relationship .unfx-ov-fact { grid-template-columns:24px minmax(0,1fr); gap:5px 10px; padding:0; }
++.unfx-visual-overview .unfx-ov-relationship .unfx-ov-icon,.unfx-visual-overview .unfx-ov-relationship .prs-pt-icn { width:24px; height:24px; }
++.unfx-visual-overview .unfx-ov-relationship .unfx-ov-fact > span { font-size:13px; }
++.unfx-visual-overview .unfx-ov-relationship .unfx-ov-fact > b { font-size:22px; line-height:1.12; }
++.unfx-visual-overview .unfx-ov-relationship .unfx-ov-fact > small { font-size:15px; line-height:1.2; }
++/* Portfolio has its own source-count anchor and real account identities, not Company revenue. */
++.unfx-portfolio-portrait .unfx-ov-portrait { grid-template-columns:400px 740px 500px; }
++.unfx-portfolio-portrait .unfx-ov-anchor { display:grid; grid-template-columns:48px 1fr; gap:16px; padding:0; border:0; }
++.unfx-portfolio-portrait .unfx-ov-anchor .prs-pt-ki { padding:0; background:none; }
++.unfx-portfolio-portrait .unfx-ov-anchor .prs-pt-icn { width:44px; height:44px; stroke:var(--unfx-blue); }
++.unfx-portfolio-portrait .unfx-ov-anchor .prs-pt-kt > b { font:500 136px/1.05 var(--prs-sans); letter-spacing:-.065em; }
++.unfx-portfolio-portrait .unfx-ov-anchor .prs-pt-kt > small { font-size:22px; }
++.unfx-portfolio-portrait .unfx-ov-economics .unfx-ov-context { min-height:116px; }
++.unfx-portfolio-portrait .unfx-ov-composition { margin:0; min-width:0; }
++.unfx-portfolio-portrait .unfx-ov-account-nodes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-top:18px; }
++.unfx-portfolio-portrait .unfx-account-node { display:flex; flex-direction:column; gap:9px; min-height:326px; padding:18px; border:1px solid var(--unfx-rule); border-top:4px solid var(--unfx-account-color); border-radius:4px; background:var(--unfx-desk); }
++.unfx-portfolio-portrait .unfx-ov-account-emblem { display:flex; gap:14px; align-items:center; }
++.unfx-portfolio-portrait .unfx-ov-account-emblem > .prs-pt-icn { width:60px; height:60px; stroke:var(--unfx-blue); stroke-width:1.2; }
++.unfx-portfolio-portrait .unfx-ov-account-swatch { width:14px; height:14px; border-radius:2px; }
++.unfx-portfolio-portrait .unfx-ov-account-name { font:500 26px/1.1 var(--prs-sans); letter-spacing:-.02em; }
++.unfx-portfolio-portrait .unfx-ov-account-id { font:400 13px/1.2 var(--prs-mono); color:var(--unfx-muted); }
++.unfx-portfolio-portrait .unfx-ov-industry { display:flex; align-items:center; gap:12px; font:400 20px/1.15 var(--prs-sans); }
++.unfx-portfolio-portrait .unfx-ov-industry small { display:block; margin-top:4px; font-size:16px; color:var(--unfx-muted); }
++.unfx-portfolio-portrait .unfx-ov-industry .unfx-ov-icon,.unfx-portfolio-portrait .unfx-ov-industry .prs-pt-icn { width:26px; height:26px; }
++.unfx-portfolio-portrait .unfx-ov-subaccounts { font:400 16px/1.2 var(--prs-sans); color:var(--unfx-muted); }
++.unfx-portfolio-portrait .unfx-ov-child-nodes { display:flex; gap:8px; margin-top:6px; }
++.unfx-portfolio-portrait .unfx-ov-child-nodes .prs-pt-icn { width:22px; height:22px; stroke:var(--unfx-blue); }
++.unfx-portfolio-portrait .unfx-ov-account-health { display:flex; align-items:center; gap:10px; margin-top:auto; font:400 17px/1.2 var(--prs-sans); }
++.unfx-portfolio-portrait .unfx-ov-account-health .unfx-ov-icon,.unfx-portfolio-portrait .unfx-ov-account-health .prs-pt-icn { width:24px; height:24px; }
++.unfx-portfolio-portrait .prs-pt-kg.unfx-ov-finance { position:static; width:auto; height:368px !important; display:flex; flex-direction:column; gap:8px; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kp { display:grid; grid-template-columns:36px minmax(0,1fr); gap:14px; padding:0; border-top:1px solid var(--unfx-rule); }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-ki { padding:0; background:none; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kt { gap:4px; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kt > b { margin-top:0; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-ms { margin-top:0; }
++.unfx-visual-overview .prs-pt-ki { width:36px; height:36px; box-shadow:none; }
++.unfx-portfolio-portrait .unfx-ov-anchor .prs-pt-ki { width:44px; height:44px; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kt > b { font:500 42px/1.05 var(--prs-sans); }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kp:first-child .prs-pt-kt > b { font-size:64px; }
++.unfx-portfolio-portrait .unfx-ov-finance .prs-pt-kt > small { font-size:17px; line-height:1.1; }
++.unfx-portfolio-portrait .unfx-ov-port-support { position:absolute; top:708px; left:112px; width:1696px; height:116px; display:grid; grid-template-columns:1fr 1fr; gap:36px; }
++.unfx-portfolio-portrait .unfx-ov-port-support .prs-pt-kp { padding:12px 18px; border:0; border-radius:4px; background:var(--unfx-desk); grid-template-columns:44px minmax(0,1fr); column-gap:18px; }
++.unfx-portfolio-portrait .unfx-ov-port-support .prs-pt-ki { padding:0; background:none; }
++.unfx-portfolio-portrait .unfx-ov-port-support .prs-pt-kt { display:grid; grid-template-columns:1fr 1fr; gap:7px 18px; }
++.unfx-portfolio-portrait .unfx-ov-port-support .prs-pt-kt > b { grid-column:2; grid-row:1 / 3; font:500 58px/1.05 var(--prs-sans); }
++.unfx-portfolio-portrait .unfx-ov-port-support .prs-pt-ms { grid-column:1 / 3; }
++.unfx-portfolio-portrait .prs-pt-hz { top:846px; bottom:auto; }
++.unfx-visual-overview .prs-pt-ms { height:7px; margin-top:8px; gap:2px; }
++.unfx-visual-overview .prs-pt-ms i { min-width:3px; }
++.unfx-visual-overview .prs-pt-icn path { stroke-dashoffset:0; }
++
+--- /dev/null
++++ source-round5/r5_pm_slides.js
+@@ -0,0 +1,261 @@
++/* Approved Editorial scaffold over every native scope/depth. Native builders remain authoritative. */
++(() => {
++  'use strict';
++  const metricIds = new Set(['bk','rn','pipe','pr','wl','ltv','fleet','lc','cp','rel','svc']);
++  const el = (tag,cls,kids,attrs) => prsE(tag,cls,kids,attrs);
++  const cap = t => el('p','unfx-cap',t);
++  const active = () => document.querySelector('#prs-canvas .prs-slide:not(.prs-leave)');
++  let motion=null,keyboard=false;
++  const eligible = (d,X) => !!PRS.M && (!X.thumb || X.print);
++  function metricFrame(s,d,subtitle,primary,support,evidence) {
++    const title=el('h1','unfx-zone unfx-title',d.ex.name,{'data-unfx-zone':'title'});
++    subtitle.classList.add('unfx-zone','unfx-subtitle');subtitle.dataset.unfxZone='subtitle';subtitle.querySelector('h1')?.setAttribute('role','paragraph');
++    primary.classList.add('unfx-zone','unfx-primary');primary.dataset.unfxZone='primary';
++    support.classList.add('unfx-zone','unfx-support');support.dataset.unfxZone='support';
++    evidence.classList.add('unfx-zone','unfx-evidence');evidence.dataset.unfxZone='evidence';
++    s.append(title,subtitle,primary,support,evidence);
++  }
++  function portfolioMetric(s,d,X) {
++    // The portfolio figure/rate is already computed by its native builder, not the single-account helper.
++    const raw=s.querySelector('.prs-pt-met'),subtitle=raw?.querySelector('.prs-claim'),chart=raw?.querySelector('.prs-pt-mc'),side=raw?.querySelector('.prs-pt-mside'),total=side?.querySelector('.prs-pt-mf'),amount=total?.querySelector(':scope > b');
++    if(d.form!=='full'||!prsTabAccess(X,d.ex.id).ok||!amount||!chart||!subtitle)return false;
++    const nativeTotal=Object.freeze({text:amount.textContent,to:amount.dataset.to,f:amount.dataset.f});
++    const basis=el('div','unfx-basis',[...total.children].filter(n=>n!==amount));amount.classList.add('unfx-total');
++    const viz=side.querySelector('.prs-pt-mfv'),facts=[...side.children].filter(n=>n!==total&&n!==viz);
++    const support=el('aside','unfx-port-support',facts,{'aria-label':'Native supporting numbers','style':'--unfx-facts:'+Math.max(1,facts.length)});
++    const chartBox=el('div','unfx-port-chart',[cap('Account contribution · native scale'),chart],{'tabindex':'0','aria-label':'Account figures and contributions; scroll for additional records'});
++    const detail=el('div','unfx-port-detail',viz,{'tabindex':'0','aria-label':'Native aggregate breakdown and qualifications'});
++    const evidence=el('div','prs-ev',[el('div','prs-ev-in',[chartBox,detail])],{'aria-label':'Account contribution and native aggregate breakdown'});
++    // Move the exact native nodes. Empty raw shell remains for native result identity; no source/model change.
++    metricFrame(s,d,subtitle,el('div',null,[amount,basis]),support,evidence);
++    raw.remove();s.classList.add('unfx-portfolio-metric');s.__unfxPortfolioFigure=nativeTotal;
++    chart.style.setProperty('--unfx-account-rows',chart.querySelectorAll('.prs-pt-mr').length);
++    return true;
++  }
++  function footer(s) {
++    const ft=s.querySelector('.prs-ft'),tag=s.querySelector('.prs-tag'),pg=s.querySelector('.prs-ft-pg');
++    if(!ft)return;
++    ft.classList.add('unfx-zone','unfx-footer');ft.dataset.unfxZone='footer';
++    ft.append(el('div','unfx-footer-meta',[pg,tag]));
++  }
++  function bookings(s) {
++    const ev=s.querySelector('.prs-ev-in'),rows=[...ev.querySelectorAll(':scope > .prs-row')],key=ev.querySelector('.prs-key');
++    if(!rows.length||!key)return;
++    key.classList.add('unfx-product-key');
++    const amount=rows[0].querySelector('.prs-row-k em');
++    if(amount)amount.classList.add('unfx-total');
++    ev.replaceChildren(el('div','unfx-book-bands',[cap('Product lines · both periods share one monetary scale'),...rows]),el('div','unfx-book-register',[cap('Product-line register'),el('p','unfx-register-context',rows.length>1?'Last 12 months · change against the 12 before':'Last 12 months'),key]));
++    return amount;
++  }
++  function pipeline(s) {
++    const ev=s.querySelector('.prs-ev-in'),rows=[...ev.querySelectorAll(':scope > .prs-row')],ledger=ev.querySelector('.prs-led');
++    if(rows.length!==3||!ledger)return;
++    rows.forEach((row,i)=>{
++      const band=row.querySelector('.prs-band'),heading=row.querySelector('.prs-row-k');
++      const labels=[...band.children].map(p=>el('div','unfx-cut-label',[
++        el('span','unfx-swatch',null,{style:'background:'+p.style.background}),...p.children
++      ],{'data-hl':p.dataset.k,'data-unfx-label':'1',title:p.title}));
++      row.classList.add('unfx-cut','unfx-cut-'+i);row.replaceChildren(heading,el('div','unfx-cut-labels',labels),band);
++    });
++    ledger.classList.add('unfx-ledger');ev.replaceChildren(el('div','unfx-pipe-cuts',rows),ledger);
++  }
++  function fleet(s) {
++    const ev=s.querySelector('.prs-ev-in'),field=ev.querySelector('.prs-fld'),key=ev.querySelector('.prs-key'),svg=field?.querySelector('svg');
++    if(!field||!key||!svg)return;
++    const records=[...svg.querySelectorAll('rect')].map((node,index)=>Object.freeze({index,node,status:node.parentNode.dataset.g,color:node.getAttribute('fill'),attrs:Object.freeze(Object.fromEntries([...node.attributes].map(a=>[a.name,a.value])))}));
++    s.__unfxRecords=Object.freeze(records);
++    const grid={ok:{x:0,cols:67},eol:{x:956,cols:29},lapsed:{x:1430,cols:18}},seen={ok:0,eol:0,lapsed:0};
++    const fits=Object.keys(grid).every(k=>(Math.ceil(records.filter(r=>r.status===k).length/grid[k].cols)-1)*13+10<=244);
++    if(!fits)return; // Larger native fields retain their exact native geometry in the general evidence adapter.
++    // Equal-unit status grouping approved in the prototype. No status, fill, identity or count changes.
++    records.forEach(r=>{const g=grid[r.status],i=seen[r.status]++;r.node.setAttribute('x',String(g.x+(i%g.cols)*13));r.node.setAttribute('y',String(Math.floor(i/g.cols)*13));r.node.setAttribute('width','10');r.node.setAttribute('height','10');r.node.setAttribute('rx','1.8');});
++    svg.setAttribute('viewBox','0 0 1696 244');svg.setAttribute('width','1696');svg.setAttribute('height','244');
++    key.classList.add('unfx-status-key');ev.replaceChildren(el('div','unfx-fleet-plate',[field,key]));
++  }
++  function nativeEvidence(s,id) {
++    const ev=s.querySelector('.prs-ev-in');if(!ev)return;
++    ev.classList.add('unfx-native-evidence');
++    if(id==='rn') {
++      const rows=[...ev.querySelectorAll(':scope > .prs-row')],qs=ev.querySelector('.prs-qs');
++      if(qs)ev.replaceChildren(el('div','unfx-renewal-bands',rows),qs);
++    }
++    if(id==='svc') {
++      const rows=ev.querySelector('.prs-escs'),axis=ev.querySelector('.prs-esc-ax');
++      if(rows&&axis&&rows.children.length>6) {
++        // Repack the exact native shown rows into two equal scale columns. Repeat the native axis, not data.
++        const list=[...rows.children],cut=Math.ceil(list.length/2),left=el('div','unfx-esc-column',list.slice(0,cut)),right=el('div','unfx-esc-column',list.slice(cut));
++        rows.replaceChildren(left,right);rows.classList.add('unfx-esc-two');
++        const axes=el('div','unfx-esc-axes',[axis,axis.cloneNode(true)]);ev.insertBefore(axes,rows.nextSibling);
++      }
++    }
++    if(id==='wl') {
++      const list=ev.querySelector('.prs-wl');if(list&&list.children.length>5){list.classList.add('unfx-wl-two');list.style.setProperty('--unfx-rows',Math.ceil(list.children.length/2));}
++    }
++  }
++  function metric(s,d,X) {
++    // Access is checked before even requesting a figure. A locked or partial metric never gets a new figure.
++    if(!prsTabAccess(X,d.ex.id).ok)return false;
++    const F=prsWzFig(d.ex.id,PRS.M);if(!F?.ok)return false;
++    let amount=null;
++    if(d.ex.id==='bk')amount=bookings(s);
++    else if(d.ex.id==='pipe')pipeline(s);
++    else if(d.ex.id==='fleet')fleet(s);
++    if(!s.querySelector('.unfx-book-bands,.unfx-pipe-cuts,.unfx-fleet-plate'))nativeEvidence(s,d.ex.id);
++    amount=amount||el('b','unfx-total',F.t+(F.u?' '+F.u:''));
++    const basis={bk:'Net bookings ($) · last 12 months',pipe:'Open pipeline ($) · as of '+prsDay(PRS.M.T,true),fleet:'Installed arrays · as of '+prsDay(PRS.M.T,true),rn:'Renewals ($) · due in the next 12 months',pr:'Discount (%) · off list, every booking on record',wl:'Win rate (%) · all decided bids on record',ltv:'Modelled lifetime value ($) · net of cost',lc:'Arrays · support ends within 12 months',cp:'Usable capacity (%) · used on reporting arrays, as of '+prsDay(PRS.M.T,true),rel:F.cap+' · last 12 months',svc:F.cap+' · as of '+prsDay(PRS.M.T,true)}[d.ex.id];
++    const title=el('h1','unfx-zone unfx-title',d.ex.name,{'data-unfx-zone':'title'}),subtitle=s.querySelector('.prs-claim');
++    subtitle.classList.add('unfx-zone','unfx-subtitle');subtitle.dataset.unfxZone='subtitle';subtitle.querySelector('h1').setAttribute('role','paragraph');
++    s.insertBefore(title,subtitle);s.insertBefore(el('div','unfx-zone unfx-primary',[amount,el('span','unfx-basis',basis)],{'data-unfx-zone':'primary'}),s.querySelector('.prs-ev'));
++    const support=s.querySelector('.prs-side'),facts=s.querySelector('.prs-facts'),evidence=s.querySelector('.prs-ev');
++    support.classList.add('unfx-zone','unfx-support');support.dataset.unfxZone='support';
++    if(facts){facts.setAttribute('aria-label','Supporting numbers');facts.style.setProperty('--unfx-facts',Math.max(1,facts.children.length));}
++    evidence.classList.add('unfx-zone','unfx-evidence');evidence.dataset.unfxZone='evidence';evidence.setAttribute('aria-label',d.ex.id==='fleet'?'Support status · one mark = one array':'Native breakdown and records');
++    s.insertBefore(support,evidence);s.__unfxFigure=Object.freeze({t:F.t,u:F.u,cap:F.cap,to:F.to,f:F.f});
++    return true;
++  }
++  function overviewIcon(k) { return el('div','unfx-ov-icon',prsPtIcon(k)); }
++  function iconFact(n,k,cls) {
++    if(!n)return null;n.classList.add('unfx-ov-fact');if(cls)n.classList.add(cls);n.prepend(overviewIcon(k));return n;
++  }
++  function companyPortrait(s) {
++    const root=s.querySelector('.prs-co'),body=root?.querySelector('.prs-co-body');if(!body)return false;
++    const c=PRS.M.co||{},claim=root.querySelector('.prs-claim'),context=claim?.querySelector('p');
++    const tiles=[...root.querySelectorAll('.prs-co-t')],byLabel=k=>tiles.find(n=>n.querySelector(':scope > span')?.textContent===k);
++    const left=root.querySelector('.prs-co-l'),middle=root.querySelector('.prs-co-g'),right=root.querySelector('.prs-co-r');
++    const priority=root.querySelector('.prs-co-p')?.parentNode,risk=root.querySelector('.prs-co-ch')?.parentNode;
++    const modules=el('div','unfx-ov-agenda',[priority,risk].filter(Boolean),{'aria-label':'Their stated priorities and named risks'});
++    if(priority){priority.classList.add('unfx-ov-priorities');priority.querySelectorAll('li').forEach((n,i)=>n.prepend(overviewIcon(['fleet','health','rn'][i%3])));}
++    if(risk){risk.classList.add('unfx-ov-risks');risk.querySelectorAll('.prs-co-ch > span').forEach(n=>n.prepend(overviewIcon('esc')));}
++    // Every firmographic value and context node is the native Company builder's own node.
++    const revenue=iconFact(byLabel('Revenue'),'bk','unfx-ov-anchor'),it=iconFact(byLabel('IT spend'),'bk');
++    left.replaceChildren(...[revenue,it].filter(Boolean));left.classList.add('unfx-ov-economics');
++    const operations=el('div','unfx-ov-operations',[iconFact(byLabel('Employees'),'acct'),iconFact(byLabel('Headquarters'),'acct')].filter(Boolean));
++    const sites=Number(c.sites),units=Number.isInteger(sites)&&sites>0&&sites<=48?sites:0;
++    const field=el('div','unfx-ov-site-field',Array.from({length:units},(_,i)=>el('div','unfx-site-unit',prsPtIcon('fleet'),{tabindex:'0',title:'Data centre symbol '+(i+1)+' of '+sites+' · schematic; no site identity or location','aria-label':'Data centre symbol '+(i+1)+' of '+sites+' · schematic; no site identity or location'})),{'aria-label':units?sites+' data centres · one symbol per data centre, schematic only':'Data-centre context'});
++    const footprint=el('figure','unfx-ov-footprint',[el('figcaption','unfx-cap',units?'Operating footprint · '+sites+' data centres':'Operating footprint'),field,el('p','unfx-ov-diagram-note',units?'One symbol = one data centre · schematic, not a location map':'Firmographic operating context · schematic')]);
++    const storage=iconFact(byLabel('Storage spend'),'fleet'),share=iconFact(byLabel('Everpure share'),'fleet');
++    // The native builder already computed this share. Use its exact field, never a new ratio or a combined pie.
++    const nativeShare=share?.querySelector('b[data-to]');
++    if(nativeShare)share.append(el('div','unfx-ov-meter',el('i',null,null,{style:'width:'+nativeShare.dataset.to+'%'}),{role:'img','aria-label':'Everpure share of storage spend: '+nativeShare.textContent,title:nativeShare.textContent+' · '+share.querySelector('small').textContent}));
++    middle.replaceChildren(operations,footprint,el('div','unfx-ov-storage',[storage,share].filter(Boolean)));middle.classList.add('unfx-ov-estate');
++    const contextModule=context?el('div','unfx-ov-context',[overviewIcon('health'),context],{'aria-label':'Company operating context'}):null;
++    right.replaceChildren(...[contextModule,iconFact(byLabel('Data centres'),'fleet'),iconFact(byLabel('Cloud'),'rn')].filter(Boolean));right.classList.add('unfx-ov-posture');
++    body.replaceChildren(left,middle,right);body.classList.add('unfx-ov-portrait');root.append(modules);
++    const strip=root.querySelector('.prs-co-us');strip?.classList.add('unfx-ov-relationship');
++    strip?.querySelectorAll('.prs-co-u').forEach((n,i)=>iconFact(n,['rn','acct','acct','acct','health'][i%5]));
++    s.classList.add('unfx-visual-overview','unfx-company-portrait');return true;
++  }
++  function portfolioPortrait(s,X) {
++    const root=s.querySelector('.prs-pt-ov'),grid=root?.querySelector('.prs-pt-kg');if(!grid)return false;
++    const P=PRS.M.port,claim=root.querySelector('.prs-claim'),context=claim?.querySelector('p'),facts=[...grid.children];
++    const byLabel=k=>facts.find(n=>n.querySelector('.prs-pt-kl')?.textContent===k),anchor=byLabel('Accounts');
++    if(!anchor)return false;anchor.classList.add('unfx-ov-anchor');
++    const economics=el('div','unfx-ov-economics',[anchor,...(context?[el('div','unfx-ov-context',[overviewIcon('acct'),context])]:[])]);
++    const colors=prsPtCol(PRS.M,X);
++    const nodes=P.ms.map(x=>{
++      const c=x.M.co||{},h=x.M.health?.score,children=Number.isInteger(c.subs)&&c.subs>0&&c.subs<=24?c.subs:0;
++      return el('article','unfx-account-node',[
++        el('div','unfx-ov-account-emblem',[el('i','unfx-ov-account-swatch',null,{style:'background:'+(colors.get(x.id)||PRS_PTO)}),prsPtIcon('acct')]),
++        el('b','unfx-ov-account-name',x.name),el('span','unfx-ov-account-id',x.id),
++        el('div','unfx-ov-industry',[overviewIcon('acct'),el('span',null,[c.vertical||'Account',...(c.industry?[el('small',null,c.industry)]:[])])]),
++        c.subs!=null?el('div','unfx-ov-subaccounts',[el('span',null,prsPl(c.subs,'sub-account')),el('div','unfx-ov-child-nodes',Array.from({length:children},()=>prsPtIcon('acct')))]):null,
++        h!=null?el('div','unfx-ov-account-health',[overviewIcon('health'),el('span',null,'Account health '+h+' / 100')]):null
++      ].filter(Boolean),{tabindex:'0',title:x.name+' · '+x.id+' · '+(c.vertical||'Account')+(c.industry?' · '+c.industry:''),'aria-label':x.name+' · '+x.id+' · account composition',style:'--unfx-account-color:'+(colors.get(x.id)||PRS_PTO)});
++    });
++    const composition=el('figure','unfx-ov-composition',[el('figcaption','unfx-cap','Account composition · one node per selected account'),el('div','unfx-ov-account-nodes',nodes)],{tabindex:'0','aria-label':'Source account composition; schematic, not a geography or priority ranking'});
++    const support=el('div','unfx-ov-port-support');
++    [byLabel('Arrays installed'),byLabel('Open escalations')].filter(Boolean).forEach(n=>support.append(n));
++    grid.classList.add('unfx-ov-finance');grid.replaceChildren(...facts.filter(n=>n!==anchor&&!support.contains(n)));
++    const portrait=el('div','unfx-ov-portrait',[economics,composition,grid]);root.append(portrait,support);
++    root.querySelectorAll('.prs-pt-ms i').forEach(n=>{n.tabIndex=0;n.setAttribute('aria-label',n.title);});
++    s.classList.add('unfx-visual-overview','unfx-portfolio-portrait');return true;
++  }
++  function family(s,d,X) {
++    s.classList.add('unfx-family');
++    const claim=s.querySelector('.prs-claim');
++    if(claim){
++      const title=el('h1','unfx-zone unfx-title',PRS.M.port&&d.ex.id==='ov'?s.__res.title:d.ex.name,{'data-unfx-zone':'title'});s.prepend(title);
++      claim.classList.add('unfx-family-claim');claim.querySelector('h1')?.setAttribute('role','paragraph');
++    }
++    // Only Overview gets a visual company/account portrait; all other families stay byte-identical.
++    if(d.ex.id==='ov') { if(PRS.M.port)portfolioPortrait(s,X);else companyPortrait(s); }
++    // Chapter/cover keep their truthful native multimetric/narrative structures. No invented headline KPI.
++    if(d.ex.id==='cover') {
++      const pad=v=>String(v).padStart(2,'0');
++      const ft=el('footer','prs-ft',[prsLockup('prs-mk2-s',true),el('span','prs-ft-src','Source · '+s.__res.src),el('span','prs-ft-pg','As of '+prsDay(PRS.M.T,true)+' · '+pad(X.n)+' / '+pad(X.N))]);
++      // Same native confidentiality phrase already on the cover; no narrative or data changes.
++      ft.append(el('em','prs-tag','Internal · Confidential'));s.append(ft);
++    }
++    const support=s.querySelector('.prs-side'),facts=s.querySelector('.prs-facts');
++    if(support&&facts){support.classList.add('unfx-family-support');facts.style.setProperty('--unfx-facts',Math.max(1,facts.children.length));}
++  }
++  function decorate(s,d,X) {
++    if(!eligible(d,X))return s;
++    // Keep an identity checkpoint of native factual/mark nodes, including all protected Reliability nodes.
++    s.__unfxNativeNodes=[...s.querySelectorAll('*')].filter(n=>n.matches('.prs-claim,.prs-claim > *,.prs-fact,.prs-fact > *,.prs-field,.prs-field *,.prs-bp,.prs-bp > *,.prs-key,.prs-key *,.prs-led,.prs-led-r,.prs-led-r > *,.prs-row,.prs-row-k,.prs-row-k *,.prs-tag,.prs-ft-src,.prs-ft-pg,.prs-esc,.prs-esc *,.prs-trow,.prs-trow *,.prs-q,.prs-q *,.prs-wl-r,.prs-wl-r *,.prs-co *, .prs-ar *,.prs-cv-txt *'));
++    const wantsMetric=metricIds.has(d.ex.id),rawMetric=!!s.querySelector('.prs-pt-met');
++    const isMetric=wantsMetric&&d.form==='full'&&(rawMetric?portfolioMetric(s,d,X):!s.__res.raw&&metric(s,d,X));
++    s.classList.add('unfx-slide','unfx-'+d.ex.id);
++    s.dataset.unfxMode=(PRS.M.port?(PRS.scope?.kind==='terr'?'territory':'portfolio'):'account')+'-'+PRS.depth;
++    if(PRS.M.port)s.classList.add('unfx-portfolio');
++    if(!isMetric){family(s,d,X);if(wantsMetric)s.classList.add('unfx-native-state');}
++    if(PRS.M.port&&d.ex.id!=='cover')s.querySelector('.prs-ft-pg')?.prepend(prsPl(PRS.M.port.n,'account')+' · ');
++    footer(s);
++    s.querySelectorAll('[data-to]').forEach(n=>{const to=Number(n.dataset.to);if(Number.isFinite(to))n.textContent=(prsFmt[n.dataset.f]||prsFmt.int)(to);});
++    s.querySelectorAll('[data-hl],.prs-bp').forEach(n=>{
++      n.tabIndex=0;n.setAttribute('aria-label',n.title||n.textContent);
++      n.addEventListener('focus',()=>{if(s===active()){finish();prsHl(n.dataset.hl||n.dataset.k);}});
++      n.addEventListener('blur',()=>{if(s===active())prsHl(null);});
++    });
++    return s;
++  }
++  function finish(){if(motion){motion.cancel();motion=null;}}
++  function begin(s,animate=true) {
++    finish();const evidence=s?.querySelector('.unfx-evidence');
++    if(!animate||prsReduced()||!evidence||s.classList.contains('prs-still'))return;
++    motion=evidence.animate([{opacity:.18,transform:'translateX(18px)'},{opacity:1,transform:'translateX(0px)'}],{duration:520,easing:'cubic-bezier(.23,1,.32,1)'});
++    const a=motion;a.onfinish=()=>{if(motion===a)motion=null;};
++  }
++  function install() {
++    if(window.__unfxInstalled)return;window.__unfxInstalled=true;
++    const original={node:prsSlideNode,count:prsCountUp,show:prsShow,fit:prsFit,morph:prsMorphShow,hl:prsHl};
++    window.__unfxOriginalNode=original.node;
++    prsSlideNode=function(d,X){return decorate(original.node(d,X),d,X);};
++    prsCountUp=function(n,to,f){if(n.closest('.unfx-slide')){n.__ct=(n.__ct||0)+1;n.textContent=(prsFmt[f]||prsFmt.int)(to);return;}return original.count.apply(this,arguments);};
++    // Repacked/scaled new endpoints are not safe for the old per-mark B-18 transport. Native fallback remains elsewhere.
++    prsMorphShow=function(cv,old,node){if(node.classList.contains('unfx-slide')||old.some(n=>n.classList.contains('unfx-slide')))return false;return original.morph.apply(this,arguments);};
++    prsHl=function(k){if(k!=null)finish();return original.hl.apply(this,arguments);};
++    prsFit=function(){
++      finish();
++      if(PRS.mode!=='stage'){PRS.root?.classList.remove('unfx-stage');return original.fit.apply(this,arguments);}
++      PRS.root?.classList.add('unfx-stage');const cv=document.getElementById('prs-canvas');if(!cv)return;
++      const aw=innerWidth-(PRS.notes?600:0),top=46,bottom=innerWidth<600?110:72,ah=Math.max(1,innerHeight-top-bottom),scale=Math.min(aw/1920,ah/1080);PRS.fit=scale;
++      cv.style.transform=`translate(${Math.round((aw-1920*scale)/2)}px,${Math.round(top+(ah-1080*scale)/2)}px) scale(${scale})`;
++      if(PRS.alr?.on&&typeof prsAlrScale==='function'){prsAlrScale();prsAlrLink();}
++    };
++    prsShow=function(){
++      finish();const was=active()?.classList.contains('unfx-slide'),result=original.show.apply(this,arguments),s=active();
++      if(s?.classList.contains('unfx-slide')||was){document.querySelectorAll('#prs-canvas .prs-slide.prs-leave').forEach(n=>n.remove());if(s?.classList.contains('unfx-slide'))s.classList.add('prs-enter');}
++      begin(s,!keyboard);return result;
++    };
++    window.addEventListener('keydown',e=>{
++      if(PRS.mode!=='stage')return;keyboard=true;finish();
++      const region=e.target.closest?.('.unfx-port-chart,.unfx-port-detail');
++      if(region&&!e.metaKey&&!e.ctrlKey&&['ArrowDown','ArrowUp','PageDown','PageUp',' ','Home','End'].includes(e.key)){
++        e.preventDefault();e.stopImmediatePropagation();
++        if(e.key==='Home')region.scrollTop=0;
++        else if(e.key==='End')region.scrollTop=region.scrollHeight;
++        else region.scrollTop+=(['ArrowUp','PageUp'].includes(e.key)?-1:1)*(e.key.startsWith('Arrow')?40:region.clientHeight*.8);
++      }
++      const n=e.target.closest?.('.unfx-slide [data-hl][tabindex="0"],.unfx-slide .prs-bp[tabindex="0"]');
++      if(n&&['Enter',' ','Escape'].includes(e.key)){e.preventDefault();e.stopImmediatePropagation();prsHl(e.key==='Escape'?null:n.dataset.hl||n.dataset.k);}
++      setTimeout(()=>{keyboard=false;},0);
++    },true);
++    matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',finish);
++    window.__unfx={finish,replay:()=>begin(active()),moving:()=>!!motion,animation:()=>motion};
++    // Do not touch setup state, thumbnail caches, profile, scope, selection or launch behavior.
++  }
++  const until=Date.now()+120000;
++  function boot(){if(!window.__c360FirstRender){if(Date.now()<until)setTimeout(boot,100);return;}install();}
++  boot();
++})();

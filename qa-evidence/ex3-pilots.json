@@ -1,0 +1,272 @@
+{
+  "dev": {
+    "md5": "5deaf73bf9a8384eaae693722f4d1469",
+    "sha256": "4a22bfbb357e050b5d49b0decdb7d178c66689e310bacd0cbbff41f4f6869ce7",
+    "bytes": 15267239
+  },
+  "prod": {
+    "md5": "e86c76dbd18626dc997df6c3f347838e",
+    "sha256": "0436a6f5a802ba90f7b6f53db7cbd527673bc749bfb74fb37d231ae020e04b8f",
+    "bytes": 15008827
+  },
+  "checks": {
+    "zones": {
+      "bk": {
+        "lead": "ex3-quarters-on-record",
+        "chart": "ex3-family-change-booking-sizes",
+        "panels": 2,
+        "tiles": 5
+      },
+      "lc": {
+        "lead": "ex3-lifecycle-runway",
+        "chart": "ex3-installed-years-eol-running-total",
+        "panels": 2,
+        "tiles": 4
+      },
+      "cp": {
+        "lead": "ex3-capacity-histogram",
+        "chart": "ex3-product-capacity-fullest-arrays",
+        "panels": 2,
+        "tiles": 5
+      }
+    },
+    "motion": {
+      "bk": {
+        "t300": {
+          "jobs": 68,
+          "lead": {
+            "sx": 1,
+            "sy": 0.035,
+            "op": 0
+          },
+          "low": {
+            "sx": 0.035,
+            "sy": 1,
+            "op": 0
+          }
+        },
+        "t480": {
+          "jobs": 66,
+          "lead": {
+            "sx": 1,
+            "sy": 0.891,
+            "op": 0.89
+          },
+          "low": {
+            "sx": 0.235,
+            "sy": 1,
+            "op": 0.21
+          }
+        },
+        "after": {
+          "jobs": 0,
+          "outs": 0,
+          "marks": 0,
+          "planes": 0,
+          "styled": 0
+        },
+        "replayJobs": 79
+      },
+      "lc": {
+        "t300": {
+          "jobs": 56,
+          "lead": {
+            "sx": 1,
+            "sy": 0.051,
+            "op": 0.02
+          },
+          "low": null
+        },
+        "t480": {
+          "jobs": 54,
+          "lead": {
+            "sx": 1,
+            "sy": 0.938,
+            "op": 0.94
+          },
+          "low": null
+        },
+        "after": {
+          "jobs": 0,
+          "outs": 0,
+          "marks": 0,
+          "planes": 0,
+          "styled": 0
+        },
+        "replayJobs": 67
+      },
+      "cp": {
+        "t300": {
+          "jobs": 75,
+          "lead": {
+            "sx": 1,
+            "sy": 0.035,
+            "op": 0
+          },
+          "low": {
+            "sx": 0.035,
+            "sy": 1,
+            "op": 0
+          }
+        },
+        "t480": {
+          "jobs": 72,
+          "lead": {
+            "sx": 1,
+            "sy": 0.856,
+            "op": 0.85
+          },
+          "low": {
+            "sx": 0.083,
+            "sy": 1,
+            "op": 0.05
+          }
+        },
+        "after": {
+          "jobs": 0,
+          "outs": 0,
+          "marks": 0,
+          "planes": 0,
+          "styled": 0
+        },
+        "replayJobs": 85
+      }
+    },
+    "rapid": {
+      "jobs": 0,
+      "outs": 0,
+      "marks": 0,
+      "planes": 0,
+      "styled": 0
+    },
+    "cards": [
+      "present-ex3-pointer-bk.png",
+      {
+        "id": "bk",
+        "sel": ".dch-chart g.ex3-slot.ex3-on",
+        "text": "FY27 Q2\n$21.6M\n\nLast complete quarter\n\nBookings\n63\nLargest\n$1.0M\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings \u2026",
+        "w": 310,
+        "h": 181.6875
+      },
+      {
+        "id": "bk",
+        "sel": ".dch-chart g.ex3-slot[data-dk2-name=\"FY25 Q2\"]",
+        "text": "FY25 Q2\nNo bookings\n\nBefore the last 8 quarters\n\nBookings\nNone\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings \u2026",
+        "w": 310,
+        "h": 151.84375
+      },
+      {
+        "id": "bk",
+        "sel": ".bpx-ev g.ex3-row",
+        "text": "FlashArray//X\n$24.1M\n\nNet bookings by product family\n\nLast 12 months\n$24.1M\n12 months before\n$11.5M\nChange\n+$12.6M\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinn",
+        "w": 310,
+        "h": 211.53125
+      },
+      {
+        "id": "bk",
+        "sel": ".bpx-ev circle.ex3-dot",
+        "text": "Booking \u00b7 12 Sept 2023\n$49K\nBusiness type\nExpansion\nDeal source\nSales\nFiscal quarter\nFY24 Q3\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinned to the Deals tab\u2019s ",
+        "w": 310,
+        "h": 188.53125
+      },
+      {
+        "id": "bk",
+        "sel": ".tlx-tile",
+        "text": "Booked\n$113M\n\nabout $38M a year\n\nAs of 18 Aug 2026 \u00b7 Bookings register, thinned to the Deals tab\u2019s quarters as the Bookings \u2026",
+        "w": 310,
+        "h": 113
+      },
+      {
+        "id": "lc",
+        "sel": ".dch-chart g.ex3-slot[data-dk2-part=\"Quarter\"]",
+        "text": "FY27 Q3\n176 arrays\n\nWithin the next 12 months\n\nSupport ends first\n152\nHardware ends first\n24\nSupport ARR\n$13.0M\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+        "w": 310,
+        "h": 197.53125
+      },
+      {
+        "id": "lc",
+        "sel": ".dch-chart g.ex3-slot[data-dk2-name=\"Support lapsed\"]",
+        "text": "Support lapsed\n122 arrays\n\nSupport ended before today\n\nSupport ARR on record\n$8.7M\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+        "w": 310,
+        "h": 137.84375
+      },
+      "present-ex3-pointer-lc.png",
+      {
+        "id": "lc",
+        "sel": ".dk2-chart g.ex3-year",
+        "text": "Installed 2018\n91 arrays\n\nCalendar year installed\n\nSupport ends first\n55\nHardware ends first\n20\nLapsed\n16\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+        "w": 310,
+        "h": 197.53125
+      },
+      {
+        "id": "lc",
+        "sel": ".dk2-chart g.ex3-pt",
+        "text": "By the end of FY26\n119 arrays\n\nModel end of life on record \u00b7 arrays under support\n\nReach end of life in FY26\n+119\nShare of 1,658\n7%\n\nAs of 18 Aug 2026 \u00b7 Install",
+        "w": 310,
+        "h": 167.6875
+      },
+      {
+        "id": "lc",
+        "sel": ".dk2-tile",
+        "text": "Install base health\n70 of 100\n\nRecorded scale\n\nStatus\nWatch\nmeasures on track\n3 / 5\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Lifecycle",
+        "w": 310,
+        "h": 180.6875
+      },
+      {
+        "id": "cp",
+        "sel": ".dch-chart g.ex3-slot",
+        "text": "0\u20132.5% full\n3 arrays\nShare of reporting arrays\n<1%\nUsable capacity\n2.1 PB\nCapacity band\nUnder 50%\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+        "w": 310,
+        "h": 174.53125
+      },
+      {
+        "id": "cp",
+        "sel": ".dk2-chart g.ex3-row",
+        "text": "FlashBlade//E\n295 PB\n\n96 reporting arrays \u00b7 usable capacity\n\nUsed\n43% \u00b7 128 PB\nFree\n167 PB\nData reduction\n3.5\u00d7 \u00b7 mean of 96 readings\n\nAs of 18 Aug 2026 \u00b7 Instal",
+        "w": 310,
+        "h": 216.375
+      },
+      "present-ex3-pointer-cp.png",
+      {
+        "id": "cp",
+        "sel": ".dk2-chart .ex3-led-r",
+        "text": "kentwo-s6-913\n97% full\n\n+0.8 pts in 30 days \u00b7 5.1 TB free\n\nModel\nFA-C40R2\nSite\nSecondary DC\nUsable\n150 TB\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+        "w": 310,
+        "h": 197.53125
+      },
+      {
+        "id": "cp",
+        "sel": ".dk2-tile",
+        "text": "Install base health\n70 of 100\n\nRecorded scale\n\nStatus\nWatch\nmeasures on track\n3 / 5\n\nAs of 18 Aug 2026 \u00b7 Install base \u203a Capacity",
+        "w": 310,
+        "h": 180.6875
+      }
+    ],
+    "collab": {
+      "bk": {
+        "parts": 30,
+        "pilotParts": 14,
+        "nums": 49
+      },
+      "lc": {
+        "parts": 46,
+        "pilotParts": 9,
+        "nums": 52
+      },
+      "cp": {
+        "parts": 23,
+        "pilotParts": 6,
+        "nums": 69
+      }
+    },
+    "drill": {
+      "mode": null,
+      "open": false,
+      "section": "install-base",
+      "view": "Capacity"
+    }
+  },
+  "findings": [],
+  "errors": [],
+  "scope": "ex3 pilots on P-002 full account only; not a 70-account/role/device/FPS/CVD certification"
+}

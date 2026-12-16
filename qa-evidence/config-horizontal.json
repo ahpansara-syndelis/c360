@@ -1,0 +1,2612 @@
+{
+ "findings": [],
+ "errors": [],
+ "open": {
+  "step": "scope",
+  "mode": "flow",
+  "scope": "acct",
+  "ids": null,
+  "depth": "full",
+  "pick": [
+   "bk",
+   "cp",
+   "fleet",
+   "lc",
+   "pipe",
+   "rn",
+   "svc",
+   "wl"
+  ],
+  "extra": [
+   "health",
+   "since"
+  ],
+  "wins": 1,
+  "mains": 1,
+  "docks": 1,
+  "pages": 1,
+  "outs": 0,
+  "heads": 1,
+  "title": "What are we presenting?",
+  "rail": [
+   "now|Kentworth Biosciences",
+   "next|",
+   "next|"
+  ],
+  "current": [
+   "scope"
+  ],
+  "nx": {
+   "t": "Continue",
+   "dis": false
+  },
+  "can": true,
+  "focus": "BODY",
+  "navSteps": 1,
+  "hdr": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "0",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "",
+    ""
+   ]
+  },
+  "deck": {
+   "n": 17,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 17,
+   "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+   "title": "Quarterly business review",
+   "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+   "label": "The deck as it will play: Quarterly business review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+  },
+  "rootCls": true
+ },
+ "operator_flow": {
+  "inert": false,
+  "live": [],
+  "palette": true
+ },
+ "operator_flow_note": "pl4_wire.js may append an empty, pointer-events:none status pill to body after Present opens (native tab code, timing dependent); excluded",
+ "deck_brief_full": {
+  "scope_step": {
+   "n": 17,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 17,
+   "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+   "title": "Quarterly business review",
+   "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+   "label": "The deck as it will play: Quarterly business review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+  },
+  "depth_full": {
+   "n": 17,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 17,
+   "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+   "title": "Quarterly business review",
+   "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+   "label": "The deck as it will play: Quarterly business review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+  },
+  "depth_brief": {
+   "n": 9,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 9,
+   "ids": "open:cover,ov,since,health/fin:ch-fin/deals:ch-deals/ib:ch-ib/svc:ch-svc/end:close",
+   "title": "Executive brief",
+   "tips": "Cover|Company|What moved|Account health|Finance|Deals|Install base|Service|Where this review is thin",
+   "label": "The deck as it will play: Executive brief, 9 slides. Opening 4, Finance 1, Deals 1, Install base 1, Service 1, Close 1"
+  }
+ },
+ "sequence": {
+  "s1": {
+   "step": "scope",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "What are we presenting?",
+   "rail": [
+    "now|Kentworth Biosciences",
+    "next|",
+    "next|"
+   ],
+   "current": [
+    "scope"
+   ],
+   "nx": {
+    "t": "Continue",
+    "dis": false
+   },
+   "can": true,
+   "focus": "BODY",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "0",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "",
+     ""
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Quarterly business review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Quarterly business review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  },
+  "s2": {
+   "step": "depth",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "How deep should it go?",
+   "rail": [
+    "done|Kentworth Biosciences",
+    "now|One slide per metric",
+    "next|"
+   ],
+   "current": [
+    "depth"
+   ],
+   "nx": {
+    "t": "Continue",
+    "dis": false
+   },
+   "can": true,
+   "focus": "prs-wz-nx",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "1",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     ""
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Quarterly business review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Quarterly business review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  },
+  "s3": {
+   "step": "content",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "Which metrics?",
+   "rail": [
+    "done|Kentworth Biosciences",
+    "done|One slide per metric",
+    "now|4 areas \u00b7 8 metrics"
+   ],
+   "current": [
+    "content"
+   ],
+   "nx": {
+    "t": "Start presentationEnter",
+    "dis": false
+   },
+   "can": true,
+   "focus": "prs-wz-nx",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "2",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     "4 areas \u00b7 8 metrics"
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Account review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  },
+  "back2": {
+   "step": "depth",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "How deep should it go?",
+   "rail": [
+    "done|Kentworth Biosciences",
+    "now|One slide per metric",
+    "next|4 areas \u00b7 8 metrics"
+   ],
+   "current": [
+    "depth"
+   ],
+   "nx": {
+    "t": "Continue",
+    "dis": false
+   },
+   "can": true,
+   "focus": "prs-nv-bk",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "1",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     "4 areas \u00b7 8 metrics"
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Account review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  },
+  "back1": {
+   "step": "scope",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "What are we presenting?",
+   "rail": [
+    "now|Kentworth Biosciences",
+    "next|One slide per metric",
+    "next|4 areas \u00b7 8 metrics"
+   ],
+   "current": [
+    "scope"
+   ],
+   "nx": {
+    "t": "Continue",
+    "dis": false
+   },
+   "can": true,
+   "focus": "prs-nv-bk",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "0",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     "4 areas \u00b7 8 metrics"
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Account review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  }
+ },
+ "geometry_1440": {
+  "s1": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    172
+   ],
+   "rail": [
+    101,
+    103,
+    1238,
+    36
+   ],
+   "q": [
+    101,
+    151,
+    1206,
+    96
+   ],
+   "main": [
+    61,
+    259,
+    1318,
+    546
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1223,
+    818,
+    132,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "rails": [
+    [
+     101,
+     103,
+     410
+    ],
+    [
+     515,
+     103,
+     410
+    ],
+    [
+     929,
+     103,
+     410
+    ]
+   ]
+  },
+  "s2": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    172
+   ],
+   "rail": [
+    101,
+    103,
+    1238,
+    36
+   ],
+   "q": [
+    101,
+    151,
+    1206,
+    96
+   ],
+   "main": [
+    61,
+    259,
+    1318,
+    546
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1223,
+    817,
+    132,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "rails": [
+    [
+     101,
+     103,
+     410
+    ],
+    [
+     515,
+     103,
+     410
+    ],
+    [
+     929,
+     103,
+     410
+    ]
+   ]
+  },
+  "s3": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    172
+   ],
+   "rail": [
+    101,
+    103,
+    1238,
+    36
+   ],
+   "q": [
+    101,
+    151,
+    1206,
+    96
+   ],
+   "main": [
+    61,
+    259,
+    1318,
+    546
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1105,
+    817,
+    250,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "rails": [
+    [
+     101,
+     103,
+     410
+    ],
+    [
+     515,
+     103,
+     410
+    ],
+    [
+     929,
+     103,
+     410
+    ]
+   ]
+  },
+  "back2": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    172
+   ],
+   "rail": [
+    101,
+    103,
+    1238,
+    36
+   ],
+   "q": [
+    101,
+    151,
+    1206,
+    96
+   ],
+   "main": [
+    61,
+    259,
+    1318,
+    546
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1223,
+    818,
+    132,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "rails": [
+    [
+     101,
+     103,
+     410
+    ],
+    [
+     515,
+     103,
+     410
+    ],
+    [
+     929,
+     103,
+     410
+    ]
+   ]
+  },
+  "back1": {
+   "win": [
+    60,
+    86,
+    1320,
+    792
+   ],
+   "head": [
+    61,
+    87,
+    1318,
+    172
+   ],
+   "rail": [
+    101,
+    103,
+    1238,
+    36
+   ],
+   "q": [
+    101,
+    151,
+    1206,
+    96
+   ],
+   "main": [
+    61,
+    259,
+    1318,
+    546
+   ],
+   "dock": [
+    61,
+    805,
+    1318,
+    72
+   ],
+   "nx": [
+    1223,
+    818,
+    132,
+    48
+   ],
+   "bk": [
+    135,
+    822,
+    110,
+    40
+   ],
+   "rails": [
+    [
+     101,
+     103,
+     410
+    ],
+    [
+     515,
+     103,
+     410
+    ],
+    [
+     929,
+     103,
+     410
+    ]
+   ]
+  }
+ },
+ "header": {
+  "s1": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "0",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "",
+    ""
+   ]
+  },
+  "s2": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "1",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "One slide per metric",
+    ""
+   ]
+  },
+  "s3": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "2",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "One slide per metric",
+    "4 areas \u00b7 8 metrics"
+   ]
+  },
+  "back2": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "1",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "One slide per metric",
+    "4 areas \u00b7 8 metrics"
+   ]
+  },
+  "back1": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "0",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "One slide per metric",
+    "4 areas \u00b7 8 metrics"
+   ]
+  }
+ },
+ "rail_nav": {
+  "to3": {
+   "step": "content",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "Which metrics?",
+   "rail": [
+    "done|Kentworth Biosciences",
+    "done|One slide per metric",
+    "now|4 areas \u00b7 8 metrics"
+   ],
+   "current": [
+    "content"
+   ],
+   "nx": {
+    "t": "Start presentationEnter",
+    "dis": false
+   },
+   "can": true,
+   "focus": "pcfg-st is-now",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "2",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     "4 areas \u00b7 8 metrics"
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Account review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  },
+  "to1": {
+   "step": "scope",
+   "mode": "flow",
+   "scope": "acct",
+   "ids": null,
+   "depth": "full",
+   "pick": [
+    "bk",
+    "cp",
+    "fleet",
+    "lc",
+    "pipe",
+    "rn",
+    "svc",
+    "wl"
+   ],
+   "extra": [
+    "health",
+    "since"
+   ],
+   "wins": 1,
+   "mains": 1,
+   "docks": 1,
+   "pages": 1,
+   "outs": 0,
+   "heads": 1,
+   "title": "What are we presenting?",
+   "rail": [
+    "now|Kentworth Biosciences",
+    "next|One slide per metric",
+    "next|4 areas \u00b7 8 metrics"
+   ],
+   "current": [
+    "scope"
+   ],
+   "nx": {
+    "t": "Continue",
+    "dis": false
+   },
+   "can": true,
+   "focus": "pcfg-st is-now",
+   "navSteps": 1,
+   "hdr": {
+    "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+    "masts": 1,
+    "ctxs": 1,
+    "hls": 1,
+    "h2px": "48px",
+    "h2cut": false,
+    "gcut": false,
+    "at": "0",
+    "hlOnNow": true,
+    "fill": "none",
+    "vals": [
+     "Kentworth Biosciences",
+     "One slide per metric",
+     "4 areas \u00b7 8 metrics"
+    ]
+   },
+   "deck": {
+    "n": 17,
+    "hidden": false,
+    "inDock": true,
+    "count": 1,
+    "seq": 17,
+    "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+    "title": "Account review",
+    "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+    "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+   },
+   "rootCls": true
+  }
+ },
+ "keyboard": {
+  "step": "depth",
+  "outs": 0,
+  "still": true,
+  "focus": "prs-wz-nx",
+  "run": 0
+ },
+ "quiet_metric": {
+  "metric": "bk",
+  "before": "now|4 areas \u00b7 8 metrics",
+  "after": "now|4 areas \u00b7 7 metrics",
+  "focus": "bk",
+  "scroll_same": true,
+  "deck": [
+   17,
+   16
+  ]
+ },
+ "disabled_primary": {
+  "nx": {
+   "t": "Start presentationEnter",
+   "dis": true
+  },
+  "can": false,
+  "rail3": "now|No metric chosen"
+ },
+ "locked_rows": [
+  "CLV",
+  "Pricing",
+  "Reliability"
+ ],
+ "request_form": {
+  "rows": 3,
+  "rel": false,
+  "wins": 1,
+  "step": "content",
+  "dlg": false,
+  "preselect": "rel",
+  "send_disabled_before_reason": true,
+  "ok": "Request recorded",
+  "pick_same": true,
+  "shell_same": true
+ },
+ "start_single_full": {
+  "n": 17,
+  "ids": [
+   "cover",
+   "ov",
+   "since",
+   "health",
+   "ch-fin",
+   "bk",
+   "rn",
+   "ch-deals",
+   "pipe",
+   "wl",
+   "ch-ib",
+   "fleet",
+   "lc",
+   "cp",
+   "ch-svc",
+   "svc",
+   "close"
+  ],
+  "pcfg": false,
+  "wins": 0,
+  "slides": 1,
+  "mesh": 6,
+  "jobs": 0,
+  "barInert": false,
+  "op": "17 slides",
+  "alr": "function",
+  "scan": [],
+  "pcfr": {
+   "cls": false,
+   "strip": false
+  }
+ },
+ "stage_motion": {
+  "replay_cells_running": 6,
+  "after_next": {
+   "idx": 1,
+   "slides": 1,
+   "jobs": 0
+  }
+ },
+ "return_to_setup": {
+  "step": "content",
+  "mode": "flow",
+  "scope": "acct",
+  "ids": null,
+  "depth": "full",
+  "pick": [
+   "bk",
+   "cp",
+   "fleet",
+   "lc",
+   "pipe",
+   "rn",
+   "svc",
+   "wl"
+  ],
+  "extra": [
+   "health",
+   "since"
+  ],
+  "wins": 1,
+  "mains": 1,
+  "docks": 1,
+  "pages": 1,
+  "outs": 0,
+  "heads": 1,
+  "title": "Which metrics?",
+  "rail": [
+   "done|Kentworth Biosciences",
+   "done|One slide per metric",
+   "now|4 areas \u00b7 8 metrics"
+  ],
+  "current": [
+   "content"
+  ],
+  "nx": {
+   "t": "Start presentationEnter",
+   "dis": false
+  },
+  "can": true,
+  "focus": "pcfg-setup",
+  "navSteps": 1,
+  "hdr": {
+   "ctx": "New presentation\u00b7Internal\u00b7Registers as of 18 Aug 2026",
+   "masts": 1,
+   "ctxs": 1,
+   "hls": 1,
+   "h2px": "48px",
+   "h2cut": false,
+   "gcut": false,
+   "at": "2",
+   "hlOnNow": true,
+   "fill": "none",
+   "vals": [
+    "Kentworth Biosciences",
+    "One slide per metric",
+    "4 areas \u00b7 8 metrics"
+   ]
+  },
+  "deck": {
+   "n": 17,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 17,
+   "ids": "open:cover,ov,since,health/fin:ch-fin,bk,rn/deals:ch-deals,pipe,wl/ib:ch-ib,fleet,lc,cp/svc:ch-svc,svc/end:close",
+   "title": "Account review",
+   "tips": "Cover|Company|What moved|Account health|Finance|Bookings|Renewals|Deals|Pipeline|Win/loss|Install base|Fleet|Lifecycle|Capacity|Service|Service|Where this review is thin",
+   "label": "The deck as it will play: Account review, 17 slides. Opening 4, Finance 3, Deals 3, Install base 4, Service 2, Close 1"
+  },
+  "rootCls": true
+ },
+ "start_portfolio_brief": {
+  "deck": {
+   "n": 9,
+   "hidden": false,
+   "inDock": true,
+   "count": 1,
+   "seq": 9,
+   "ids": "open:cover,ov,p-book,p-look/fin:ch-fin/deals:ch-deals/ib:ch-ib/svc:ch-svc/end:close",
+   "title": "Portfolio brief",
+   "tips": "Cover|Company|Where the book sits|What needs a look|Finance|Deals|Install base|Service|Where this review is thin",
+   "label": "The deck as it will play: Portfolio brief, 9 slides. Opening 4, Finance 1, Deals 1, Install base 1, Service 1, Close 1"
+  },
+  "scope_ids_default": [
+   "P-002"
+  ],
+  "scope_ids": [
+   "P-002",
+   "P-008"
+  ],
+  "cfg_rail": [
+   "done|Kentworth Biosciences and Granholm Logistics",
+   "done|One slide per area",
+   "now|4 areas \u00b7 8 metrics"
+  ],
+  "n": 9,
+  "ids": [
+   "cover",
+   "ov",
+   "p-book",
+   "p-look",
+   "ch-fin",
+   "ch-deals",
+   "ch-ib",
+   "ch-svc",
+   "close"
+  ],
+  "port": true,
+  "accounts": 2,
+  "slides": 1,
+  "wins": 0,
+  "scan": []
+ },
+ "quick_deck_terr_brief": {
+  "n": 9,
+  "mode": "stage",
+  "scope": "terr"
+ },
+ "welcome": {
+  "step": "welcome",
+  "wins": 0,
+  "pcfg": false,
+  "order": [
+   "prs-wz-top",
+   "prs-wz-main",
+   "prs-wz-dock"
+  ]
+ },
+ "scan_flow": [],
+ "viewports": {
+  "1440x900": {
+   "scope": {
+    "bad": [],
+    "geo": {
+     "win": [
+      60,
+      86,
+      1320,
+      792
+     ],
+     "head": [
+      61,
+      87,
+      1318,
+      172
+     ],
+     "rail": [
+      101,
+      103,
+      1238,
+      36
+     ],
+     "q": [
+      101,
+      151,
+      1206,
+      96
+     ],
+     "main": [
+      61,
+      259,
+      1318,
+      546
+     ],
+     "dock": [
+      61,
+      805,
+      1318,
+      72
+     ],
+     "nx": [
+      1223,
+      818,
+      132,
+      48
+     ],
+     "bk": [
+      135,
+      822,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       101,
+       103,
+       410
+      ],
+      [
+       515,
+       103,
+       410
+      ],
+      [
+       929,
+       103,
+       410
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 699,
+     "title": true,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      681,
+      143,
+      1379,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       101,
+       103,
+       1339,
+       139
+      ]
+     },
+     "ol": [
+      101,
+      103,
+      1339,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 581.265625,
+      "note": 639.078125
+     },
+     "AA": {
+      "h2": 16.54,
+      "note": 6.73
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "",
+      ""
+     ],
+     "head": [
+      61,
+      87,
+      1379,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       111,
+       110,
+       133,
+       132
+      ],
+      [
+       525,
+       110,
+       547,
+       132
+      ],
+      [
+       939,
+       110,
+       961,
+       132
+      ]
+     ]
+    }
+   },
+   "depth": {
+    "bad": [],
+    "geo": {
+     "win": [
+      60,
+      86,
+      1320,
+      792
+     ],
+     "head": [
+      61,
+      87,
+      1318,
+      172
+     ],
+     "rail": [
+      101,
+      103,
+      1238,
+      36
+     ],
+     "q": [
+      101,
+      151,
+      1206,
+      96
+     ],
+     "main": [
+      61,
+      259,
+      1318,
+      546
+     ],
+     "dock": [
+      61,
+      805,
+      1318,
+      72
+     ],
+     "nx": [
+      1223,
+      818,
+      132,
+      48
+     ],
+     "bk": [
+      135,
+      822,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       101,
+       103,
+       410
+      ],
+      [
+       515,
+       103,
+       410
+      ],
+      [
+       929,
+       103,
+       410
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 732,
+     "title": true,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      681,
+      143,
+      1379,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       101,
+       103,
+       1339,
+       139
+      ]
+     },
+     "ol": [
+      101,
+      103,
+      1339,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 545.578125,
+      "note": 626.875
+     },
+     "AA": {
+      "h2": 16.59,
+      "note": 6.74
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      ""
+     ],
+     "head": [
+      61,
+      87,
+      1379,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       111,
+       110,
+       133,
+       132
+      ],
+      [
+       525,
+       110,
+       547,
+       132
+      ],
+      [
+       939,
+       110,
+       961,
+       132
+      ]
+     ]
+    }
+   },
+   "content": {
+    "bad": [],
+    "geo": {
+     "win": [
+      60,
+      86,
+      1320,
+      792
+     ],
+     "head": [
+      61,
+      87,
+      1318,
+      172
+     ],
+     "rail": [
+      101,
+      103,
+      1238,
+      36
+     ],
+     "q": [
+      101,
+      151,
+      1206,
+      96
+     ],
+     "main": [
+      61,
+      259,
+      1318,
+      546
+     ],
+     "dock": [
+      61,
+      805,
+      1318,
+      72
+     ],
+     "nx": [
+      1105,
+      818,
+      250,
+      48
+     ],
+     "bk": [
+      135,
+      822,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       101,
+       103,
+       410
+      ],
+      [
+       515,
+       103,
+       410
+      ],
+      [
+       929,
+       103,
+       410
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 579,
+     "title": true,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      681,
+      143,
+      1379,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       101,
+       103,
+       1339,
+       139
+      ]
+     },
+     "ol": [
+      101,
+      103,
+      1339,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 399.953125,
+      "note": 635.8125
+     },
+     "AA": {
+      "h2": 16.82,
+      "note": 6.74
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      61,
+      87,
+      1379,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       111,
+       110,
+       133,
+       132
+      ],
+      [
+       525,
+       110,
+       547,
+       132
+      ],
+      [
+       939,
+       110,
+       961,
+       132
+      ]
+     ]
+    }
+   }
+  },
+  "1280x800": {
+   "scope": {
+    "bad": [],
+    "geo": {
+     "win": [
+      32,
+      86,
+      1216,
+      692
+     ],
+     "head": [
+      33,
+      87,
+      1214,
+      172
+     ],
+     "rail": [
+      73,
+      103,
+      1134,
+      36
+     ],
+     "q": [
+      73,
+      151,
+      1102,
+      96
+     ],
+     "main": [
+      33,
+      259,
+      1214,
+      446
+     ],
+     "dock": [
+      33,
+      705,
+      1214,
+      72
+     ],
+     "nx": [
+      1091,
+      718,
+      132,
+      48
+     ],
+     "bk": [
+      107,
+      722,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       73,
+       103,
+       375
+      ],
+      [
+       452,
+       103,
+       375
+      ],
+      [
+       832,
+       103,
+       375
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 595,
+     "title": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      653,
+      143,
+      1247,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       73,
+       103,
+       1207,
+       139
+      ]
+     },
+     "ol": [
+      73,
+      103,
+      1207,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 553.265625,
+      "note": 611.078125
+     },
+     "AA": {
+      "h2": 16.47,
+      "note": 6.7
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      33,
+      87,
+      1247,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       83,
+       110,
+       105,
+       132
+      ],
+      [
+       462.3,
+       110,
+       484.3,
+       132
+      ],
+      [
+       841.7,
+       110,
+       863.7,
+       132
+      ]
+     ]
+    }
+   },
+   "depth": {
+    "bad": [],
+    "geo": {
+     "win": [
+      32,
+      86,
+      1216,
+      692
+     ],
+     "head": [
+      33,
+      87,
+      1214,
+      172
+     ],
+     "rail": [
+      73,
+      103,
+      1134,
+      36
+     ],
+     "q": [
+      73,
+      151,
+      1102,
+      96
+     ],
+     "main": [
+      33,
+      259,
+      1214,
+      446
+     ],
+     "dock": [
+      33,
+      705,
+      1214,
+      72
+     ],
+     "nx": [
+      1091,
+      718,
+      132,
+      48
+     ],
+     "bk": [
+      107,
+      722,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       73,
+       103,
+       375
+      ],
+      [
+       452,
+       103,
+       375
+      ],
+      [
+       832,
+       103,
+       375
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 628,
+     "title": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      653,
+      143,
+      1247,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       73,
+       103,
+       1207,
+       139
+      ]
+     },
+     "ol": [
+      73,
+      103,
+      1207,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 517.578125,
+      "note": 598.875
+     },
+     "AA": {
+      "h2": 16.53,
+      "note": 6.71
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      33,
+      87,
+      1247,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       83,
+       110,
+       105,
+       132
+      ],
+      [
+       462.3,
+       110,
+       484.3,
+       132
+      ],
+      [
+       841.7,
+       110,
+       863.7,
+       132
+      ]
+     ]
+    }
+   },
+   "content": {
+    "bad": [],
+    "geo": {
+     "win": [
+      32,
+      86,
+      1216,
+      692
+     ],
+     "head": [
+      33,
+      87,
+      1214,
+      172
+     ],
+     "rail": [
+      73,
+      103,
+      1134,
+      36
+     ],
+     "q": [
+      73,
+      151,
+      1102,
+      96
+     ],
+     "main": [
+      33,
+      259,
+      1214,
+      446
+     ],
+     "dock": [
+      33,
+      705,
+      1214,
+      72
+     ],
+     "nx": [
+      973,
+      718,
+      250,
+      48
+     ],
+     "bk": [
+      107,
+      722,
+      110,
+      40
+     ],
+     "rails": [
+      [
+       73,
+       103,
+       375
+      ],
+      [
+       452,
+       103,
+       375
+      ],
+      [
+       832,
+       103,
+       375
+      ]
+     ]
+    },
+    "deck": {
+     "shown": true,
+     "w": 475,
+     "title": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": [
+      653,
+      143,
+      1247,
+      258
+     ],
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       73,
+       103,
+       1207,
+       139
+      ]
+     },
+     "ol": [
+      73,
+      103,
+      1207,
+      139
+     ],
+     "tx": {
+      "ctx": null,
+      "h2": 371.953125,
+      "note": 607.8125
+     },
+     "AA": {
+      "h2": 16.78,
+      "note": 6.7
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      33,
+      87,
+      1247,
+      259
+     ],
+     "ctxBox": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "marks": [
+      [
+       83,
+       110,
+       105,
+       132
+      ],
+      [
+       462.3,
+       110,
+       484.3,
+       132
+      ],
+      [
+       841.7,
+       110,
+       863.7,
+       132
+      ]
+     ]
+    }
+   }
+  },
+  "390x800": {
+   "scope": {
+    "bad": [],
+    "geo": {
+     "win": [
+      8,
+      76,
+      374,
+      716
+     ],
+     "head": [
+      9,
+      77,
+      372,
+      214
+     ],
+     "rail": [
+      25,
+      95,
+      340,
+      36
+     ],
+     "q": [
+      25,
+      179,
+      340,
+      98
+     ],
+     "main": [
+      9,
+      291,
+      372,
+      436
+     ],
+     "dock": [
+      9,
+      727,
+      372,
+      64
+     ],
+     "nx": [
+      246,
+      736,
+      113,
+      48
+     ],
+     "bk": [
+      71,
+      740,
+      29,
+      40
+     ],
+     "rails": [
+      [
+       25,
+       95,
+       111
+      ],
+      [
+       140,
+       95,
+       111
+      ],
+      [
+       254,
+       95,
+       111
+      ]
+     ]
+    },
+    "deck": {
+     "shown": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": null,
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       25,
+       95,
+       365,
+       131
+      ]
+     },
+     "ol": [
+      25,
+      95,
+      365,
+      131
+     ],
+     "tx": {
+      "ctx": 343.734375,
+      "h2": 325.171875,
+      "note": 360.9375
+     },
+     "AA": {
+      "ctx": 5.01,
+      "h2": 15.83,
+      "note": 6.43
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      9,
+      77,
+      381,
+      290.7
+     ],
+     "ctxBox": [
+      25,
+      157,
+      365,
+      173
+     ],
+     "marks": [
+      [
+       31,
+       104,
+       51,
+       124
+      ],
+      [
+       145.7,
+       104,
+       165.7,
+       124
+      ],
+      [
+       260.3,
+       104,
+       280.3,
+       124
+      ]
+     ]
+    }
+   },
+   "depth": {
+    "bad": [],
+    "geo": {
+     "win": [
+      8,
+      76,
+      374,
+      716
+     ],
+     "head": [
+      9,
+      77,
+      372,
+      214
+     ],
+     "rail": [
+      25,
+      95,
+      340,
+      36
+     ],
+     "q": [
+      25,
+      179,
+      340,
+      98
+     ],
+     "main": [
+      9,
+      291,
+      372,
+      436
+     ],
+     "dock": [
+      9,
+      727,
+      372,
+      64
+     ],
+     "nx": [
+      246,
+      736,
+      113,
+      48
+     ],
+     "bk": [
+      71,
+      740,
+      29,
+      40
+     ],
+     "rails": [
+      [
+       25,
+       95,
+       111
+      ],
+      [
+       140,
+       95,
+       111
+      ],
+      [
+       254,
+       95,
+       111
+      ]
+     ]
+    },
+    "deck": {
+     "shown": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": null,
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       25,
+       95,
+       365,
+       131
+      ]
+     },
+     "ol": [
+      25,
+      95,
+      365,
+      131
+     ],
+     "tx": {
+      "ctx": 343.734375,
+      "h2": 302.875,
+      "note": 343.5
+     },
+     "AA": {
+      "ctx": 5.01,
+      "h2": 15.91,
+      "note": 6.45
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      9,
+      77,
+      381,
+      290.7
+     ],
+     "ctxBox": [
+      25,
+      157,
+      365,
+      173
+     ],
+     "marks": [
+      [
+       31,
+       104,
+       51,
+       124
+      ],
+      [
+       145.7,
+       104,
+       165.7,
+       124
+      ],
+      [
+       260.3,
+       104,
+       280.3,
+       124
+      ]
+     ]
+    }
+   },
+   "content": {
+    "bad": [],
+    "geo": {
+     "win": [
+      8,
+      76,
+      374,
+      716
+     ],
+     "head": [
+      9,
+      77,
+      372,
+      214
+     ],
+     "rail": [
+      25,
+      95,
+      340,
+      36
+     ],
+     "q": [
+      25,
+      179,
+      340,
+      98
+     ],
+     "main": [
+      9,
+      291,
+      372,
+      436
+     ],
+     "dock": [
+      9,
+      727,
+      372,
+      64
+     ],
+     "nx": [
+      197,
+      736,
+      163,
+      48
+     ],
+     "bk": [
+      71,
+      740,
+      29,
+      40
+     ],
+     "rails": [
+      [
+       25,
+       95,
+       111
+      ],
+      [
+       140,
+       95,
+       111
+      ],
+      [
+       254,
+       95,
+       111
+      ]
+     ]
+    },
+    "deck": {
+     "shown": false,
+     "bad": []
+    },
+    "surf": {
+     "cf": null,
+     "planes": "51,52,53,54,55,56",
+     "k": "scale(0.0580063)",
+     "strokes": 0,
+     "cfs": 1,
+     "plate": {
+      "bg": "color(srgb 0.948627 0.984706 0.998824)",
+      "rail": [
+       25,
+       95,
+       365,
+       131
+      ]
+     },
+     "ol": [
+      25,
+      95,
+      365,
+      131
+     ],
+     "tx": {
+      "ctx": 343.734375,
+      "h2": 211.859375,
+      "note": 341.46875
+     },
+     "AA": {
+      "ctx": 5.01,
+      "h2": 16.24,
+      "note": 6.46
+     },
+     "vals": [
+      "EMEA \u00b7 France",
+      "One slide per area",
+      "4 areas \u00b7 8 metrics"
+     ],
+     "head": [
+      9,
+      77,
+      381,
+      290.7
+     ],
+     "ctxBox": [
+      25,
+      157,
+      365,
+      173
+     ],
+     "marks": [
+      [
+       31,
+       104,
+       51,
+       124
+      ],
+      [
+       145.7,
+       104,
+       165.7,
+       124
+      ],
+      [
+       260.3,
+       104,
+       280.3,
+       124
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "transition_animations": {
+  "out": [
+   "pcfg-out 0.16s"
+  ],
+  "inn": [
+   "pcfg-in 0.2s"
+  ]
+ },
+ "reduced": {
+  "step": "depth",
+  "outs": 0,
+  "anims": 0
+ },
+ "inputs_unchanged": true,
+ "dev_md5": "b71355b7e9ca81af4509e5f81fc36bc5",
+ "scope": "DEV sales.dm demo policy, Kentworth P-002 (+P-008 portfolio); focused setup header + connected-window regression; no 83/70 sweep"
+}

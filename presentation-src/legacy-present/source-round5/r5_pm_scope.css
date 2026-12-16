@@ -1,0 +1,24 @@
+/* Approved local Step 1: Focus lens. Native scope buttons and details remain authoritative. */
+.prs .prs-scf .prs-wz-sh { max-width:1000px; }
+.prs .prs-scf .prs-wz-sh h2 { font-size:44px; line-height:1.05; letter-spacing:-.03em; color:#121317; }
+.prs .prs-scf .prs-wz-sh > p:last-child { max-width:960px; font-size:17px; line-height:1.5; color:#3C3F47; }
+.prs .prs-scf .prs-wz-sh > .prs-eb { font-size:12px; letter-spacing:.02em; text-transform:none; color:#596670; }
+.prs .prs-scf[data-scope=acct] .prs-wz-opts { grid-template-columns:1.8fr 1fr 1fr; }
+.prs .prs-scf[data-scope=multi] .prs-wz-opts { grid-template-columns:1fr 1.8fr 1fr; }
+.prs .prs-scf[data-scope=terr] .prs-wz-opts { grid-template-columns:1fr 1fr 1.8fr; }
+.prs .prs-scf .prs-wz-opts { margin-top:26px; }
+.prs .prs-scf .prs-wz-opt { padding:22px; border-width:1px; border-radius:20px; background:#FFFFFF; }
+.prs .prs-scf .prs-wz-opt.on { border-color:var(--prs-brand); background:#EDF5F9; }
+.prs .prs-scf .prs-wz-ov { height:170px; background:none; }
+.prs .prs-scf .prs-wz-opt.on .prs-wz-vz { width:310px; }
+.prs .prs-scf .prs-wz-opt > b { font-size:22px; }
+.prs .prs-scf .prs-wz-opt.on > b { font-size:30px; }
+.prs .prs-scf .prs-wz-os { font-size:14px; color:#3C3F47; }
+.prs .prs-scf .prs-wz-opt.on > .prs-wz-os { font-size:18px; }
+.prs .prs-scf .prs-wz-opt > small { font:400 12px var(--prs-sans); letter-spacing:0; color:#596670; }
+@media (max-width:640px) {
+  .prs .prs-scf .prs-wz-sh h2 { font-size:35px; }
+  .prs .prs-scf .prs-wz-opts { grid-template-columns:minmax(0,1fr) !important; }
+  .prs .prs-scf .prs-wz-opt > small { white-space:normal; }
+}
+@media (prefers-reduced-motion:reduce) { .prs-scf * { animation:none !important; transition:none !important; } }
