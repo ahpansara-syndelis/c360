@@ -1,0 +1,51 @@
+/* R7X:BEGIN · Round 7 mockup, 18 Dec (night) · polish pass on Financials › Bookings after the design-kit review.
+   Styles only; no markup, script or figure changes. It applies only while the Bookings page is on screen (the page
+   carries the five-questions rail, .r7q-rail; Renewals and CLV share .r3bk, so that is not the test), so every other tab is
+   exactly as it was. What it does, and why:
+     1 one ink        the page body's warm grey-brown text and lines move to the cool Blueprint ink that the frame, banner and
+                      dock already use. Chart and status colours are not touched.
+     2 one type set   the "Every booking" section re-declared Archivo and Geist Mono for itself; it now takes the theme's own
+                      Familjen Grotesk and Space Mono like the rest of the page.
+     3 KPI row        the same five figures, set as the first thing read: larger numerals, captions in the text face at a
+                      readable size, a hairline between figures.
+     4 one corner     controls, tags and cards take one crisp 2px corner (they had nine sizes from 2px to 16px and pills);
+                      bar tops take 3px.
+     5 tighter table  rows of "Every booking" lose 8px of height each.
+   To undo the whole pass, remove this block. */
+@media screen {
+/* 1 · one ink: the neutrals, wherever they are declared */
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail),
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) :is(.pl2, .pl2-themed, .pl4, .r3bk, .r3bkt, #panel, #rechead, #scope) {
+  --ink:#0E2238; --ink-2:#2C4159; --ink-3:#566B82; --c-ink:#0E2238; --c-ink2:#2C4159; --c-ink-soft:#627990;
+  --hair:#DCE2EA; --rule:#DCE2EA; --rule-2:#DCE2EA; --hair-strong:#8497AB; --r7p-rule:#E1E6ED;
+  --r7h-ink:#0E2238; --r7h-ink2:#2C4159; --r7h-ink3:#566B82; --r7h-hair:14,34,56;
+  --r7p-sel:#0E2238; --r7p-t:74,96,121; --r7p-soft:rgba(74,96,121,.09); --r7p-soft2:rgba(74,96,121,.17); --r7p-fade:rgba(74,96,121,.09);
+  --link:#0E2238; --chart-ink:#0E2238; --ink-accent:#4A6079; --live:#566B82;
+  --select:#0E2238; --select-2:#0E2238; --select-deep:#0E2238; --select-edge:#0E2238; --chrome:#0E2238; --chrome-fg:#0E2238; --chrome-sunk:#0E2238; --plate:#0E2238; --accent:#0E2238; --series-1:#0E2238; --d-ash:#0E2238;
+  --mark:#2C4159; --series-2:#2C4159; --series-3:#2C4159; --chart-1:#2C4159;
+}
+/* 2 · one type set */
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) body,
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) :is(.pl4, .r3bkt) {
+  --font-sans:'Familjen Grotesk','Noto Sans',Helvetica,Arial,sans-serif; --display:'Familjen Grotesk','Noto Sans',Helvetica,Arial,sans-serif;
+  --font-mono:'Space Mono',ui-monospace,'SF Mono',Menlo,monospace; --mono:'Space Mono',ui-monospace,'SF Mono',Menlo,monospace;
+}
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) body { font-family:'Familjen Grotesk','Noto Sans',Helvetica,Arial,sans-serif; }
+/* 3 · the KPI row */
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis { gap:0 !important; margin-top:6px; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi { padding:6px 22px 8px 22px !important; border-left:1px solid var(--hair) !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi:first-child { padding-left:0 !important; border-left:0 !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-v { font:650 31px/1 var(--font-sans) !important; letter-spacing:-.9px !important; color:var(--ink) !important; font-variant-numeric:tabular-nums; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-v :is(.pl4-cur, .pl4-unit) { font:inherit !important; letter-spacing:inherit !important; color:inherit !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-k { display:block; margin-top:9px !important; font:500 12.5px/1.35 var(--font-sans) !important; letter-spacing:0 !important; text-transform:none !important; color:var(--ink-2) !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-s { margin-top:3px !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-s, html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-s span { font:400 12px/1.5 var(--font-sans) !important; letter-spacing:0 !important; color:var(--ink-3) !important; text-wrap:pretty; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-kpis .pl4-kpi-s .pl4-delta { font:600 12px/1.5 var(--font-sans) !important; letter-spacing:0 !important; white-space:nowrap; }
+/* 4 · one corner */
+html.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) :is(.pl4-seg, .pl4-seg > button, .ts-sub, .r3bkt-sel, .pl4-search, .pl4-export, .pl4-pager button, .pl4-pg-i, .r3-reset, .r7q-ai, .r3-bkq-card-in, .pl4-dt-pill, .r3-q-tag, .r3-bkq-mock, #search) { border-radius:2px !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) :is(.r3-bkq-fill, .r3-bkq-ghost, .r3-bkq-glass) { border-radius:3px 3px 0 0 !important; }
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-col > .r7q-seg:nth-last-child(2) { border-radius:3px 3px 0 0 !important; }
+/* 5 · a tighter table */
+html.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row > td { padding-top:7px !important; padding-bottom:7px !important; }
+}
+/* R7X:END */

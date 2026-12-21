@@ -1,0 +1,45 @@
+/* R7N:BEGIN · Round 7 mockup, 21 Dec · a tidy-up of the header and navigation, same design (Ankur: "current version, improve it a bit").
+   Styles only; no markup, script or figure changes. On every section of the themed account pages. What it does, and why:
+     1 the dock says what it is   each icon carries its section's name (the page's own label for the button), so nothing has to be
+                                  pointed at to be understood; the dock grows from 52 to 68 px wide to hold the names.
+     2 square, like the page      the dock, its marker, its menu and the menu's rows take the page's 2 px corner (they were 9 and
+                                  13 px, the only round objects left on the page).
+     3 the menu's pages           a section's pages sit apart as links, without commas; the open page is bold with an orange line.
+     4 the search is a field      it was a white box on a white header; it is now a pale grey field with the page's corner. It
+                                  still opens with "/" and turns white with the orange ring when in use.
+   Remove this block and the page is exactly the motion build of 20 Dec. */
+@media screen {
+/* ── 1, 2 · the dock ── */
+html.r7b[data-theme="everpure"] #r7b-dock { left:calc(50% - 640px - 74px); width:68px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-dk { padding:5px; gap:4px; border-radius:2px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-it { width:58px; height:52px; flex-direction:column; gap:6px; border-radius:2px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-it::after { content:attr(aria-label); font:500 10.5px/1 var(--font-sans); letter-spacing:.1px; color:#4A6079; white-space:nowrap; transition:color .2s ease; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-it:hover::after, html.r7b[data-theme="everpure"] #r7b-dock .r7b-it:focus-visible::after { color:#0E2238; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-it[aria-current="page"]::after { color:#fff; font-weight:600; transition-delay:.12s; }
+html.r7m.r7b[data-theme="everpure"][data-theme] #r7b-dock :is(.r7m-mark, .r7m-hov) { left:5px; width:58px; height:52px; border-radius:2px; }
+/* ── 2, 3 · its menu ── */
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-fly { left:68px; top:-10px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-fl { width:328px; border-radius:2px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-row { padding:10px 11px 11px; border-radius:2px; }
+html.r7m.r7b[data-theme="everpure"][data-theme] #r7b-dock .r7m-fhov { border-radius:2px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-nm { font-size:15px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-subs { margin-top:4px; }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-subs:has(.r7b-sub) { font-size:0; }                      /* the commas between the links */
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-sub { display:inline-block; margin-right:14px; padding-bottom:3px; font:400 13px/1.3 var(--font-sans); }
+html.r7b[data-theme="everpure"] #r7b-dock .r7b-sub.on { font-weight:600; color:#0E2238; box-shadow:inset 0 -2px 0 #FF7023; }
+/* ── 4 · the search field ── */
+html.r7b.r7h[data-theme="everpure"][data-theme][data-theme] #topbar #searchwrap { height:40px !important; }
+html.r7b.r7h[data-theme="everpure"][data-theme][data-theme] #topbar #search { border-radius:2px !important; -webkit-backdrop-filter:none; backdrop-filter:none; font-size:14.5px !important; transition:background-color .15s ease; }
+html.r7b.r7h[data-theme="everpure"][data-theme][data-theme] #topbar #search:not(:focus) { background:#F1F3F6 !important; border-color:transparent !important; box-shadow:none !important; }
+html.r7b.r7h[data-theme="everpure"][data-theme][data-theme] #topbar #search:hover:not(:focus) { background:#E9EDF2 !important; }
+html.r7b.r7h[data-theme="everpure"][data-theme][data-theme] #topbar #search::placeholder { color:#566B82 !important; }
+html.r7b.r7h[data-theme="everpure"][data-theme] #topbar #searchwrap::after { border-radius:2px; border-color:#D5DBE3; background:#fff; color:#566B82; }
+/* ── under 1,440 px the page makes room for the wider dock ── */
+@media (max-width:1439px) {
+  html.r7b.r7h[data-theme="everpure"][data-theme] #shell { margin-left:84px !important; }
+  html.r7b.r7h[data-theme="everpure"][data-theme] .ep-foot::before { left:-84px; }
+  html.r7b[data-theme="everpure"][data-theme] #r7b-dock { left:8px; }
+  html.r7b[data-theme="everpure"][data-theme] .ep-strip { left:calc(84px + var(--sheet-edge)) !important; width:min(calc(var(--sheet-max) - 2 * var(--sheet-edge)), calc(100vw - 96px)) !important; }
+}
+}
+/* R7N:END */

@@ -1,0 +1,127 @@
+/* R7M:BEGIN · Round 7 mockup, 20 Dec · the motion layer.
+   Ankur: hover and press feedback was "very basic, old school"; he asked for motion that gives the page an awesome feel.
+   Motion thesis (design-kit, animate.md; this is a working screen, so motion serves feedback, state and continuity):
+     focal moment   the dock. A navy marker glides to the section you choose, a pale highlight follows the pointer between
+                    icons, and each icon acts out its own meaning for a moment (tiles pop, bars grow, a deal drops through the
+                    funnel, the layers part, the lifebuoy turns).
+     continuity     selections slide instead of jumping: the open tab on the banner, the 12/36/60 switch, the table's filter.
+     feedback       a line draws across a question before you press it, rows get a marker, bars answer the pointer, buttons
+                    give under a press.
+     budget         transform, opacity and colour only; no loops; nothing waits on page load. With "reduce motion" set,
+                    movement is removed and colour and opacity changes stay.
+   The dock, its menu, the banner tabs and the banner's emblem behave this way on every section. The in-page effects apply
+   only while Bookings is on screen (the five-questions rail is the test), like the polish pass. The rules take effect only
+   after r7m.js has run (it sets .r7m), so a failed script leaves the page exactly as it was. */
+html.r7m { --r7m-out:cubic-bezier(.16,1,.3,1); --r7m-std:cubic-bezier(.3,0,.2,1); }
+@media screen {
+/* ── 1 · the dock ── */
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-dk { position:relative; isolation:isolate; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-it { position:relative; z-index:2; background:transparent !important; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-it svg { color:#1F6FBF; transition:stroke .22s ease, color .22s ease, transform .14s var(--r7m-out); }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-it[aria-current="page"] svg { stroke:#fff; color:#fff; transition-delay:.12s, .12s, 0s; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-it:active svg { transform:scale(.84); }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7m-mark, .r7m-hov) { position:absolute; left:6px; top:0; width:40px; height:40px; border-radius:9px; pointer-events:none; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7m-mark { z-index:1; background:#0E2238; box-shadow:0 3px 9px rgba(14,34,56,.26); transition:opacity .2s ease; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7m-hov { z-index:0; background:#EAF2FB; opacity:0; transition:transform .26s var(--r7m-out), opacity .16s ease; }
+/* its menu: arrives from the dock, its rows one after another; leaves at once */
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-fly { transform-origin:0 34px; transform:translateX(-10px) scale(.965); transition:opacity .12s ease, transform .12s ease, visibility 0s linear .12s; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock:hover .r7b-fly, html.r7m.r7b[data-theme="everpure"] #r7b-dock:focus-within .r7b-fly { transform:none; transition:opacity .2s ease .07s, transform .34s var(--r7m-out) .07s, visibility 0s linear .07s; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-fl { position:relative; isolation:isolate; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-row { position:relative; z-index:1; opacity:0; transform:translateX(-8px); transition:opacity .1s ease, transform .1s ease; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock:hover .r7b-row, html.r7m.r7b[data-theme="everpure"] #r7b-dock:focus-within .r7b-row { opacity:1; transform:none; transition:opacity .26s ease calc(100ms + var(--j, 0) * 34ms), transform .42s var(--r7m-out) calc(100ms + var(--j, 0) * 34ms); }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7m-fhov { position:absolute; z-index:0; left:8px; right:8px; top:0; height:40px; border-radius:9px; background:rgba(31,111,191,.085); opacity:0; pointer-events:none; transition:transform .26s var(--r7m-out), height .26s var(--r7m-out), opacity .16s ease; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock .r7b-row > svg { color:#1F6FBF; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-nm, .r7b-sub) { background:linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition:background-size .24s var(--r7m-out), color .15s ease; }
+html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-nm, .r7b-sub):hover { text-decoration:none; background-size:100% 1px; color:#0E2238; }
+/* the icons: each acts out its meaning once when pointed at (in the dock or in the menu) */
+html.r7m.r7b[data-theme="everpure"] #r7b-dock svg .dp { fill:currentColor; stroke:none; opacity:0; }
+@media (prefers-reduced-motion: no-preference) {
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock svg :is(.t1, .t2, .t3, .t4, .l1, .l3, .dp) { transform-box:fill-box; transform-origin:50% 50%; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock svg :is(.b1, .b2, .b3) { transform-box:fill-box; transform-origin:50% 100%; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock svg .rot { transform-box:view-box; transform-origin:50% 50%; transition:transform .62s var(--r7m-out); }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock svg :is(.l1, .l3) { transition:transform .34s var(--r7m-out); }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .t1 { animation:r7m-pop .44s var(--r7m-out) both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .t2 { animation:r7m-pop .44s var(--r7m-out) .05s both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .t4 { animation:r7m-pop .44s var(--r7m-out) .1s both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .t3 { animation:r7m-pop .44s var(--r7m-out) .15s both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .b1 { animation:r7m-grow .48s var(--r7m-out) both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .b2 { animation:r7m-grow .48s var(--r7m-out) .07s both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .b3 { animation:r7m-grow .48s var(--r7m-out) .14s both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .dp { animation:r7m-drop .66s cubic-bezier(.45,0,.6,1) both; }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .l1 { transform:translateY(-1.4px); }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .l3 { transform:translateY(1.4px); }
+  html.r7m.r7b[data-theme="everpure"] #r7b-dock :is(.r7b-it:hover, .r7b-it:focus-visible, .r7b-row:hover) svg .rot { transform:rotate(45deg); }
+}
+@keyframes r7m-pop { 0% { transform:scale(1); } 40% { transform:scale(.58); } 100% { transform:scale(1); } }
+@keyframes r7m-grow { 0% { transform:scaleY(.2); } 100% { transform:scaleY(1); } }
+@keyframes r7m-drop { 0% { transform:translateY(-1px); opacity:0; } 18% { opacity:1; } 76% { opacity:1; } 100% { transform:translateY(9.6px); opacity:0; } }
+
+/* ── 2 · the tabs on the banner: the open tab is a sheet that slides; a line draws across a tab you point at ── */
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs > .viewtab { position:relative; z-index:1; transition:color .16s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs > .viewtab::after { content:'' !important; display:block !important; position:absolute; left:0; right:0; top:0; height:2px; background:var(--r7b-orange, #FF7023); opacity:.5; transform:scaleX(0); transform-origin:0 50%; transition:transform .16s ease; pointer-events:none; }
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs > .viewtab:not([aria-selected="true"]):hover::after { transform:scaleX(1); transition:transform .34s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs > .viewtab[aria-selected="true"]::after { display:none !important; }
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs.r7m-has > .viewtab[aria-selected="true"] { background:transparent !important; border-color:transparent !important; box-shadow:none !important; }
+html.r7m.r7b.r7h[data-theme="everpure"] #shell #panel > .viewtabs > .r7m-thumb { position:absolute; z-index:0; left:0; top:0; box-sizing:border-box; background:#fff; border:1px solid var(--r7b-rule, #C9D8EA); border-bottom-color:#fff; box-shadow:inset 0 2px 0 var(--r7b-orange, #FF7023); pointer-events:none; }
+
+/* ── 3 · switches: the chosen option is a block that slides (Bookings only) ── */
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-seg.r7m-has { position:relative; isolation:isolate; }
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-seg.r7m-has > button { position:relative; z-index:1; transition:color .2s ease, background-color .14s ease, transform .1s ease !important; }
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-seg.r7m-has > button[aria-pressed="true"] { background:transparent !important; box-shadow:none !important; }
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell .pl4-seg > .r7m-thumb { position:absolute; z-index:0; left:0; top:0; border-radius:2px; background:var(--r7p-sel, #0E2238); pointer-events:none; }
+html.r7m #shell .r7m-thumb.r7m-move { transition:transform .38s var(--r7m-out), width .38s var(--r7m-out); }
+
+/* ── 4 · the question row: a line in the question's colour draws across before you press (no shading, as George asked) ── */
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab::after { content:''; position:absolute; left:0; right:0; top:-1.5px; height:4px; background:var(--qc, #1F6FBF); opacity:.36; transform:scaleX(0); transform-origin:0 50%; transition:transform .16s ease; pointer-events:none; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab:not([aria-selected="true"]):hover::after { transform:scaleX(1); transition:transform .4s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab .r7q-ic { transition:transform .3s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab:not([aria-selected="true"]):hover .r7q-ic { transform:translateY(-2px) scale(1.12); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab .r7q-tq { transition:color .16s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab :is(.r7q-qq, .r7q-ta) { transition:translate .1s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) #r3-qs.r7q-on .r7q-tab:not([aria-selected="true"]):active :is(.r7q-qq, .r7q-ta) { translate:0 1px; }
+
+/* ── 5 · the first chart: the bar you point at brightens and its figures lift (the page already steps the others back) ── */
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3-bkq-col .r3-bkq-fill { transition:filter .2s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) button.r3-bkq-col:hover .r3-bkq-fill { filter:brightness(1.07) saturate(1.08); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3-bkq-col :is(.r3-bkq-v, .r3-bkq-pv) { transition:translate .28s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) button.r3-bkq-col:hover .r3-bkq-v { translate:0 -3px; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) button.r3-bkq-col:hover .r3-bkq-pv { translate:0 -2px; }
+
+/* ── 6 · tables: a cool wash, a marker that grows at the row's edge, the row's dot and small bars answer ── */
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody tr[data-dim] > td { transition:background-color .14s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody tr[data-dim]:hover > td, html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody tr.r7q-hot > td { background:rgba(74,96,121,.065) !important; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody tr[data-dim] :is(.r7q-sq, .r7q-sw) { transition:transform .26s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) :is(.r7q-sq, .r7q-sw) { transform:scale(1.32); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl .r7q-spk > i { transform-origin:50% 100%; transition:transform .3s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i { transform:scaleY(1.16); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i:nth-child(2) { transition-delay:.025s; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i:nth-child(3) { transition-delay:.05s; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i:nth-child(4) { transition-delay:.075s; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i:nth-child(5) { transition-delay:.1s; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r7q-tbl tbody :is(tr[data-dim]:hover, tr.r7q-hot) .r7q-spk > i:nth-child(n+6) { transition-delay:.125s; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row { transition:background-color .14s ease; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row:hover, html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row:focus-visible { background:rgba(74,96,121,.06) !important; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row > td.r3bkt-bk { position:relative; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row > td.r3bkt-bk::before { content:''; position:absolute; left:-12px; top:10px; bottom:10px; width:2px; background:#0E2238; transform:scaleY(0); transition:transform .14s ease; pointer-events:none; }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row:is(:hover, :focus-visible) > td.r3bkt-bk::before { transform:scaleY(1); transition:transform .3s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row .pl4-dt-dot { transition:transform .26s var(--r7m-out); }
+html.r7m.r7b.r7h[data-theme="everpure"]:has(#panel .r7q-rail) .r3bkt-tbl tr.r3bkt-row:hover .pl4-dt-dot { transform:scale(1.4); }
+
+/* ── 7 · buttons, selects and the pager give a little under a press ── */
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell :is(.pl4-export, .pl4-pager button, .r3bkt-sel, .r3-reset) { transition:background-color .14s ease, color .14s ease, transform .1s ease !important; }
+html.r7m.r7b.r7h[data-r7p][data-theme="everpure"]:has(#panel .r7q-rail) #shell :is(.pl4-export, .pl4-pager button:not([disabled]), .pl4-seg > button):active { transform:scale(.965); }
+
+/* ── 8 · the banner's emblem leans a little away from the pointer ── */
+@media (prefers-reduced-motion: no-preference) {
+  html.r7m.r7b[data-theme="everpure"] #r7b-sb svg { translate:calc(var(--r7m-px, 0) * -7px) calc(var(--r7m-py, 0) * -5px); transition:translate .8s var(--r7m-out); }
+}
+/* with "reduce motion": no movement; colour and opacity changes stay */
+@media (prefers-reduced-motion: reduce) {
+  html.r7m #r7b-dock :is(.r7b-fly, .r7b-row, .r7m-hov, .r7m-fhov), html.r7m #shell .r7m-thumb, html.r7m #r3-qs .r7q-tab::after, html.r7m #panel > .viewtabs > .viewtab::after, html.r7m .r3bkt-tbl tr.r3bkt-row > td.r3bkt-bk::before { transition-duration:.01s !important; transition-delay:0s !important; }
+  html.r7m #r7b-dock :is(.r7b-fly, .r7b-row) { transform:none !important; }
+  html.r7m #r7b-dock .r7b-it:active svg, html.r7m #shell :is(.pl4-export, .pl4-pager button, .pl4-seg > button):active { transform:none !important; }
+  html.r7m :is(.r7q-ic, .r7q-sq, .r7q-sw, .pl4-dt-dot, .r7q-spk > i) { transform:none !important; }
+  html.r7m :is(.r3-bkq-v, .r3-bkq-pv, .r7q-qq, .r7q-ta) { translate:none !important; }
+}
+}
+/* R7M:END */
